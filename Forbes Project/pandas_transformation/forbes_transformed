@@ -1,0 +1,2001 @@
+Rank,Name,Headquarters,Industry,Sales (B),Profit (B),Asset (B),Value (B),Profit Margin %,Asset Efficiency
+1,JPMorganChase,United States,Banking,285.11,59.36,4357.86,677.8,20.82,0.065
+2,Berkshire Hathaway,United States,Insurance,371.43,89.0,1153.88,1145.46,23.96,0.322
+3,ICBC,China,Banking,221.96,50.84,6688.6,251.33,22.91,0.033
+4,Saudi Arabian Oil Company (Saudi Aramco),Saudi Arabia,Oil & Gas Operations,480.15,104.97,645.03,1663.38,21.86,0.744
+5,Amazon,United States,Retail and Wholesale,637.96,59.25,624.89,2005.64,9.29,1.021
+6,Bank of America,United States,Banking,196.53,27.85,3349.42,300.06,14.17,0.059
+7,China Construction Bank,China,Banking,196.71,46.64,5558.26,219.81,23.71,0.035
+8,Agricultural Bank of China,China,Banking,198.02,39.2,5923.64,212.51,19.8,0.033
+9,Alphabet,United States,IT Software & Services,359.31,111.0,475.37,1973.64,30.89,0.756
+9,Microsoft,United States,IT Software & Services,261.8,92.75,533.9,2913.01,35.43,0.49
+11,Apple,United States,Technology Hardware & Equipment,395.76,96.15,344.08,3143.82,24.3,1.15
+12,Bank of China,China,Banking,177.05,32.3,4855.83,164.71,18.24,0.036
+13,ExxonMobil,United States,Oil & Gas Operations,339.91,33.68,453.48,469.6,9.91,0.75
+14,Toyota Motor,Japan,Consumer Durables,308.57,33.65,602.41,244.39,10.91,0.512
+15,HSBC Holdings,United Kingdom,Banking,145.25,22.97,3017.05,196.16,15.81,0.048
+16,Wells Fargo,United States,Banking,124.0,20.0,1950.31,227.44,16.13,0.064
+17,UnitedHealth Group,United States,Insurance,410.06,22.11,309.79,382.94,5.39,1.324
+18,Walmart,United States,Retailing,680.99,19.44,260.82,762.32,2.85,2.611
+19,Samsung Electronics,South Korea,Technology Hardware & Equipment,220.63,24.65,349.51,259.77,11.17,0.631
+20,Goldman Sachs Group,United States,Diversified Financials,120.09,14.88,1766.0,169.34,12.39,0.068
+20,Meta Platforms,United States,IT Software & Services,164.5,62.36,276.05,1381.87,37.91,0.596
+22,Citigroup,United States,Banking,168.76,13.25,2571.51,127.81,7.85,0.066
+23,Shell Plc,United Kingdom,Oil & Gas Operations,283.78,16.12,387.61,195.55,5.68,0.732
+24,Morgan Stanley,United States,Banking and Financial Services,101.28,14.29,1300.3,187.11,14.11,0.078
+25,Allianz,Germany,Insurance,167.47,10.59,1081.66,157.55,6.32,0.155
+26,RBC,Canada,Banking,98.42,12.9,1512.88,166.38,13.11,0.065
+27,Ping An Insurance Group,China,Insurance,158.0,17.61,1775.23,107.27,11.15,0.089
+28,PetroChina,China,Oil & Gas Operations,383.64,22.88,377.13,136.38,5.96,1.017
+29,Santander,Spain,Banking,145.95,13.6,1902.3,110.41,9.32,0.077
+30,Chevron,United States,Oil & Gas Operations,193.47,17.66,256.94,242.32,9.13,0.753
+30,Verizon Communications,United States,Telecommunications Services,135.29,17.78,380.36,176.86,13.14,0.356
+32,China Mobile,Hong Kong,Telecommunications Services,144.16,19.31,293.11,223.47,13.39,0.492
+33,Alibaba Group,China,Retailing,136.39,16.72,254.13,285.47,12.26,0.537
+34,Mitsubishi UFJ Financial,Japan,Banking,83.45,12.82,2629.12,139.79,15.36,0.032
+35,AT&T,United States,Telecommunications Services,122.93,11.85,397.47,192.45,9.64,0.309
+35,BNP Paribas,France,Banking,166.58,11.73,2800.93,93.5,7.04,0.059
+37,Tencent Holdings,China,IT Software & Services,91.74,26.97,244.0,562.27,29.4,0.376
+38,Taiwan Semiconductor,Taiwan,Semiconductors,96.73,40.32,214.84,708.2,41.68,0.45
+39,China Merchants Bank,China,Banking,70.37,20.62,1664.83,143.87,29.3,0.042
+40,Deutsche Telekom,Germany,Telecommunications Services,125.22,12.12,339.95,173.71,9.68,0.368
+41,TotalEnergies,France,Oil & Gas Operations,195.6,15.78,285.49,125.83,8.07,0.685
+42,Johnson & Johnson,United States,Drugs & Biotechnology,89.33,21.81,193.67,372.51,24.42,0.461
+43,Comcast,United States,Media,123.56,15.71,267.77,128.18,12.71,0.461
+44,AXA Group,France,Insurance,116.84,8.31,676.97,100.33,7.11,0.173
+45,Reliance Industries,India,Oil & Gas Operations,114.1,8.24,228.16,205.91,7.22,0.5
+46,TD Bank Group,Canada,Banking,87.84,6.39,1445.58,108.88,7.27,0.061
+47,NVIDIA,United States,Semiconductors,130.5,72.88,111.6,2708.64,55.85,1.169
+48,Nestlé,Switzerland,"Food, Drink & Tobacco",103.73,12.36,153.67,265.65,11.92,0.675
+49,LVMH Louis Vuitton Moet Hennessy,France,Household & Personal Products,91.6,13.58,154.49,283.06,14.83,0.593
+50,American Express,United States,Business Services & Supplies,75.33,10.2,282.24,185.52,13.54,0.267
+51,Sinopec,China,Oil & Gas Operations,390.07,6.99,298.97,94.58,1.79,1.305
+52,BBVA-Banco Bilbao Vizcaya Argentaria,Spain,Banking,89.87,10.77,799.82,81.51,11.98,0.112
+53,HDFC Bank,India,Banking,55.7,8.37,513.9,171.09,15.03,0.108
+54,Volkswagen Group,Germany,Consumer Durables,351.18,11.6,686.77,55.71,3.3,0.511
+55,State Bank of India,India,Banking,77.53,9.48,846.3,83.43,12.23,0.092
+56,Sumitomo Mitsui Financial,Japan,Banking,64.06,8.62,1977.94,87.95,13.46,0.032
+57,Bank of Communications,China,Banking,75.83,12.22,2041.4,64.43,16.11,0.037
+57,Sony,Japan,Technology Hardware & Equipment,91.14,7.48,229.01,147.94,8.21,0.398
+59,Postal Savings Bank Of China (PSBC),China,Banking,81.34,12.02,2340.64,60.98,14.78,0.035
+60,Procter & Gamble,United States,Household & Personal Products,83.93,15.5,122.98,377.57,18.47,0.682
+61,Intesa Sanpaolo,Italy,Banking and Financial Services,55.47,9.37,966.42,94.28,16.89,0.057
+62,Siemens,Germany,Capital Goods,83.53,10.4,163.46,184.52,12.45,0.511
+63,Commonwealth Bank,Australia,Banking,45.53,6.44,810.2,176.01,14.14,0.056
+64,UBS,Switzerland,Diversified Financials,86.9,5.08,1565.03,91.25,5.85,0.056
+65,Credit Agricole,France,Banking,113.37,6.88,2391.78,57.76,6.07,0.047
+66,Oracle,United States,IT Software & Services,55.78,12.16,161.38,388.36,21.8,0.346
+67,The Home Depot,United States,Retailing,159.51,14.81,96.12,355.41,9.28,1.659
+68,Broadcom,United States,Semiconductors,54.53,10.07,165.36,904.23,18.47,0.33
+69,Tesla,United States,Consumer Durables,95.72,6.37,125.11,916.55,6.65,0.765
+70,Zurich Insurance Group,Switzerland,Insurance,85.46,5.82,402.17,97.54,6.81,0.212
+71,The Walt Disney Company,United States,Media,92.09,5.62,197.05,163.21,6.1,0.467
+72,Mercedes-Benz Group,Germany,Consumer Durables,157.49,11.04,274.42,59.76,7.01,0.574
+73,Pfizer,United States,Drugs & Biotechnology,63.63,8.02,213.4,129.99,12.6,0.298
+74,CVS Health,United States,Retailing,372.69,4.61,260.82,82.46,1.24,1.429
+75,Industrial Bank,China,Banking,56.6,10.73,1440.47,59.72,18.96,0.039
+76,Merck & Co.,United States,Drugs & Biotechnology,63.69,17.43,117.11,208.21,27.37,0.544
+77,Chubb,Switzerland,Insurance,56.34,8.46,231.74,111.83,15.02,0.243
+78,Munich Re,Germany,Insurance,74.96,6.15,296.69,89.45,8.2,0.253
+79,Nippon Telegraph & Tel,Japan,Telecommunications Services,90.48,7.39,194.73,85.23,8.17,0.465
+80,Roche Holding,Switzerland,Drugs & Biotechnology,68.69,9.4,112.33,251.06,13.68,0.612
+81,BMW Group,Germany,Consumer Durables,154.01,7.89,291.02,54.01,5.12,0.529
+82,Itaú Unibanco Holding,Brazil,Banking,62.92,7.62,463.89,65.56,12.11,0.136
+83,Life Insurance Corp. of India,India,Insurance,107.19,5.15,682.46,58.6,4.8,0.157
+84,BMO,Canada,Banking,58.41,5.92,1013.7,69.24,10.14,0.058
+84,CNOOC,Hong Kong,Oil & Gas Operations,57.28,19.17,148.0,103.31,33.47,0.387
+86,PepsiCo,United States,"Food, Drink & Tobacco",91.52,9.37,101.74,182.91,10.24,0.9
+87,BYD,China,Consumer Durables,111.8,6.21,115.91,155.43,5.55,0.965
+88,Enel,Italy,Utilities,79.94,7.59,193.78,86.93,9.49,0.413
+89,China Life Insurance,China,Insurance,55.35,14.86,947.7,51.01,26.85,0.058
+90,Mizuho Financial,Japan,Banking,59.56,5.89,1815.93,60.45,9.89,0.033
+91,RTX,United States,Aerospace & Defense,81.74,4.6,164.86,167.29,5.63,0.496
+92,Anheuser-Busch InBev,Belgium,"Food, Drink & Tobacco",59.77,5.85,208.64,128.73,9.79,0.286
+93,Costco Wholesale,United States,Retailing,264.09,7.62,73.22,433.55,2.89,3.607
+94,Cisco Systems,United States,IT Software & Services,54.18,9.19,121.38,225.61,16.96,0.446
+95,IBM,United States,IT Software & Services,62.83,5.47,145.67,215.5,8.71,0.431
+95,Progressive,United States,Insurance,78.51,8.72,106.96,155.36,11.11,0.734
+97,Mitsubishi Corporation,Japan,Conglomerate,124.13,7.23,138.62,73.97,5.82,0.895
+98,Elevance Health,United States,Drugs & Biotechnology,183.12,5.92,119.72,95.27,3.23,1.53
+99,Petrobras,Brazil,Oil & Gas Operations,91.05,6.79,182.07,68.43,7.46,0.5
+100,Novartis,Switzerland,Drugs & Biotechnology,50.31,11.95,106.76,211.63,23.75,0.471
+101,CITIC,Hong Kong,Business Services & Supplies,104.61,8.04,1654.34,34.5,7.69,0.063
+102,Bank of Nova Scotia,Canada,Banking,54.4,4.88,993.72,60.78,8.97,0.055
+102,General Motors,United States,Consumer Durables,187.44,6.01,279.76,45.52,3.21,0.67
+104,Coca-Cola,United States,"Food, Drink & Tobacco",46.77,10.63,100.55,309.47,22.73,0.465
+105,ConocoPhillips,United States,Oil & Gas Operations,54.61,9.22,122.78,115.95,16.88,0.445
+106,Equinor,Norway,Oil & Gas Operations,102.52,8.79,131.14,62.39,8.57,0.782
+107,Capital One,United States,Banking,53.72,4.8,493.6,69.98,8.94,0.109
+108,AbbVie,United States,Drugs & Biotechnology,57.37,4.17,135.16,329.14,7.27,0.424
+109,AstraZeneca,United Kingdom,Drugs & Biotechnology,54.06,7.05,104.03,214.62,13.04,0.52
+109,US Bancorp,United States,Banking,42.25,6.66,676.49,62.2,15.76,0.062
+111,China Citic Bank,China,Banking,53.17,9.53,1305.99,43.62,17.92,0.041
+112,Iberdrola,Spain,Utilities,48.39,6.07,170.14,109.87,12.54,0.284
+113,DBS,Singapore,Banking,29.72,8.45,606.46,91.21,28.43,0.049
+114,Generali Group,Italy,Insurance,88.56,4.03,557.77,55.28,4.55,0.159
+115,ICICI Bank,India,Banking,34.84,6.04,309.13,117.09,17.34,0.113
+116,UniCredit,Italy,Banking,27.08,10.38,811.84,90.08,38.33,0.033
+117,Honda Motor,Japan,Consumer Durables,143.62,6.88,199.63,46.32,4.79,0.719
+118,Caterpillar,United States,"Engineering, Manufacturing",64.81,10.79,87.76,146.46,16.65,0.738
+119,AIRBUS,France,Aerospace & Defense,74.89,4.58,133.8,125.95,6.12,0.56
+120,Cigna,United States,Insurance,244.38,3.43,151.5,90.92,1.4,1.613
+120,Contemporary Amperex Technology,China,Capital Goods,50.55,7.51,113.09,142.51,14.86,0.447
+122,Tokio Marine Holdings,Japan,Insurance,51.13,7.09,194.19,73.05,13.87,0.263
+123,GE Aerospace,United States,Aerospace & Defense,39.68,6.97,124.12,211.6,17.57,0.32
+124,Charles Schwab,United States,Diversified Financials,26.2,6.49,462.9,144.98,24.77,0.057
+125,BHP Group,Australia,Materials,53.61,11.39,100.72,123.44,21.25,0.532
+126,Visa,United States,Banking,36.8,19.7,91.89,654.78,53.53,0.4
+127,Ford Motor,United States,Consumer Durables,184.99,5.88,285.2,39.92,3.18,0.649
+127,MetLife,United States,Insurance,70.99,4.43,677.46,51.22,6.24,0.105
+129,Canadian Imperial Bank,Canada,Banking,46.52,5.49,747.43,57.44,11.8,0.062
+130,Softbank,Japan,Telecommunications Services,46.58,5.6,299.24,72.3,12.02,0.156
+131,Sanofi,France,Drugs & Biotechnology,44.44,6.01,137.51,128.52,13.52,0.323
+132,NAB - National Australia Bank,Australia,Banking,41.65,4.59,749.5,68.53,11.02,0.056
+133,Deutsche Bank,Germany,Diversified Financials,71.04,4.08,1440.41,48.55,5.74,0.049
+134,Barclays,United Kingdom,Diversified Financials,34.23,6.79,1901.4,55.63,19.84,0.018
+135,Rio Tinto,United Kingdom,Materials,53.66,11.55,102.79,98.38,21.52,0.522
+136,China State Construction Engineering,China,Construction,302.55,6.42,437.6,30.86,2.12,0.691
+137,Hon Hai Precision,Taiwan,Technology Hardware & Equipment,213.58,4.75,134.04,59.38,2.22,1.593
+138,Eli Lilly,United States,Drugs & Biotechnology,45.04,10.59,78.72,838.53,23.51,0.572
+139,VINCI,France,Construction,78.38,5.26,134.09,77.35,6.71,0.585
+140,Westpac Banking Group,Australia,Banking,37.91,4.6,748.35,70.04,12.13,0.051
+141,Shanghai Pudong Development,China,Banking,48.58,6.29,1296.28,42.67,12.95,0.037
+142,Hyundai Motor,South Korea,Consumer Durables,128.44,9.1,230.82,34.66,7.09,0.556
+143,Lloyds Banking Group,United Kingdom,Banking,39.87,5.01,1135.55,58.31,12.57,0.035
+144,Abbott Laboratories,United States,Health Care Equipment & Services,42.34,13.46,81.41,223.47,31.79,0.52
+145,Unilever,United Kingdom,Household & Personal Products,65.75,6.23,82.58,155.96,9.48,0.796
+146,PNC Financial Services,United States,Banking,33.55,6.0,554.72,62.75,17.88,0.06
+147,Salesforce,United States,IT Software & Services,37.9,6.2,105.25,257.4,16.36,0.36
+148,Thermo Fisher Scientific,United States,Drugs & Biotechnology,42.9,6.52,99.04,160.15,15.2,0.433
+149,John Deere,United States,Capital Goods,48.05,6.22,103.12,124.66,12.94,0.466
+150,ANZ Group Holdings,Australia,Banking,43.57,4.31,852.7,54.67,9.89,0.051
+151,Mitsui,Japan,Chemicals,94.46,6.53,110.49,55.52,6.91,0.855
+152,Itochu,Japan,Food Markets,96.49,5.72,100.17,70.27,5.93,0.963
+152,PDD Holdings,Ireland,Retailing,54.73,15.62,69.19,144.45,28.54,0.791
+154,AIA Group,Hong Kong,Insurance,29.55,6.84,305.45,75.63,23.15,0.097
+155,SK Hynix,South Korea,Semiconductors,51.24,18.64,84.2,88.42,36.38,0.609
+156,NatWest Group,United Kingdom,Banking,37.52,5.77,886.68,50.95,15.38,0.042
+157,Bank of New York Mellon,United States,Diversified Financials,39.93,4.72,440.69,56.27,11.82,0.091
+158,Novo Nordisk,Denmark,Drugs & Biotechnology,42.12,14.65,64.68,272.76,34.78,0.651
+159,ENGIE,France,Utilities,79.84,4.44,196.27,48.05,5.56,0.407
+160,Accenture,Ireland,IT Software & Services,67.22,7.68,59.87,183.67,11.43,1.123
+161,Société Générale,France,Banking,79.2,3.76,1629.41,34.27,4.75,0.049
+162,CaixaBank,Spain,Banking,28.41,6.26,653.4,55.01,22.03,0.043
+162,China Telecom,China,Telecommunications Services,72.42,4.61,118.38,63.94,6.37,0.612
+164,SAP,Germany,IT Software & Services,37.73,6.15,81.69,324.53,16.3,0.462
+165,ING Group,Netherlands,Banking,24.46,6.92,1056.77,59.4,28.29,0.023
+166,Enbridge,Canada,Oil & Gas Operations,39.12,3.97,152.25,100.62,10.15,0.257
+167,Manulife,Canada,Insurance,39.33,3.93,680.59,52.12,9.99,0.058
+168,Charter Communications,United States,Media,55.14,5.19,150.95,53.04,9.41,0.365
+169,China Shenhua Energy,China,Materials,44.39,8.04,93.2,78.89,18.11,0.476
+170,NextEra Energy,United States,Utilities,24.72,5.51,194.26,136.06,22.29,0.127
+171,JD.com,China,Retailing,160.97,5.74,95.66,46.88,3.57,1.683
+172,United Parcel Service,United States,Transportation,90.89,5.78,70.07,83.03,6.36,1.297
+173,Bristol Myers Squibb,United States,Drugs & Biotechnology,47.64,5.42,92.43,97.47,11.38,0.515
+174,Duke Energy,United States,Utilities,30.36,4.51,190.74,93.13,14.86,0.159
+174,Hitachi,Japan,Capital Goods,62.85,3.8,86.96,117.58,6.05,0.723
+176,E.ON,Germany,Utilities,86.66,4.9,124.33,44.63,5.65,0.697
+177,Linde,United Kingdom,Chemicals,33.01,6.57,80.15,212.05,19.9,0.412
+178,Apollo Global Management,United States,Diversified Financials,26.32,4.43,377.89,76.1,16.83,0.07
+179,Philip Morris International,United States,"Food, Drink & Tobacco",38.18,7.57,65.08,264.98,19.83,0.587
+180,Stellantis,Netherlands,Consumer Durables,169.69,5.92,214.98,26.7,3.49,0.789
+181,Nordea Bank,Finland,Banking,29.67,5.27,692.81,46.52,17.76,0.043
+182,L'Oréal,France,Household & Personal Products,47.04,6.93,58.35,227.3,14.73,0.806
+183,Dell Technologies,United States,Technology Hardware & Equipment,95.47,4.47,79.75,66.22,4.68,1.197
+184,British American Tobacco,United Kingdom,"Food, Drink & Tobacco",33.05,3.87,148.91,91.71,11.71,0.222
+184,Midea Group,China,Consumer Durables,56.55,5.37,82.8,71.6,9.5,0.683
+186,Prudential Financial,United States,Insurance,70.41,2.73,735.59,36.47,3.88,0.096
+187,Allstate,United States,Insurance,64.11,4.67,104.75,51.15,7.28,0.612
+188,Banco do Brasil,Brazil,Banking,60.45,4.89,388.28,28.15,8.09,0.156
+189,Netflix,United States,IT Software & Services,39.87,9.27,52.09,468.78,23.25,0.765
+190,Travelers,United States,Insurance,47.01,4.27,126.07,58.72,9.08,0.373
+191,BlackRock,United States,Diversified Financials,21.34,6.31,138.62,140.71,29.57,0.154
+191,Honeywell International,United States,Trading Companies,38.5,5.71,75.2,128.11,14.83,0.512
+193,Lockheed Martin,United States,Aerospace & Defense,71.81,5.5,56.67,111.91,7.66,1.267
+193,Qualcomm,United States,Semiconductors,40.7,10.55,55.58,164.31,25.92,0.732
+195,McKesson,United States,Health Care Equipment & Services,344.58,2.83,71.08,87.1,0.82,4.848
+195,Qatar National Bank,Qatar,Banking,37.96,4.31,363.58,40.92,11.35,0.104
+197,Southern Company,United States,Utilities,26.72,4.4,145.18,99.49,16.47,0.184
+198,International Holding Company,United Arab Emirates,Conglomerates,25.23,4.29,109.39,239.57,17.0,0.231
+199,Uber,United States,Transportation,43.98,9.86,51.24,162.6,22.42,0.858
+200,China Pacific Insurance,China,Insurance,52.4,5.94,402.26,26.73,11.34,0.13
+201,Standard Chartered,United Kingdom,Banking,42.21,3.7,849.69,34.19,8.77,0.05
+202,Amgen,United States,Drugs & Biotechnology,33.23,4.09,91.84,150.99,12.31,0.362
+202,PICC,China,Insurance,81.16,5.86,241.99,26.11,7.22,0.335
+204,HCA Healthcare,United States,Health Care Equipment & Services,71.58,5.78,59.8,80.73,8.07,1.197
+205,Eni,Italy,Oil & Gas Operations,94.93,2.79,156.04,42.69,2.94,0.608
+206,Lowe's,United States,Retailing,83.67,6.94,44.57,123.64,8.29,1.877
+207,KKR,United States,Diversified Financials,23.38,3.08,360.1,100.93,13.17,0.065
+208,Truist Financial,United States,Banking,24.15,4.88,535.9,49.17,20.21,0.045
+209,Schneider Electric,France,Capital Goods,41.27,4.62,68.28,138.93,11.19,0.604
+210,Medtronic,Ireland,Health Care Equipment & Services,33.2,4.26,89.97,107.94,12.83,0.369
+211,KDDI,Japan,Telecommunications Services,38.63,4.15,103.62,69.64,10.74,0.373
+212,FedEx,United States,Transportation,87.81,3.91,85.04,50.69,4.45,1.033
+213,Oversea-Chinese Banking,Singapore,Banking,20.64,5.68,458.18,54.41,27.52,0.045
+214,ASML Holding,Netherlands,Semiconductors,32.97,9.34,49.13,263.3,28.33,0.671
+215,Swiss Re,Switzerland,Insurance,50.15,3.19,127.23,51.32,6.36,0.394
+216,MS&AD Insurance,Japan,Insurance,43.14,4.71,168.68,33.74,10.92,0.256
+217,Mastercard,United States,Banking,28.16,12.87,48.08,485.1,45.7,0.586
+218,China Everbright Bank,China,Banking,37.35,5.78,996.85,24.83,15.48,0.037
+219,Deutsche Post,Germany,Transportation,91.06,3.61,76.12,48.84,3.96,1.196
+220,Oil & Natural Gas,India,Oil & Gas Operations,78.61,4.65,90.41,36.27,5.92,0.869
+221,Marathon Petroleum,United States,Oil & Gas Operations,138.52,3.44,80.35,42.82,2.48,1.724
+222,Emirates NBD,United Arab Emirates,Banking,27.0,5.98,280.58,34.65,22.15,0.096
+223,Al Rajhi Bank,Saudi Arabia,Banking,15.9,5.44,272.74,104.71,34.21,0.058
+224,McDonald's,United States,"Hotels, Restaurants & Leisure",25.92,8.22,55.18,226.49,31.71,0.47
+225,Mondelez International,United States,"Food, Drink & Tobacco",36.44,4.61,68.5,84.97,12.65,0.532
+226,KBC Group,Belgium,Banking,28.88,3.6,386.29,37.07,12.47,0.075
+227,United Overseas Bank,Singapore,Banking,21.43,4.52,394.12,45.39,21.09,0.054
+228,Micron Technology,United States,Semiconductors,31.32,4.67,73.05,89.16,14.91,0.429
+229,Union Pacific,United States,Transportation,24.25,6.73,68.49,127.83,27.75,0.354
+229,Xiaomi,China,Technology Hardware & Equipment,50.83,3.29,55.23,154.41,6.47,0.92
+231,Japan Post Holdings,Japan,Insurance,76.94,2.06,1958.28,26.65,2.68,0.039
+232,Fubon Financial,Taiwan,Insurance,25.45,4.7,367.19,33.37,18.47,0.069
+233,Gilead Sciences,United States,Drugs & Biotechnology,28.71,5.96,56.43,128.62,20.76,0.509
+234,Dai-ichi Life Insurance,Japan,Insurance,62.22,3.01,436.12,24.5,4.84,0.143
+235,Volvo Group,Sweden,Capital Goods,48.63,4.34,68.46,55.35,8.92,0.71
+236,GSK,United Kingdom,Drugs & Biotechnology,40.09,3.29,74.47,74.9,8.21,0.538
+237,Banco Bradesco,Brazil,Banking,55.88,3.2,334.99,24.97,5.73,0.167
+238,American International Group,United States,Insurance,33.44,3.35,123.28,47.41,10.02,0.271
+238,PayPal,United States,Business Services & Supplies,31.79,4.15,81.61,63.86,13.05,0.39
+240,First Abu Dhabi Bank,United Arab Emirates,Banking,21.02,4.44,330.31,41.81,21.12,0.064
+241,Danaher,United States,Health Care Equipment & Services,23.82,3.77,79.12,141.09,15.83,0.301
+242,General Dynamics,United States,Aerospace & Defense,49.21,3.98,56.58,73.0,8.09,0.87
+242,Target,United States,Retailing,106.57,4.09,57.77,44.0,3.84,1.845
+244,Discover Financial Services,United States,Business Services & Supplies,23.55,4.77,147.91,46.51,20.25,0.159
+245,The Saudi National Bank,Saudi Arabia,Banking,16.22,5.91,312.2,56.73,36.44,0.052
+246,Centene,United States,Drugs & Biotechnology,169.28,3.45,87.04,28.62,2.04,1.945
+247,Meituan,China,Transportation,46.91,4.98,44.44,99.92,10.62,1.056
+248,KB Financial Group,South Korea,Banking,40.72,3.99,514.79,22.59,9.8,0.079
+249,Vale,Brazil,Materials,37.71,5.61,83.64,40.48,14.88,0.451
+250,Fairfax Financial,Canada,Insurance,41.59,3.88,96.78,37.1,9.33,0.43
+251,Zijin Mining Group,China,Materials,41.76,4.98,56.77,58.59,11.93,0.736
+252,China Minsheng Bank,China,Banking,40.52,3.89,1070.65,20.21,9.6,0.038
+253,Commerzbank,Germany,Banking,27.98,2.9,586.08,30.91,10.36,0.048
+254,A.P. Moller-Maersk,Denmark,Transportation,55.47,6.1,87.95,26.3,11.0,0.631
+254,Inditex,Spain,Retailing,41.6,6.32,36.09,172.35,15.19,1.153
+256,DNB Bank,Norway,Banking and Financial Services,20.28,4.08,318.22,37.88,20.12,0.064
+257,Aflac,United States,Insurance,18.93,5.44,117.4,58.91,28.74,0.161
+258,Talanx,Germany,Insurance,58.27,2.14,201.48,29.18,3.67,0.289
+259,National Grid,United Kingdom,Utilities,24.49,2.29,136.62,69.87,9.35,0.179
+260,Saint-Gobain,France,Construction,50.38,3.08,63.91,53.38,6.11,0.788
+261,Kroger,United States,Food Markets,147.12,2.65,55.61,46.26,1.8,2.646
+262,Air Liquide,France,Chemicals,29.27,3.58,53.71,116.97,12.23,0.545
+263,Orange,France,Telecommunications Services,43.55,2.54,111.07,37.26,5.83,0.392
+264,China Unicom,Hong Kong,Telecommunications Services,54.13,2.86,91.96,34.28,5.28,0.589
+265,TJX Cos,United States,Retailing,56.36,4.86,31.75,141.38,8.62,1.775
+266,EssilorLuxottica,France,Health Care Equipment & Services,28.67,2.55,66.55,131.52,8.89,0.431
+267,Marsh McLennan,United States,Insurance,25.06,4.04,57.02,108.03,16.12,0.439
+268,Danske Bank,Denmark,Banking,23.05,3.43,516.0,28.14,14.88,0.045
+269,China Resources Land,Hong Kong,Construction,39.68,3.55,154.59,24.91,8.95,0.257
+269,Fiserv,United States,Banking,20.7,3.25,80.4,99.16,15.7,0.257
+271,Erste Group Bank,Austria,Banking,25.13,3.24,366.93,27.98,12.89,0.068
+272,Sun Life Financial,Canada,Insurance,30.17,2.28,257.77,33.4,7.56,0.117
+273,Northrop Grumman,United States,Aerospace & Defense,40.37,3.71,48.47,68.11,9.19,0.833
+274,Kweichow Moutai,China,"Food, Drink & Tobacco",20.46,11.98,40.96,267.31,58.55,0.5
+275,Suncor Energy,Canada,Oil & Gas Operations,37.0,4.39,62.43,44.03,11.86,0.593
+276,Phillips 66,United States,Oil & Gas Operations,137.6,1.85,71.84,42.36,1.34,1.915
+277,Canadian Natural Resources,Canada,Oil & Gas Operations,26.03,4.46,61.97,61.6,17.13,0.42
+278,KIA,South Korea,Consumer Durables,78.4,6.72,63.01,24.16,8.57,1.244
+278,Nike,United States,Household & Personal Products,47.91,4.51,37.79,85.05,9.41,1.268
+278,RWE Group,Germany,Utilities,26.21,5.56,115.75,28.62,21.21,0.226
+281,Daimler Truck Holding,Germany,Consumer Durables,58.5,3.14,76.48,30.64,5.37,0.765
+281,Delta Air Lines,United States,Transportation,61.93,3.66,77.34,27.15,5.91,0.801
+283,Bank Of Jiangsu,China,Banking,21.14,4.42,541.43,24.91,20.91,0.039
+284,PTT,Thailand,Oil & Gas Operations,87.57,2.55,100.86,25.96,2.91,0.868
+285,Macquarie Group Limited,Australia,Diversified Financials,20.7,2.36,287.43,44.82,11.4,0.072
+286,Automatic Data Processing,United States,Business Services & Supplies,19.9,3.93,64.1,118.71,19.75,0.31
+287,Cencora,United States,Health Care Equipment & Services,303.19,1.4,69.05,55.44,0.46,4.391
+288,ABB,Switzerland,Capital Goods,32.92,4.14,42.46,95.52,12.58,0.775
+289,Holcim,Switzerland,Construction,29.98,3.32,59.9,61.03,11.07,0.501
+290,CRH,Ireland,Construction,35.57,3.46,50.61,62.66,9.73,0.703
+291,National Bank of Canada,Canada,Banking,20.83,2.82,334.08,33.51,13.54,0.062
+292,Axis Bank,India,Banking,18.44,3.32,193.86,42.25,18.0,0.095
+293,American Electric,United States,Utilities,19.92,2.97,105.73,59.41,14.91,0.188
+294,Ameriprise Financial,United States,Diversified Financials,18.13,2.99,179.06,44.64,16.49,0.101
+295,SEB AB,Sweden,Banking,18.27,3.39,340.21,31.86,18.56,0.054
+296,SLB,United States,Oil & Gas Operations,36.09,4.19,49.0,46.94,11.61,0.737
+297,Cathay Financial,Taiwan,Insurance,22.43,3.43,419.44,24.41,15.29,0.053
+297,EOG Resources,United States,Oil & Gas Operations,23.48,6.4,47.19,62.36,27.26,0.498
+299,América Móvil,Mexico,Telecommunications Services,47.42,1.54,86.88,52.11,3.25,0.546
+300,Applied Materials,United States,Capital Goods,27.62,6.34,33.34,123.13,22.95,0.828
+301,Sompo,Japan,Insurance,32.72,3.13,94.06,30.47,9.57,0.348
+302,Occidental Petroleum,United States,Oil & Gas Operations,27.1,3.04,87.78,37.93,11.22,0.309
+302,Power Corp of Canada,Canada,Insurance,34.11,2.01,591.96,23.56,5.89,0.058
+304,PG&E,United States,Utilities,24.54,2.41,135.44,37.67,9.82,0.181
+305,BASF,Germany,Capital Goods,70.59,1.41,85.98,45.65,2.0,0.821
+306,Vodafone,United Kingdom,Telecommunications Services,35.81,2.77,155.75,23.32,7.74,0.23
+307,Exelon,United States,Utilities,23.03,2.46,107.78,46.66,10.68,0.214
+308,Shinhan Financial Group,South Korea,Banking,32.32,3.23,502.51,17.88,9.99,0.064
+309,GE Vernova,United States,Capital Goods,35.72,1.94,51.56,101.65,5.43,0.693
+310,Advanced Micro Devices (AMD),United States,Semiconductors,25.79,1.64,69.23,157.01,6.36,0.373
+311,Constellation Energy,United States,Utilities,23.59,3.75,52.93,69.86,15.9,0.446
+312,Brookfield Corporation,Canada,Diversified Financials,87.17,0.65,490.42,79.8,0.75,0.178
+312,Sumitomo,Japan,Trading Companies,47.3,2.63,76.87,29.02,5.56,0.615
+314,United Airlines Holdings,United States,Airlines,57.74,3.66,76.11,22.27,6.34,0.759
+315,Marubeni,Japan,"Food, Drink & Tobacco",49.79,3.47,60.36,29.01,6.97,0.825
+316,State Street,United States,Diversified Financials,21.56,2.87,372.69,25.23,13.31,0.058
+317,Bharti Airtel,India,Telecommunications Services,19.45,2.94,58.5,121.07,15.12,0.332
+318,Newmont,United States,Materials,19.51,5.07,55.52,60.8,25.99,0.351
+319,Paccar,United States,Capital Goods,33.65,4.16,43.42,48.24,12.36,0.775
+320,"BAE Systems, Inc.",United Kingdom,Aerospace & Defense,33.62,2.5,47.77,65.59,7.44,0.704
+320,Huaxia Bank,China,Banking,24.76,3.85,599.58,17.44,15.55,0.041
+322,Kraft Heinz Company,United States,"Food, Drink & Tobacco",25.85,2.74,88.29,35.24,10.6,0.293
+323,Denso,Japan,Consumer Durables,46.98,2.75,54.33,35.54,5.85,0.865
+324,Cosco Shipping,China,Transportation,32.5,6.83,68.15,23.28,21.02,0.477
+325,Altria Group,United States,"Food, Drink & Tobacco",20.44,11.24,35.18,98.25,54.99,0.581
+326,Royal Ahold Delhaize N.V.,Netherlands,Food Markets,96.66,1.91,53.68,35.65,1.98,1.801
+327,Citic Securities,China,Diversified Financials,15.92,2.96,234.37,36.88,18.59,0.068
+327,Eaton,Ireland,Capital Goods,24.88,3.79,38.38,113.15,15.23,0.648
+329,Oneok,United States,Oil & Gas Operations,21.7,3.04,67.71,53.91,14.01,0.32
+330,Rolls-Royce Holdings,United Kingdom,Aerospace & Defense,24.16,3.22,44.69,85.19,13.33,0.541
+331,Stryker,United States,Health Care Equipment & Services,22.59,2.99,42.97,139.34,13.24,0.526
+332,Starbucks,United States,"Hotels, Restaurants & Leisure",36.12,3.52,31.89,95.2,9.75,1.133
+333,Hartford Financial Services,United States,Insurance,26.93,2.99,75.12,33.89,11.1,0.358
+334,3M,United States,Conglomerates,24.51,4.36,39.95,73.9,17.79,0.614
+335,SAIC Motor,China,Consumer Durables,89.78,1.33,136.16,24.66,1.48,0.659
+336,Tata Motors,India,Consumer Durables,52.95,3.8,46.62,28.21,7.18,1.136
+337,Nippon Steel,Japan,Materials,57.95,3.11,70.15,21.7,5.37,0.826
+338,Banorte,Mexico,Banking,26.94,2.99,124.78,23.55,11.1,0.216
+339,"Merck KGaA, Darmstadt, Germany and its affiliates",Germany,Drugs & Biotechnology,22.88,3.0,53.94,59.88,13.11,0.424
+340,Adobe,United States,IT Software & Services,22.04,6.75,29.95,156.72,30.63,0.736
+341,Poste Italiane,Italy,Banking,22.88,2.16,286.94,25.68,9.44,0.08
+342,Couche Tard,Canada,Retailing,74.28,2.6,36.57,49.52,3.5,2.031
+343,S&P Global,United States,Business Services & Supplies,14.21,3.85,60.22,150.64,27.09,0.236
+344,Bank of Ningbo,China,Banking,16.93,3.77,430.17,22.43,22.27,0.039
+345,China Railway Group,China,Construction,161.23,3.71,309.11,10.8,2.3,0.522
+346,Gree Electric Appliances,China,Capital Goods,26.2,4.47,52.84,33.99,17.06,0.496
+347,CK Hutchison,Hong Kong,Retailing,36.06,2.19,143.22,21.36,6.07,0.252
+348,Tesco,United Kingdom,Food Markets,89.08,2.07,48.97,31.86,2.32,1.819
+349,Bank Rakyat Indonesia (BRI),Indonesia,Banking,16.07,3.8,123.83,33.48,23.65,0.13
+350,Takeda Pharmaceutical,Japan,Drugs & Biotechnology,30.23,1.37,96.12,47.07,4.53,0.315
+351,Waste Management,United States,Business Services & Supplies,22.06,2.75,45.22,91.86,12.47,0.488
+352,Banco Btg Pactual,Brazil,Diversified Financials,15.25,2.19,104.7,74.07,14.36,0.146
+353,Booking Holdings,United States,IT Software & Services,23.74,5.88,27.71,157.93,24.77,0.857
+354,Bank of Beijing,China,Banking,19.57,3.59,579.02,18.0,18.34,0.034
+355,Diageo,United Kingdom,"Food, Drink & Tobacco",20.19,3.59,46.95,61.07,17.78,0.43
+356,China Yangtze Power,China,Utilities,11.5,4.47,77.63,99.16,38.87,0.148
+357,Panasonic,Japan,Consumer Durables,56.77,2.2,61.71,25.68,3.88,0.92
+358,Seven & I Holdings,Japan,Food Markets,78.5,1.13,75.56,37.79,1.44,1.039
+359,Nomura,Japan,Diversified Financials,31.07,2.24,379.85,16.74,7.21,0.082
+360,IntercontinentalExchange,United States,Diversified Financials,11.08,2.75,139.43,93.78,24.82,0.079
+361,Danone,France,"Food, Drink & Tobacco",29.61,2.18,46.9,54.76,7.36,0.631
+362,Svenska Handelsbanken,Sweden,Banking,17.8,2.6,320.31,23.69,14.61,0.056
+363,Fannie Mae,United States,Business Services & Supplies,151.42,16.98,4349.73,7.3,11.21,0.035
+364,Swedbank,Sweden,Banking,15.09,3.3,272.39,26.17,21.87,0.055
+365,D.R. Horton,United States,Construction,35.31,4.29,35.69,38.26,12.15,0.989
+366,Freddie Mac,United States,Business Services & Supplies,120.45,11.86,3386.74,3.37,9.85,0.036
+367,Saudi Telecom,Saudi Arabia,Telecommunications Services,20.3,3.15,42.75,63.81,15.52,0.475
+368,NTPC,India,Utilities,22.22,2.63,58.74,40.44,11.84,0.378
+369,Carrier Global,United States,Capital Goods,24.0,3.94,37.4,51.89,16.42,0.642
+370,Kinder Morgan,United States,Oil & Gas Operations,15.49,2.57,72.32,59.66,16.59,0.214
+371,China Communications Construction,China,Construction,106.75,3.14,254.58,10.43,2.94,0.419
+372,Mitsubishi Heavy Industries,Japan,Aerospace & Defense,32.64,1.69,43.43,64.11,5.18,0.752
+373,Cardinal Health,United States,Health Care Equipment & Services,222.32,1.31,47.0,33.23,0.59,4.73
+374,Texas Instruments,United States,Semiconductors,16.05,4.85,33.76,148.19,30.22,0.475
+375,Prudential,United Kingdom,Insurance,16.65,2.26,181.88,27.67,13.57,0.092
+376,Freeport-McMoRan,United States,Materials,24.66,1.76,56.02,53.67,7.14,0.44
+377,Cummins,United States,Consumer Durables,34.1,3.95,31.54,40.4,11.58,1.081
+378,Bank Of Shanghai,China,Banking,15.07,3.28,451.03,20.38,21.77,0.033
+379,Hewlett Packard Enterprise,United States,IT Software & Services,31.15,2.82,70.33,21.33,9.05,0.443
+379,ORLEN Spolka Akcyjna,Poland,Oil & Gas Operations,74.61,1.91,61.82,21.25,2.56,1.207
+381,Arch Capital Group,Bermuda,Insurance,16.86,4.31,60.22,34.07,25.56,0.28
+382,ArcelorMittal,Luxembourg,Materials,62.44,1.34,89.39,22.68,2.15,0.699
+383,Sempra,United States,Oil & Gas Operations,12.96,2.86,96.16,48.69,22.07,0.135
+384,Archer Daniels Midland,United States,"Food, Drink & Tobacco",85.5,1.8,53.27,23.17,2.11,1.605
+385,Dominion Energy,United States,Utilities,14.34,2.35,102.42,45.13,16.39,0.14
+386,CTBC Financial Holding,Taiwan,Banking,17.0,2.24,269.63,22.34,13.18,0.063
+387,Kotak Mahindra Bank,India,Banking,12.86,2.69,95.53,51.26,20.92,0.135
+388,Aon,Ireland,Insurance,16.35,2.55,50.3,72.54,15.6,0.325
+389,Mitsubishi Electric,Japan,Capital Goods,36.15,2.29,39.67,38.15,6.33,0.911
+390,Richemont,Switzerland,Consumer Durables,22.19,1.42,47.27,103.35,6.4,0.469
+391,Ecopetrol,Colombia,Oil & Gas Operations,32.02,3.66,68.4,17.72,11.43,0.468
+392,Becton Dickinson,United States,Health Care Equipment & Services,20.64,1.75,54.66,58.89,8.48,0.378
+392,Synchrony Financial,United States,Business Services & Supplies,19.6,2.96,122.03,19.99,15.1,0.161
+394,Intuit,United States,IT Software & Services,17.17,3.04,31.68,174.48,17.71,0.542
+395,M&T Bank,United States,Banking,13.24,2.64,210.32,27.21,19.94,0.063
+396,Larsen & Toubro,India,Construction,29.69,1.67,42.55,52.67,5.62,0.698
+397,Valero Energy,United States,Oil & Gas Operations,128.31,0.92,59.18,35.81,0.72,2.168
+398,TAQA,United Arab Emirates,Utilities,15.02,1.92,59.03,96.73,12.78,0.254
+399,Humana,United States,Insurance,117.76,1.21,46.31,31.91,1.03,2.543
+399,Lennar,United States,Construction,35.81,3.7,34.99,28.39,10.33,1.023
+399,TC Energy,Canada,Oil & Gas Operations,11.55,3.43,82.22,51.62,29.7,0.14
+402,Korea Electric Power,South Korea,Utilities,68.49,2.56,167.65,11.28,3.74,0.409
+403,Baidu,China,IT Software & Services,18.5,3.22,58.61,31.21,17.41,0.316
+403,Baker Hughes Company,United States,Oil & Gas Operations,27.84,2.93,38.11,36.11,10.52,0.731
+405,Orix,Japan,Business Services & Supplies,19.35,2.63,107.64,21.84,13.59,0.18
+406,First Citizens Bank (NC),United States,Banking and Financial Services,14.76,2.53,228.82,24.08,17.14,0.065
+407,Boston Scientific,United States,Health Care Equipment & Services,17.55,2.03,39.4,150.72,11.57,0.445
+408,Bank Mandiri,Indonesia,Banking,12.34,3.52,150.82,26.9,28.53,0.082
+409,Tata Consultancy Services,India,IT Software & Services,30.2,5.74,18.68,145.98,19.01,1.617
+410,Veolia Environnement,France,Utilities,48.34,1.19,75.55,26.19,2.46,0.64
+411,Hana Financial Group,South Korea,Banking,28.49,2.68,433.28,11.98,9.41,0.066
+412,Swiss Life Holding,Switzerland,Insurance,17.35,1.39,248.44,27.59,8.01,0.07
+413,Johnson Controls International,Ireland,Capital Goods,25.6,1.75,42.1,53.52,6.84,0.608
+414,HP,United States,Technology Hardware & Equipment,53.6,2.72,38.93,23.83,5.07,1.377
+415,Cheniere Energy,United States,Oil & Gas Operations,15.78,3.25,45.45,51.96,20.6,0.347
+416,Haier Smart Home,China,Consumer Durables,39.56,2.6,39.75,26.62,6.57,0.995
+417,Prologis,United States,Diversified Financials,8.38,3.74,95.99,94.77,44.63,0.087
+418,Blackstone,United States,Diversified Financials,12.93,2.54,45.26,161.16,19.64,0.286
+419,Hermès International,France,Household & Personal Products,16.41,4.98,23.9,283.78,30.35,0.687
+419,Indian Oil,India,Oil & Gas Operations,91.01,1.27,60.9,22.25,1.4,1.494
+421,BP,United Kingdom,Oil & Gas Operations,189.23,0.4,282.23,76.04,0.21,0.67
+421,Emerson Electric,United States,Technology Hardware & Equipment,17.55,2.41,42.61,59.37,13.73,0.412
+423,Femsa,Mexico,"Food, Drink & Tobacco",42.66,1.54,40.95,36.92,3.61,1.042
+424,China Railway Construction,China,Construction,147.78,3.09,255.43,8.74,2.09,0.579
+424,Corebridge Financial,United States,Diversified Financials,18.72,2.23,362.9,16.41,11.91,0.052
+426,Toyota Industries,Japan,Capital Goods,26.8,1.72,62.88,27.69,6.42,0.426
+427,Shin-Etsu Chemical,Japan,Chemicals,16.8,3.5,37.69,55.08,20.83,0.446
+428,Toyota Tsusho,Japan,Trading Companies,66.84,2.23,46.11,18.87,3.34,1.45
+429,Aviva,United Kingdom,Insurance,52.21,0.83,443.2,19.25,1.59,0.118
+430,Etisalat,United Arab Emirates,Telecommunications Services,16.12,2.93,49.81,40.73,18.18,0.324
+431,Fifth Third Bank,United States,Banking,13.74,2.31,212.67,23.57,16.81,0.065
+431,Imperial Brands,United Kingdom,"Food, Drink & Tobacco",23.43,3.31,37.32,33.58,14.13,0.628
+431,Regeneron Pharmaceuticals,United States,Drugs & Biotechnology,14.2,4.41,37.85,65.55,31.06,0.375
+434,Block,United States,Banking,24.12,2.9,36.78,35.99,12.02,0.656
+435,Power Construction Corporation of China,China,Construction,84.93,1.71,183.51,11.4,2.01,0.463
+436,Parker-Hannifin,United States,Technology Hardware & Equipment,19.91,3.16,28.27,77.0,15.87,0.704
+437,Vistra Energy,United States,Utilities,19.38,2.66,40.53,43.08,13.73,0.478
+438,Maybank,Malaysia,Banking,11.85,2.21,240.48,27.26,18.65,0.049
+439,Fast Retailing,Japan,Retailing,21.6,2.69,24.75,99.62,12.45,0.873
+439,Raymond James Financial,United States,Diversified Financials,15.6,2.19,83.13,28.15,14.04,0.188
+441,CSL,Australia,Drugs & Biotechnology,15.1,2.75,38.45,74.86,18.21,0.393
+442,CSX,United States,Transportation,14.28,3.24,43.2,52.3,22.69,0.331
+443,Grupo Mexico,Mexico,Materials,16.54,3.7,38.45,41.4,22.37,0.43
+443,Royal Caribbean Group,United States,"Hotels, Restaurants & Leisure",16.48,2.88,37.07,57.56,17.48,0.445
+445,Consolidated Edison,United States,Utilities,15.26,1.82,70.56,39.78,11.93,0.216
+446,American Tower,United States,Diversified Financials,10.8,2.25,61.08,98.69,20.83,0.177
+446,EnBW Energie Baden-Wurttemberg,Germany,Utilities,37.34,1.35,70.79,21.62,3.62,0.527
+448,Sysco,United States,Food Markets,80.57,1.93,25.32,34.7,2.4,3.182
+449,Boeing,United States,Aerospace & Defense,69.44,-11.51,156.49,134.18,-16.58,0.444
+450,Marriott International,United States,"Hotels, Restaurants & Leisure",25.1,2.38,26.18,65.04,9.48,0.959
+451,London Stock Exchange,United Kingdom,IT Software & Services,11.37,0.88,917.78,80.38,7.74,0.012
+452,Suzuki Motor,Japan,Consumer Durables,38.35,2.52,38.35,22.76,6.57,1.0
+453,Daiwa House Industry,Japan,Construction,35.62,2.11,44.26,22.09,5.92,0.805
+453,Sherwin-Williams,United States,Chemicals,23.1,2.68,23.63,83.41,11.6,0.978
+455,Bank of Baroda,India,Banking,18.0,2.44,209.23,14.97,13.56,0.086
+456,Sumitomo Mitsui Trust,Japan,Banking,16.78,1.69,498.35,16.78,10.07,0.034
+457,Luxshare Precision Industry,China,Technology Hardware & Equipment,38.45,1.93,32.83,31.53,5.02,1.171
+458,Japan Tobacco,Japan,"Food, Drink & Tobacco",20.79,1.18,53.26,53.7,5.68,0.39
+459,Canadian Pacific Kansas City,Canada,Transportation,10.62,2.71,61.47,67.65,25.52,0.173
+460,Cenovus Energy,Canada,Oil & Gas Operations,39.62,2.29,39.31,22.02,5.78,1.008
+460,Xcel Energy,United States,Utilities,13.73,1.93,72.75,39.74,14.06,0.189
+462,Hyundai Mobis,South Korea,Consumer Durables,41.71,3.03,46.52,15.74,7.26,0.897
+463,CRRC,China,Capital Goods,33.96,1.72,70.64,17.35,5.06,0.481
+464,Bank of Nanjing,China,Banking,13.8,2.85,381.32,15.84,20.65,0.036
+465,China Tower Corp.,China,Telecommunications Services,13.59,1.49,45.6,191.6,10.96,0.298
+466,Kuwait Finance House,Kuwait,Banking,11.27,1.9,119.53,40.32,16.86,0.094
+466,Repsol,Spain,Oil & Gas Operations,61.79,1.9,65.43,14.1,3.07,0.944
+468,Investor AB,Sweden,Diversified Financials,7.07,4.07,94.19,90.52,57.57,0.075
+469,Carnival Corporation,United States,"Hotels, Restaurants & Leisure",25.43,2.05,48.53,24.4,8.06,0.524
+470,NN Group,Netherlands,Insurance,20.46,1.64,217.84,16.09,8.02,0.094
+471,Diamondback Energy,United States,Oil & Gas Operations,11.07,3.32,67.29,40.22,29.99,0.165
+472,Komatsu,Japan,Capital Goods,26.59,2.63,37.66,25.86,9.89,0.706
+473,FirstRand,South Africa,Banking,13.87,2.26,134.77,21.35,16.29,0.103
+473,JBS,Brazil,"Food, Drink & Tobacco",77.34,1.78,40.78,18.7,2.3,1.897
+475,Air Products & Chemicals,United States,"Construction, Chemicals, Raw Materials",12.04,3.85,40.02,59.43,31.98,0.301
+476,International Airlines,United Kingdom,Transportation,34.7,2.95,45.36,16.77,8.5,0.765
+477,Northern Trust,United States,Diversified Financials,15.48,2.19,165.07,17.86,14.15,0.094
+478,CME Group,United States,Diversified Financials,6.28,3.62,157.83,95.97,57.64,0.04
+479,HeidelbergCement,Germany,Construction,22.89,1.93,39.61,34.33,8.43,0.578
+480,Deutsche Boerse,Germany,Diversified Financials,7.62,2.11,230.29,59.09,27.69,0.033
+481,Canadian National Railway,Canada,Transportation,12.44,3.25,39.68,60.91,26.13,0.314
+482,Bank Central Asia,Indonesia,Banking,7.64,3.5,92.62,62.99,45.81,0.082
+482,Bank Leumi,Israel,Banking,11.39,2.65,215.59,21.32,23.27,0.053
+484,Henkel,Germany,Household & Personal Products,23.35,2.17,37.59,32.56,9.29,0.621
+485,MercadoLibre,Argentina,Retailing,20.78,1.91,25.2,112.84,9.19,0.825
+486,Norfolk Southern,United States,Transportation,12.11,3.32,43.8,50.16,27.42,0.276
+487,L3Harris Technologies,United States,Aerospace & Defense,21.25,1.6,41.25,40.56,7.53,0.515
+488,Intact Financial,Canada,Insurance,20.9,1.68,41.39,38.2,8.04,0.505
+488,Intel,United States,Semiconductors,53.04,-19.2,192.24,87.43,-36.2,0.276
+488,Republic Services,United States,Business Services & Supplies,16.18,2.08,33.1,76.11,12.86,0.489
+491,Shaanxi Coal Industry,China,Materials,24.06,3.12,32.7,26.62,12.97,0.736
+492,ENEOS Holdings,Japan,Oil & Gas Operations,87.25,1.66,64.01,13.15,1.9,1.363
+493,Williams,United States,Oil & Gas Operations,10.75,2.23,56.58,72.06,20.74,0.19
+494,Woodside Energy Group,Australia,Oil & Gas Operations,13.98,3.57,61.26,24.24,25.54,0.228
+495,Bridgestone,Japan,Consumer Durables,29.24,1.88,36.42,28.12,6.43,0.803
+496,Michelin Group,France,Consumer Durables,29.41,2.04,38.68,25.18,6.94,0.76
+497,Daikin Industries,Japan,"Engineering, Manufacturing",31.19,1.67,33.77,32.59,5.35,0.924
+498,Naturgy Energy Group,Spain,Utilities,20.84,2.06,42.29,28.33,9.88,0.493
+499,Keurig Dr Pepper,United States,"Food, Drink & Tobacco",15.52,1.5,53.7,46.67,9.66,0.289
+500,Nucor,United States,Materials,30.73,2.02,33.94,26.7,6.57,0.905
+501,NetEase,China,IT Software & Services,14.63,4.13,26.85,67.54,28.23,0.545
+502,Compass Group,United Kingdom,"Hotels, Restaurants & Leisure",42.0,1.41,24.35,55.54,3.36,1.725
+503,Abu Dhabi Commercial Bank,United Arab Emirates,Banking,11.28,2.38,177.73,22.09,21.1,0.063
+504,Gallagher,United States,Insurance,11.44,1.46,64.25,82.42,12.76,0.178
+505,Huntington Bank,United States,Banking,11.99,2.05,209.6,21.04,17.1,0.057
+506,Lam Research,United States,Capital Goods,17.14,4.66,19.97,91.68,27.19,0.858
+507,Quanta Computer,Taiwan,Technology Hardware & Equipment,43.92,1.86,28.44,27.86,4.23,1.544
+508,Kansai Electric Power,Japan,Utilities,27.82,2.99,60.89,13.3,10.75,0.457
+509,DSV,Denmark,Transportation,24.23,1.47,32.85,45.8,6.07,0.738
+510,Standard Bank Group,South Africa,Banking,11.56,2.39,173.26,19.93,20.67,0.067
+510,Thales,France,Aerospace & Defense,22.26,1.12,41.41,54.57,5.03,0.538
+512,Sun Hung Kai Properties,Hong Kong,Construction,11.16,2.23,104.42,27.03,19.98,0.107
+513,Poly Developments & Holdings Group,China,Construction,45.66,0.91,195.83,14.27,1.99,0.233
+514,Bouygues,France,Construction,61.39,1.14,65.32,16.16,1.86,0.94
+515,Glencore International,Switzerland,Trading Companies,231.03,-1.62,130.46,42.93,-0.7,1.771
+516,OTP Bank,Hungary,Banking,11.73,2.93,109.3,19.99,24.98,0.107
+517,General Mills,United States,"Food, Drink & Tobacco",19.64,2.56,32.71,30.74,13.03,0.6
+518,Edison International,United States,Utilities,17.6,1.37,85.58,22.32,7.78,0.206
+519,Wanhua Chemical Group,China,Chemicals,24.64,1.66,43.79,24.16,6.74,0.563
+520,Amphenol,United States,Technology Hardware & Equipment,16.78,2.61,22.9,91.91,15.55,0.733
+521,East Japan Railway,Japan,Transportation,18.85,1.5,63.25,24.18,7.96,0.298
+522,Renault,France,Consumer Durables,60.83,0.81,133.96,15.42,1.33,0.454
+523,Markel,United States,Insurance,16.62,2.64,47.35,22.92,15.88,0.351
+524,Haleon,United Kingdom,Drugs & Biotechnology,14.35,1.84,42.98,45.32,12.82,0.334
+525,PKO Bank Polski,Poland,Banking,10.22,2.34,127.16,25.34,22.9,0.08
+526,OMV Group,Austria,Oil & Gas Operations,36.76,1.5,52.46,16.88,4.08,0.701
+527,Muyuan Foods,China,"Food, Drink & Tobacco",20.43,3.43,27.33,29.85,16.79,0.748
+528,Geely Automobile Holdings,Hong Kong,Consumer Durables,33.37,2.29,31.43,20.76,6.86,1.062
+529,Coal India,India,Materials,16.77,4.12,29.76,28.32,24.57,0.564
+530,Punjab National Bank,India,Banking,16.27,2.01,209.82,13.35,12.35,0.078
+531,Coca-Cola Europacific Partners,United Kingdom,"Food, Drink & Tobacco",22.11,1.53,32.2,40.49,6.92,0.687
+532,S.F. Holding,China,Transportation,39.42,1.41,29.29,29.73,3.58,1.346
+533,Wilmar International,Singapore,"Food, Drink & Tobacco",67.34,1.17,59.57,14.86,1.74,1.13
+534,Reckitt Benckiser Group,United Kingdom,Household & Personal Products,18.11,1.82,31.68,42.02,10.05,0.572
+535,Fortescue Metals Group,Australia,Materials,16.35,3.9,29.22,30.5,23.85,0.56
+536,Baoshan Iron & Steel,China,Materials,43.35,1.09,50.74,19.57,2.51,0.854
+537,Trane Technologies,Ireland,Capital Goods,19.84,2.57,20.15,78.05,12.95,0.985
+538,MediaTek,Taiwan,Semiconductors,16.52,3.31,21.29,67.65,20.04,0.776
+539,GE HealthCare Technologies,United States,Health Care Equipment & Services,19.67,1.99,33.09,31.33,10.12,0.594
+540,QBE Insurance Group,Australia,Insurance,22.82,1.78,44.73,20.68,7.8,0.51
+541,Bank Hapoalim,Israel,Banking,10.74,2.06,197.84,19.68,19.18,0.054
+542,Barrick Gold,Canada,Materials,12.94,2.16,47.63,32.76,16.69,0.272
+543,Lenovo Group,Hong Kong,Technology Hardware & Equipment,65.91,1.54,44.72,14.14,2.34,1.474
+544,Power Finance,India,Business Services & Supplies,12.18,2.67,131.66,16.01,21.92,0.093
+545,Bajaj Finserv,India,Insurance,15.12,1.02,71.74,38.19,6.75,0.211
+546,Nu Holdings,Cayman Islands,Banking,10.33,1.97,49.93,58.27,19.07,0.207
+546,Recruit Holdings,Japan,IT Software & Services,23.36,2.48,18.51,73.82,10.62,1.262
+548,Banco de Sabadell,Spain,Banking,12.61,1.87,248.1,15.8,14.83,0.051
+549,Canon,Japan,Technology Hardware & Equipment,30.04,1.13,39.28,27.81,3.76,0.765
+549,China Coal Energy,China,Materials,26.32,2.52,49.02,13.74,9.57,0.537
+551,Weichai Power,China,Consumer Durables,29.87,1.58,47.11,16.77,5.29,0.634
+552,BT Group,United Kingdom,Telecommunications Services,26.06,0.97,68.21,21.88,3.72,0.382
+553,Wuliangye Yibin,China,"Food, Drink & Tobacco",10.76,4.53,27.3,68.77,42.1,0.394
+554,Mitsui Fudosan,Japan,Construction,15.59,1.33,62.49,27.19,8.53,0.249
+555,United Rentals,United States,Business Services & Supplies,15.58,2.55,28.05,41.18,16.37,0.555
+556,Analog Devices,United States,Semiconductors,9.34,1.56,47.97,96.51,16.7,0.195
+556,Publicis Groupe,France,Media,17.34,1.79,41.27,25.32,10.32,0.42
+558,Banco BPM,Italy,Banking,11.25,2.08,205.25,16.62,18.49,0.055
+559,Atlas Copco,Sweden,Capital Goods,16.72,2.82,19.45,78.16,16.87,0.86
+559,Loews,United States,Insurance,17.51,1.41,75.89,17.94,8.05,0.231
+561,Central Japan Railway,Japan,Transportation,11.92,2.92,64.32,19.89,24.5,0.185
+562,Infosys,India,IT Software & Services,19.28,3.16,17.42,71.95,16.39,1.107
+563,Equitable Holdings,United States,Insurance,14.41,1.31,287.63,15.24,9.09,0.05
+564,Mahindra & Mahindra,India,Consumer Durables,18.14,1.48,30.46,41.66,8.16,0.596
+565,Tyson Foods,United States,"Food, Drink & Tobacco",53.61,1.05,37.31,21.17,1.96,1.437
+566,Emaar Properties,United Arab Emirates,Construction,10.08,3.68,43.62,31.16,36.51,0.231
+567,China Zheshang Bank,China,Banking,18.43,2.11,456.08,9.24,11.45,0.04
+568,Citizens Financial Group,United States,Banking,12.17,1.55,220.15,16.2,12.74,0.055
+569,Ecolab,United States,Chemicals,15.74,2.11,22.39,67.54,13.41,0.703
+570,Colgate-Palmolive,United States,Household & Personal Products,19.95,2.9,16.65,76.17,14.54,1.198
+571,Riyad Bank,Saudi Arabia,Banking,7.84,2.59,124.06,24.99,33.04,0.063
+572,George Weston,Canada,Food Markets,44.97,0.99,35.76,24.26,2.2,1.258
+573,Woori Financial Group,South Korea,Banking,21.23,2.0,357.13,8.9,9.42,0.059
+574,Public Service Enterprise Group,United States,Utilities,10.26,1.77,54.64,40.4,17.25,0.188
+575,Naspers,South Africa,IT Software & Services,6.87,3.31,69.71,42.85,48.18,0.099
+576,Fujifilm Holdings,Japan,Health Care Equipment & Services,20.68,1.66,33.59,24.64,8.03,0.616
+576,Lincoln National,United States,Insurance,20.75,3.28,366.46,5.42,15.81,0.057
+578,National Bank of Kuwait,Kuwait,Banking,8.24,1.84,135.04,26.47,22.33,0.061
+579,Canara Bank,India,Banking,17.9,1.96,191.42,10.24,10.95,0.094
+580,China Hongqiao Group,China,Materials,21.7,3.11,31.4,16.64,14.33,0.691
+581,AutoZone,United States,Retailing,18.67,2.61,18.12,60.38,13.98,1.03
+582,CBRE Group,United States,Construction,36.74,1.0,26.37,36.2,2.72,1.393
+583,Regions Financial,United States,Banking,9.35,2.02,159.85,18.36,21.6,0.058
+584,Swisscom,Switzerland,Telecommunications Services,12.53,1.75,41.06,33.62,13.97,0.305
+585,Capgemini,France,IT Software & Services,23.9,1.81,26.57,25.13,7.57,0.9
+585,"Continental Automotive Systems, Inc.",United States,Consumer Durables,42.96,1.26,39.65,15.89,2.93,1.083
+585,Kering,France,Household & Personal Products,18.6,1.23,44.88,24.32,6.61,0.414
+585,Schweizerische Nationalbank,Switzerland,Banking,12.22,32.26,979.46,0.4,263.99,0.012
+589,Hess,United States,Oil & Gas Operations,12.9,2.77,26.55,40.93,21.47,0.486
+590,Wesfarmers,Australia,Retailing,29.59,1.71,17.16,54.93,5.78,1.724
+591,W. R. Berkley,United States,Insurance,13.93,1.73,41.35,26.73,12.42,0.337
+592,Fujitsu,Japan,IT Software & Services,23.29,1.44,23.39,38.02,6.18,0.996
+592,Subaru Corporation,Japan,Consumer Durables,31.31,2.66,32.11,13.27,8.5,0.975
+594,Grupa PZU,Poland,Insurance,16.32,1.34,121.84,13.64,8.21,0.134
+595,Union Bank of India,India,Banking,15.24,1.95,165.6,11.18,12.8,0.092
+596,China National Nuclear Power,China,Utilities,10.38,1.42,86.84,26.35,13.68,0.12
+597,Entergy,United States,Utilities,11.88,1.06,64.79,36.64,8.92,0.183
+598,Dollar General,United States,Retailing,40.61,1.13,31.13,20.58,2.78,1.305
+599,NXP Semiconductors,Netherlands,Semiconductors,12.61,2.51,24.39,49.09,19.9,0.517
+600,Bank Of Hangzhou,China,Banking,10.31,2.32,290.04,12.71,22.5,0.036
+601,Corteva,United States,"Food, Drink & Tobacco",16.91,0.91,40.83,41.98,5.38,0.414
+602,Principal Financial Group,United States,Diversified Financials,12.19,1.09,313.0,16.53,8.94,0.039
+603,Leonardo,Italy,Aerospace & Defense,19.21,1.16,34.87,29.24,6.04,0.551
+604,LyondellBasell Industries,United Kingdom,Chemicals,37.99,1.06,35.19,19.19,2.79,1.08
+605,Cognizant,United States,IT Software & Services,19.74,2.24,19.97,35.58,11.35,0.988
+605,SSE,United Kingdom,Utilities,12.83,2.44,38.34,23.64,19.02,0.335
+607,Devon Energy,United States,Oil & Gas Operations,15.57,2.89,31.02,20.35,18.56,0.502
+607,Inpex,Japan,Oil & Gas Operations,14.96,2.82,46.96,15.11,18.85,0.319
+609,Safran,France,Aerospace & Defense,29.98,-0.72,56.97,109.02,-2.4,0.526
+610,Associated British Foods,United Kingdom,"Food, Drink & Tobacco",25.44,1.84,25.5,21.11,7.23,0.998
+611,DTE Energy,United States,Utilities,12.34,1.4,48.85,27.96,11.35,0.253
+612,Samsung C&T,South Korea,Construction,30.88,1.64,42.11,12.69,5.31,0.733
+613,Samsung Life Insurance,South Korea,Insurance,16.36,1.54,212.08,10.35,9.41,0.077
+614,Fidelity National Financial,United States,Insurance,13.71,1.27,84.14,17.21,9.26,0.163
+615,Everest Re Group,Bermuda,Insurance,17.28,1.37,52.35,16.88,7.93,0.33
+616,Turkish Airlines,Turkey,Transportation and Logistics,22.68,3.45,39.58,11.37,15.21,0.573
+617,NEC,Japan,IT Software & Services,22.48,1.23,26.86,29.65,5.47,0.837
+618,Bayer,Germany,Drugs & Biotechnology,50.41,-2.76,121.97,25.68,-5.48,0.413
+618,Legal & General Group,United Kingdom,Insurance,45.53,0.22,681.51,18.35,0.48,0.067
+620,Nutrien,Canada,Chemicals,25.96,0.67,51.84,26.41,2.58,0.501
+621,BOE Technology Group,China,Technology Hardware & Equipment,27.39,0.74,59.0,19.95,2.7,0.464
+621,Tokyo Electron,Japan,Capital Goods,15.34,3.47,15.92,67.74,22.62,0.964
+623,Agnico Eagle Mines,Canada,Materials,8.94,2.37,30.59,59.98,26.51,0.292
+624,Ferrovial,Netherlands,"Construction, Chemicals, Raw Materials",9.89,3.5,30.03,34.63,35.39,0.329
+624,Siemens Energy,Germany,Capital Goods,38.68,-0.18,56.61,61.02,-0.47,0.683
+626,Telefónica,Spain,Telecommunications Services,44.48,-0.01,104.07,28.2,-0.02,0.427
+627,Illinois Tool Works,United States,Consumer Durables,15.9,3.49,15.07,70.26,21.95,1.055
+628,ACS Actividades de Construccion y Servicios,Spain,Construction,45.03,0.9,44.03,15.57,2.0,1.023
+629,Hindalco Industries,India,Materials,27.44,1.66,30.1,16.35,6.05,0.912
+630,Bharat Petroleum,India,Oil & Gas Operations,53.26,1.64,25.21,15.0,3.08,2.113
+630,CMOC Group,China,Trading Companies,28.92,2.13,25.02,16.36,7.37,1.156
+632,RELX,United Kingdom,Business Services & Supplies,12.05,2.47,18.95,98.12,20.5,0.636
+633,AirBnB,United States,Business Services & Supplies,11.1,2.65,20.96,76.12,23.87,0.53
+634,Asr Nederland,Netherlands,Insurance,17.71,0.96,143.51,12.85,5.42,0.123
+635,Infineon Technologies,Germany,Semiconductors,15.88,1.04,30.79,44.5,6.55,0.516
+636,Aeon,Japan,Food Markets,66.45,0.19,91.8,24.52,0.29,0.724
+637,O'Reilly Automotive,United States,Retailing,16.87,2.38,15.29,77.1,14.11,1.103
+638,GD Power Development,China,Utilities,23.77,1.37,68.99,11.21,5.76,0.345
+639,Kimberly-Clark,United States,Household & Personal Products,19.75,2.46,16.3,43.67,12.46,1.212
+640,FirstEnergy,United States,Utilities,13.95,1.08,52.04,24.44,7.74,0.268
+641,Halliburton,United States,Oil & Gas Operations,22.56,2.1,25.18,17.97,9.31,0.896
+642,TE Connectivity,Ireland,Semiconductors,16.03,1.39,23.66,43.07,8.67,0.678
+643,Industrial Bank of Korea,South Korea,Business Services & Supplies,16.68,1.83,320.77,8.31,10.97,0.052
+643,Ross Stores,United States,Retailing,21.13,2.09,15.97,45.94,9.89,1.323
+645,ServiceNow,United States,IT Software & Services,11.47,1.54,20.97,195.67,13.43,0.547
+646,CEZ Group,Czech Republic,Utilities,14.06,1.29,37.1,27.7,9.17,0.379
+646,China Energy Engineering,China,Construction,60.44,1.17,119.09,5.38,1.94,0.508
+648,Nokia,Finland,Technology Hardware & Equipment,20.57,0.81,42.41,26.06,3.94,0.485
+649,Asahi Group Holdings,Japan,"Food, Drink & Tobacco",19.4,1.27,34.38,20.33,6.55,0.564
+650,CIMB Group Holdings,Malaysia,Banking,8.06,1.69,168.88,17.17,20.97,0.048
+651,Ferguson Enterprises,United Kingdom,Trading Companies,29.9,1.64,16.53,33.67,5.48,1.809
+651,Targa Resources,United States,Oil & Gas Operations,16.63,1.27,23.95,38.65,7.64,0.694
+653,Daiichi Sankyo,Japan,Drugs & Biotechnology,12.37,1.94,23.11,45.68,15.68,0.535
+654,Otsuka Holding,Japan,Drugs & Biotechnology,15.38,2.26,23.79,25.19,14.69,0.646
+655,Woolworths,Australia,Food Markets,45.66,1.07,21.11,24.61,2.34,2.163
+656,WEC Energy Group,United States,Utilities,8.6,1.53,48.19,34.38,17.79,0.178
+657,Posco,South Korea,Materials,51.72,0.64,69.35,13.38,1.24,0.746
+658,Aegon,Netherlands,Insurance,24.54,0.74,339.01,10.33,3.02,0.072
+659,Welltower,United States,Diversified Financials,7.99,0.95,51.04,95.75,11.89,0.157
+660,CNH Industrial,United Kingdom,Capital Goods,19.84,1.31,42.93,14.53,6.6,0.462
+661,Sekisui House,Japan,Construction,26.64,1.43,31.05,14.59,5.37,0.858
+662,Nippon Yusen,Japan,Transportation,17.0,3.11,28.19,14.58,18.29,0.603
+663,Cincinnati Financial,United States,Insurance,11.34,2.29,36.36,20.93,20.19,0.312
+663,Kuaishou Technology,China,Media,17.63,2.13,19.16,28.22,12.08,0.92
+665,Huaneng Power International,China,Utilities,33.84,1.01,82.2,9.69,2.98,0.412
+666,Pernod Ricard,France,"Food, Drink & Tobacco",12.1,1.19,41.21,27.4,9.83,0.294
+667,NRG Energy,United States,Utilities,28.1,1.13,24.02,22.06,4.02,1.17
+668,Mapfre,Spain,Insurance,30.64,1.05,58.72,11.04,3.43,0.522
+669,Saudi British Bank,Saudi Arabia,Banking,6.95,2.07,106.31,19.39,29.78,0.065
+670,Universal Music Group,Netherlands,Business Services & Supplies,12.8,2.26,18.5,51.67,17.66,0.692
+671,Hengli Petrochemical,China,Chemicals,31.67,0.96,38.42,14.96,3.03,0.824
+671,Warner Bros. Discovery,United States,Media,39.3,-11.31,104.56,21.25,-28.78,0.376
+673,Metallurgical Corp of China,China,Construction,76.39,0.94,110.7,3.95,1.23,0.69
+674,Kenvue,United States,Household & Personal Products,15.46,1.03,25.6,44.15,6.66,0.604
+675,Intuitive Surgical,United States,Health Care Equipment & Services,8.71,2.48,19.22,184.44,28.47,0.453
+676,Deutsche Lufthansa,Germany,Transportation,40.65,1.49,49.87,8.85,3.67,0.815
+677,Unum Group,United States,Insurance,12.9,1.78,53.55,13.83,13.8,0.241
+678,Bank of Ireland,Ireland,Banking,10.66,1.59,167.56,11.62,14.92,0.064
+679,Carrefour,France,Retailing,94.4,0.78,59.4,10.1,0.83,1.589
+680,Adidas,Germany,Household & Personal Products,25.62,0.83,21.39,44.05,3.24,1.198
+680,IQVIA,United States,Drugs & Biotechnology,15.4,1.37,26.9,26.5,8.9,0.572
+682,Heineken,Netherlands,"Food, Drink & Tobacco",32.26,0.54,56.72,20.69,1.67,0.569
+683,Unipol Gruppo,Italy,Insurance,15.01,1.16,86.39,12.46,7.73,0.174
+684,Reinsurance Group of America,United States,Insurance,22.16,0.72,113.14,12.42,3.25,0.196
+685,VakifBank,Turkey,Banking,24.85,1.5,115.77,5.49,6.04,0.215
+686,AerCap Holdings,Ireland,Business Services & Supplies,7.69,2.1,71.44,19.3,27.31,0.108
+687,Fox,United States,Media,15.18,2.19,23.02,22.38,14.43,0.659
+687,Telstra,Australia,Telecommunications Services,15.24,1.11,28.24,32.64,7.28,0.54
+689,CGN Power,China,Utilities,12.02,1.42,59.63,15.95,11.81,0.202
+689,Kubota,Japan,Capital Goods,19.91,1.52,38.3,13.22,7.63,0.52
+691,Tenet Healthcare,United States,Health Care Equipment & Services,20.66,3.2,28.94,11.52,15.49,0.714
+692,Anglo American,United Kingdom,Materials,27.37,-3.05,64.87,34.69,-11.14,0.422
+693,Resona Holdings,Japan,Banking,6.85,1.41,491.32,16.9,20.58,0.014
+694,Longfor Group Holdings,China,Construction,17.77,1.45,91.19,9.34,8.16,0.195
+694,T&D Holdings,Japan,Insurance,19.2,1.01,109.19,10.49,5.26,0.176
+696,Meritz Financial Group,South Korea,Diversified Financials,10.33,1.66,78.51,14.39,16.07,0.132
+697,Evergreen Marine Corp. (Taiwan),Taiwan,Transportation,14.43,4.34,27.89,13.62,30.08,0.517
+698,Mitsubishi Estate,Japan,Construction,10.73,1.3,50.1,21.25,12.12,0.214
+699,3i Group,United Kingdom,Diversified Financials,1.39,5.34,31.25,54.08,384.17,0.044
+700,Isbank,Turkey,Banking,25.37,1.39,109.18,6.97,5.48,0.232
+701,Ageas,Belgium,Insurance,13.4,1.21,101.95,11.79,9.03,0.131
+702,YPF,Argentina,Oil & Gas Operations,19.37,2.27,29.38,12.8,11.72,0.659
+703,AIB Group,Ireland,Banking,6.79,2.46,146.28,15.1,36.23,0.046
+704,Albertsons,United States,Food Markets,80.39,0.96,29.31,12.62,1.19,2.743
+705,Great Wall Motor,China,Consumer Durables,26.59,1.56,29.31,12.6,5.87,0.907
+706,Trip.com Group,China,Business Services & Supplies,7.41,2.37,33.23,37.46,31.98,0.223
+707,Eiffage,France,Construction,25.98,1.13,41.74,12.11,4.35,0.622
+707,Nissan Motor,Japan,Consumer Durables,83.55,0.7,127.86,8.13,0.84,0.653
+709,KLA,United States,Technology Hardware & Equipment,10.84,3.21,15.0,92.31,29.61,0.723
+710,Inner Mongolia Yili,China,"Food, Drink & Tobacco",16.25,1.65,21.47,25.44,10.15,0.757
+711,Tokyo Electric Power,Japan,Utilities,44.73,1.05,92.58,4.85,2.35,0.483
+712,New China Life Insurance,China,Insurance,10.65,1.36,205.71,11.46,12.77,0.052
+713,Vedanta Limited,India,Materials,17.69,1.54,24.48,18.9,8.71,0.723
+714,Edp-energias De Portugal,Portugal,Utilities,16.41,0.87,58.43,15.9,5.3,0.281
+715,Nintendo,Japan,IT Software & Services,8.14,2.11,21.55,92.19,25.92,0.378
+716,Brookfield Wealth Solutions,Bermuda,Diversified Financials,14.26,1.13,126.24,10.7,7.92,0.113
+717,Assa Abloy,Sweden,Consumer Durables,14.37,1.38,21.84,33.27,9.6,0.658
+718,China Resources Power,Hong Kong,Utilities,13.49,1.84,46.66,12.51,13.64,0.289
+719,Rogers Communications,Canada,Telecommunications Services,14.87,1.26,50.81,13.54,8.47,0.293
+720,Yankuang Energy Group,China,Materials,17.3,1.95,48.82,9.94,11.27,0.354
+721,PulteGroup,United States,Construction,17.89,2.94,17.34,20.42,16.43,1.032
+722,Quanta Services,United States,Construction,23.67,0.9,18.68,42.6,3.8,1.267
+723,WW Grainger,United States,Trading Companies,17.17,1.91,8.83,48.84,11.12,1.945
+724,Keyence,Japan,Technology Hardware & Equipment,6.95,2.62,22.0,103.28,37.7,0.316
+725,Spotify Technology,Luxembourg,IT Software & Services,16.95,1.23,12.43,124.28,7.26,1.364
+726,Compagnie de l'Odet,France,Transportation,19.5,2.47,65.06,6.42,12.67,0.3
+727,Hong Kong Exchanges,Hong Kong,Diversified Financials,2.87,1.67,49.13,55.17,58.19,0.058
+728,Bancolombia,Colombia,Banking,10.92,1.54,84.49,11.98,14.1,0.129
+728,Interactive Brokers Group,United States,Diversified Financials,9.58,0.79,157.67,18.44,8.25,0.061
+730,Global Payments,United States,Business Services & Supplies,10.11,1.57,46.89,17.79,15.53,0.216
+731,Li Auto,China,Consumer Durables,20.07,1.12,22.24,23.76,5.58,0.902
+732,VICI Properties,United States,Diversified Financials,3.85,2.68,45.37,34.05,69.61,0.085
+733,Samsung Fire & Marine,South Korea,Insurance,15.19,1.52,59.28,10.66,10.01,0.256
+734,MTR,Hong Kong,Transportation,7.69,2.02,47.31,21.15,26.27,0.163
+735,Tenaga Nasional,Malaysia,Utilities,12.4,1.03,49.03,18.07,8.31,0.253
+736,Fresenius,Germany,Health Care Equipment & Services,23.97,0.51,45.1,25.52,2.13,0.531
+736,Sumitomo Electric,Japan,Consumer Durables,30.51,1.23,29.51,12.03,4.03,1.034
+738,EXOR,Netherlands,Diversified Financials,1.93,29.51,41.73,20.03,1529.02,0.046
+739,Roper Technologies,United States,IT Software & Services,7.04,1.55,31.34,59.89,22.02,0.225
+740,Raiffeisen Bank International,Austria,Banking,15.61,1.13,206.95,8.64,7.24,0.075
+741,Fortis (Canada),Canada,Utilities,8.4,1.23,52.19,24.36,14.64,0.161
+742,Eversource Energy,United States,Utilities,11.9,0.81,59.59,21.24,6.81,0.2
+743,Dow,United States,Chemicals,42.63,0.28,57.5,21.13,0.66,0.741
+744,CLP Holdings,Hong Kong,Utilities,11.66,1.5,30.09,21.46,12.86,0.388
+745,Alcon,Switzerland,Health Care Equipment & Services,9.91,1.02,30.35,46.8,10.29,0.327
+746,Coinbase,United States,Diversified Financials,7.23,2.58,23.02,53.22,35.68,0.314
+747,Equinix,United States,Diversified Financials,8.75,0.82,35.09,81.98,9.37,0.249
+748,Chongqing Changan Auto,China,Consumer Durables,21.16,1.04,27.57,16.79,4.91,0.768
+749,Sinopharm Group,China,Health Care Equipment & Services,81.22,0.98,53.82,7.01,1.21,1.509
+750,TransDigm Group,United States,Aerospace & Defense,8.16,1.64,21.52,77.29,20.1,0.379
+751,Aluminum Corp of China,China,Trading Companies,32.94,1.71,29.58,9.5,5.19,1.114
+752,Chubu Electric Power,Japan,Utilities,23.53,1.41,44.49,9.23,5.99,0.529
+753,Saudi Electricity,Saudi Arabia,Utilities,23.63,-0.51,145.58,16.82,-2.16,0.162
+754,China Merchants Shekou Industrial Zone Holdings,China,Construction,23.9,0.56,117.86,11.65,2.34,0.203
+755,China Taiping Insurance,Hong Kong,Insurance,20.54,0.95,223.27,4.88,4.63,0.092
+756,PPG,United States,Chemicals,17.41,1.4,19.43,23.28,8.04,0.896
+757,Mizrahi Tefahot Bank,Israel,Banking,7.71,1.47,133.28,13.11,19.07,0.058
+758,HCLTech,India,IT Software & Services,13.85,2.06,12.35,50.16,14.87,1.121
+759,Singapore Airlines,Singapore,Transportation,14.43,1.47,31.95,15.1,10.19,0.452
+760,Simon Property Group,United States,Business Services & Supplies,5.96,2.41,32.41,51.11,40.44,0.184
+761,Palo Alto Networks,United States,IT Software & Services,8.57,1.25,20.95,118.5,14.59,0.409
+762,Sika,Switzerland,Chemicals,13.36,1.41,17.89,39.74,10.55,0.747
+763,TELUS,Canada,Telecommunications Services,14.7,0.72,40.34,22.67,4.9,0.364
+764,Kuehne & Nagel International,Switzerland,Transportation,28.16,1.34,12.94,26.97,4.76,2.176
+765,RenaissanceRe Holdings,Bermuda,Insurance,12.52,1.64,47.84,11.53,13.1,0.262
+766,Hanwha Aerospace,South Korea,Aerospace & Defense,8.87,1.69,29.44,26.07,19.05,0.301
+766,NASDAQ,United States,Diversified Financials,7.81,1.28,30.65,43.27,16.39,0.255
+768,Hikvision,China,Technology Hardware & Equipment,12.82,1.68,17.34,35.57,13.1,0.739
+769,BPER Banca,Italy,Banking,8.26,1.52,145.58,11.34,18.4,0.057
+770,Bunge Global,United States,"Food, Drink & Tobacco",53.11,1.14,24.9,10.84,2.15,2.133
+771,Eletrobrás,Brazil,Utilities,7.45,1.93,46.92,18.63,25.91,0.159
+772,Aptiv,Ireland,Capital Goods,19.71,1.79,23.46,12.83,9.08,0.84
+772,Public Bank,Malaysia,Banking,5.38,1.56,121.41,19.13,29.0,0.044
+774,Sampo,Finland,Insurance,11.52,1.25,25.35,26.51,10.85,0.454
+775,Omnicom Group,United States,Media,15.75,1.45,28.11,14.62,9.21,0.56
+776,East Money Information,China,IT Software & Services,2.18,1.44,45.71,44.86,66.06,0.048
+776,Kasikornbank,Thailand,Banking,8.99,1.4,128.38,10.87,15.57,0.07
+778,Fidelity National Information (FIS),United States,IT Software & Services,10.13,0.81,33.78,41.98,8.0,0.3
+779,Ameren,United States,Utilities,7.62,1.18,44.6,26.55,15.49,0.171
+779,Huishang Bank,China,Banking,10.35,2.02,276.12,5.25,19.52,0.037
+781,Molina Healthcare,United States,Drugs & Biotechnology,41.84,1.18,16.39,17.2,2.82,2.553
+782,Guotai Junan Securities,China,Diversified Financials,6.81,1.71,143.54,12.58,25.11,0.047
+783,CenterPoint Energy,United States,Utilities,8.94,0.97,44.49,24.89,10.85,0.201
+784,Nidec,Japan,Capital Goods,17.1,1.1,22.24,19.99,6.43,0.769
+785,Beijing-Shanghai High-Speed Railway,China,Transportation,5.82,1.75,40.38,39.24,30.07,0.144
+786,Mitsui OSK Lines,Japan,Transportation,11.41,2.81,29.42,12.79,24.63,0.388
+787,eBay,United States,Retailing,10.34,1.98,19.36,31.61,19.15,0.534
+787,Western Digital,United States,"Semiconductors, Electronics, Electrical Engineering",15.6,1.55,25.46,14.18,9.94,0.613
+789,Thomson Reuters,Canada,IT Software & Services,7.26,2.21,18.44,81.79,30.44,0.394
+790,Ryanair Holdings,Ireland,Transportation,14.95,1.8,16.95,24.28,12.04,0.882
+791,Hilton Worldwide Holdings,United States,"Hotels, Restaurants & Leisure",11.17,1.53,16.52,52.62,13.7,0.676
+792,Dubai Islamic Bank,United Arab Emirates,Banking,6.19,2.08,96.72,14.66,33.6,0.064
+793,Akbank,Turkey,Banking,18.52,1.29,75.03,6.97,6.97,0.247
+794,DuPont De Nemours,United States,Chemicals,12.39,0.7,36.64,27.49,5.65,0.338
+795,Shanghai Rural Commercial Bank,China,Banking,6.76,1.7,212.35,11.44,25.15,0.032
+795,ZTE,China,Technology Hardware & Equipment,16.96,1.13,30.05,13.69,6.66,0.564
+797,Volvo Car,Sweden,Consumer Durables,37.85,1.46,36.65,5.56,3.86,1.033
+798,Magna International,Canada,Consumer Durables,42.83,1.01,31.04,9.59,2.36,1.38
+799,ASE Technology Holding,Taiwan,Semiconductors,18.54,1.01,22.59,18.38,5.45,0.821
+799,Banca MPS,Italy,Banking,7.29,2.11,127.04,10.31,28.94,0.057
+801,Zoetis,United States,Drugs & Biotechnology,9.26,2.49,14.24,68.46,26.89,0.65
+802,Realty Income,United States,Diversified Financials,5.3,0.86,68.83,50.73,16.23,0.077
+803,Shopify,Canada,IT Software & Services,8.9,2.05,13.92,125.78,23.03,0.639
+804,Centrica,United Kingdom,Oil & Gas Operations,25.45,1.7,23.46,10.35,6.68,1.085
+804,Chipotle Mexican Grill,United States,"Hotels, Restaurants & Leisure",11.49,1.56,9.04,70.18,13.58,1.271
+804,Grupo Inbursa,Mexico,Banking,8.07,1.87,39.56,16.87,23.17,0.204
+807,Tenaris,Luxembourg,Materials,12.52,2.04,20.45,18.52,16.29,0.612
+808,Credicorp,Peru,Banking,7.21,1.47,68.17,15.74,20.39,0.106
+808,Expedia Group,United States,Business Services & Supplies,13.69,1.23,22.39,20.63,8.98,0.611
+810,Motorola Solutions,United States,Technology Hardware & Equipment,10.82,1.58,14.6,71.83,14.6,0.741
+811,Hanwha,South Korea,Chemicals,40.81,0.57,171.2,3.02,1.4,0.238
+811,SM Investments,Philippines,Retailing,10.56,1.44,29.37,18.67,13.64,0.36
+813,Jardine Matheson,Bermuda,Conglomerates,35.78,-0.47,86.78,12.95,-1.31,0.412
+814,Cintas,United States,Business Services & Supplies,10.14,1.77,9.61,84.15,17.46,1.055
+815,Alinma Bank,Saudi Arabia,Banking,5.27,1.55,73.67,19.99,29.41,0.072
+816,Mashreq Bank,United Arab Emirates,Banking,6.55,2.43,72.81,12.94,37.1,0.09
+817,TDK,Japan,Technology Hardware & Equipment,14.23,1.1,24.09,19.35,7.73,0.591
+818,Ashtead Group,United Kingdom,Business Services & Supplies,10.88,1.52,21.93,23.56,13.97,0.496
+819,Anhui Conch Cement,China,Construction,12.65,1.12,34.88,15.21,8.85,0.363
+819,Mediobanca,Italy,Banking,6.16,1.43,103.46,16.31,23.21,0.06
+821,ITC,India,"Food, Drink & Tobacco",9.07,2.41,11.23,62.71,26.57,0.808
+822,H&M - Hennes & Mauritz,Sweden,Retailing,22.15,1.03,16.58,23.43,4.65,1.336
+823,China Reinsurance Group,China,Insurance,15.72,1.47,69.64,4.82,9.35,0.226
+824,Korea Shipbuilding & Offshore Engineering,South Korea,Capital Goods,19.83,1.14,24.94,13.06,5.75,0.795
+825,Huatai Securities,China,Diversified Financials,5.64,2.03,111.56,13.51,35.99,0.051
+826,Live Nation Entertainment,United States,Media,23.16,0.65,19.64,30.68,2.81,1.179
+827,Otis Worldwide,United States,Construction,14.17,1.53,11.18,36.77,10.8,1.267
+828,Murata Manufacturing,Japan,Technology Hardware & Equipment,11.37,1.37,19.42,28.72,12.05,0.585
+828,PPL,United States,Utilities,8.46,0.89,41.07,26.55,10.52,0.206
+830,Daqin Railway,China,Transportation,10.43,1.31,29.9,18.59,12.56,0.349
+830,Grasim Industries,India,Construction,16.73,0.46,53.51,21.77,2.75,0.313
+832,WH Group,Hong Kong,"Food, Drink & Tobacco",25.94,1.61,19.84,11.35,6.21,1.307
+833,Super Micro Computer,United States,Technology Hardware & Equipment,20.77,1.5,9.73,21.64,7.22,2.135
+834,American Airlines Group,United States,Transportation,54.19,0.68,62.61,6.43,1.25,0.866
+835,STMicroelectronics,Switzerland,Semiconductors,12.31,1.1,24.92,20.57,8.94,0.494
+836,Las Vegas Sands,United States,"Hotels, Restaurants & Leisure",11.2,1.3,21.25,25.36,11.61,0.527
+837,Koç Holding,Turkey,Oil & Gas Operations,66.63,0.03,110.52,9.6,0.05,0.603
+838,Daiwa Securities,Japan,Diversified Financials,9.26,1.08,233.57,9.25,11.66,0.04
+838,Saudi Arabian Mining,Saudi Arabia,Materials,8.67,0.77,30.63,46.16,8.88,0.283
+840,Julius Baer Group,Switzerland,Diversified Financials,7.12,1.16,115.94,12.84,16.29,0.061
+841,Joint Stock Commercial Bank for Foreign Trade of Vietnam,Vietnam,Banking,4.66,1.35,81.85,18.46,28.97,0.057
+842,Mitsubishi UFJ Lease,Japan,Business Services & Supplies,13.71,0.86,75.11,9.99,6.27,0.183
+842,Verbund,Austria,Utilities,8.92,2.03,19.65,26.09,22.76,0.454
+844,Southwest Airlines,United States,Transportation,27.58,0.55,33.21,15.2,1.99,0.83
+845,Biogen,United States,Drugs & Biotechnology,9.27,1.63,28.05,17.39,17.58,0.33
+846,BDO Unibank,Philippines,Banking,6.31,1.43,84.33,15.09,22.66,0.075
+846,CP All,Thailand,Food Markets,27.18,0.71,27.69,13.45,2.61,0.982
+848,Sanlam,South Africa,Insurance,12.78,1.21,60.04,9.25,9.47,0.213
+849,The Hershey Company,United States,"Food, Drink & Tobacco",11.2,2.22,12.95,33.07,19.82,0.865
+850,Mega Financial Holding,Taiwan,Banking,5.6,1.08,142.49,17.09,19.29,0.039
+851,St. James's Place,United Kingdom,Insurance,33.07,0.51,244.06,6.75,1.54,0.135
+852,Arista Networks,United States,Technology Hardware & Equipment,7.0,2.85,14.04,97.83,40.71,0.499
+853,Power Grid of India,India,Utilities,5.44,1.86,30.46,33.34,34.19,0.179
+854,Anta Sports Products,China,Household & Personal Products,9.84,2.17,15.43,33.06,22.05,0.638
+855,Smurfit Westrock,Ireland,Materials,21.11,0.32,43.76,22.04,1.52,0.482
+856,Walgreens Boots Alliance,United States,Retailing,151.94,-5.78,70.22,9.52,-3.8,2.164
+857,Abu Dhabi Islamic Bank,United Arab Emirates,Banking,4.64,1.55,66.3,17.44,33.41,0.07
+858,China Vanke,China,Construction,47.81,-6.86,176.22,8.74,-14.35,0.271
+859,Vienna Insurance Group,Austria,Insurance,15.41,0.7,53.01,11.98,4.54,0.291
+860,Absa Group,South Africa,Banking,12.07,1.17,109.63,7.45,9.69,0.11
+861,Ally Financial,United States,Banking,15.74,0.53,193.33,10.11,3.37,0.081
+862,KGI Financial Holding,Taiwan,Insurance,11.71,1.04,120.43,8.3,8.88,0.097
+863,Sandvik,Sweden,Capital Goods,11.58,1.38,17.47,26.35,11.92,0.663
+864,Bank Of Chengdu,China,Banking,6.32,1.74,174.12,10.31,27.53,0.036
+865,Moody's,United States,Business Services & Supplies,7.23,2.11,15.1,78.91,29.18,0.479
+866,LG Chem,South Korea,Chemicals,35.87,-0.51,63.76,12.23,-1.42,0.563
+867,Genuine Parts,United States,Trading Companies,23.57,0.85,19.82,16.19,3.61,1.189
+868,Kellanova,United States,"Food, Drink & Tobacco",12.75,1.34,15.63,28.52,10.51,0.816
+869,Chongqing Rural Bank,China,Banking,7.37,1.62,222.06,8.52,21.98,0.033
+870,Venture Global,United States,Oil & Gas Operations,4.97,1.69,43.49,20.88,34.0,0.114
+871,BCE,Canada,Telecommunications Services,17.82,0.25,51.09,19.97,1.4,0.349
+872,HAL Trust,Netherlands,Diversified Financials,13.57,1.31,28.31,11.89,9.65,0.479
+873,SK,South Korea,Diversified Financials,91.73,-1.06,146.03,5.0,-1.16,0.628
+874,SK Innovation,South Korea,Oil & Gas Operations,54.79,-1.66,75.08,9.89,-3.03,0.73
+875,CDW,United States,IT Software & Services,21.0,1.08,14.68,20.81,5.14,1.431
+876,CMS Energy,United States,Utilities,7.79,1.02,36.3,21.59,13.09,0.215
+877,CK Asset Holdings,Hong Kong,Construction,6.04,1.75,64.6,14.23,28.97,0.093
+878,Steel Dynamics,United States,Materials,17.22,1.17,15.93,19.09,6.79,1.081
+879,Semiconductor Manufacturing International,China,Semiconductors,7.99,0.51,48.42,46.38,6.38,0.165
+879,Westinghouse Air Brake Technologies,United States,Capital Goods,10.5,1.11,19.1,31.49,10.57,0.55
+881,Xiamen C&D,China,Transportation,96.97,0.41,105.2,4.28,0.42,0.922
+882,Tata Steel,India,Materials,26.41,0.33,33.51,20.27,1.25,0.788
+883,Bank Pekao,Poland,Banking,5.77,1.6,80.92,13.38,27.73,0.071
+883,Idemitsu Kosan,Japan,Oil & Gas Operations,60.69,0.77,32.76,7.88,1.27,1.853
+885,Halkbank,Turkey,Banking,22.24,0.67,88.91,3.73,3.01,0.25
+885,International Paper,United States,Materials,18.62,0.56,22.8,25.0,3.01,0.817
+887,Flex,United States,Technology Hardware & Equipment,25.58,1.01,18.27,13.49,3.95,1.4
+888,Renesas Electronics,Japan,Semiconductors,8.56,1.08,28.06,22.15,12.62,0.305
+889,China Merchants Securities,China,Diversified Financials,4.2,1.36,98.8,13.57,32.38,0.043
+890,Lululemon Athletica,Canada,Household & Personal Products,10.59,1.81,7.6,32.32,17.09,1.393
+891,Corning,United States,Technology Hardware & Equipment,13.12,0.51,27.73,37.85,3.89,0.473
+892,Jiangxi Copper,China,Materials,72.15,0.96,26.46,5.71,1.33,2.727
+893,TD SYNNEX,United States,Trading Companies,59.01,0.68,28.8,9.32,1.15,2.049
+894,Robinhood Markets,United States,Diversified Financials,2.97,1.41,26.19,43.79,47.47,0.113
+895,Ericsson,Sweden,"Telecommunications Services, Cable Supplier",23.46,0.15,27.67,27.49,0.64,0.848
+896,Phoenix Group Holdings,United Kingdom,Insurance,31.97,-1.43,385.56,7.81,-4.47,0.083
+897,Delta Electronics,Taiwan,Technology Hardware & Equipment,13.11,1.1,16.22,26.41,8.39,0.808
+898,Naver,South Korea,IT Software & Services,7.87,1.41,25.93,20.05,17.92,0.304
+899,JSW Steel,India,Materials,20.35,0.39,27.82,29.42,1.92,0.731
+900,SCB X Public Company,Thailand,Banking,6.43,1.29,102.15,11.64,20.06,0.063
+901,Eurobank Ergasias,Greece,Banking,6.45,1.57,104.74,10.4,24.34,0.062
+901,Wipro,India,IT Software & Services,10.54,1.55,15.05,29.48,14.71,0.7
+903,JFE Holdings,Japan,Materials,32.9,0.89,36.18,7.31,2.71,0.909
+904,Seres Group,China,Consumer Durables,19.63,0.83,12.93,28.93,4.23,1.518
+905,Public Storage,United States,Diversified Financials,4.7,2.07,19.75,51.03,44.04,0.238
+906,Indian Bank,India,Banking,8.4,1.26,97.38,8.97,15.0,0.086
+907,Best Buy,United States,Retailing,41.53,0.93,14.78,14.31,2.24,2.81
+908,AES,United States,Utilities,12.28,1.69,47.41,7.16,13.76,0.259
+909,Rakuten,Japan,Retailing,15.04,-1.07,168.71,12.06,-7.11,0.089
+910,LG Electronics,South Korea,Consumer Durables,64.14,0.5,44.79,8.97,0.78,1.432
+910,Sumitomo Realty,Japan,Construction,6.76,1.18,42.37,17.72,17.46,0.16
+912,Schindler Holding,Switzerland,Capital Goods,12.76,1.08,13.24,35.57,8.46,0.964
+913,SDIC Power Holdings,China,Utilities,7.98,1.0,41.17,16.44,12.53,0.194
+914,Essity,Sweden,Household & Personal Products,13.69,1.18,17.05,19.07,8.62,0.803
+915,Rongsheng Petrochemical,China,Trading Companies,41.9,0.1,51.84,10.79,0.24,0.808
+916,Korea Gas,South Korea,Oil & Gas Operations,28.17,0.84,39.17,2.3,2.98,0.719
+916,Sichuan Road & Bridge,China,Construction,14.85,1.0,32.85,10.48,6.73,0.452
+918,Ferrari,Italy,Consumer Durables,7.22,1.65,9.83,81.78,22.85,0.734
+919,Tractor Supply,United States,Retailing,14.96,1.08,10.38,26.54,7.22,1.441
+920,Grupo Galicia,Argentina,Banking,10.78,1.62,31.74,10.39,15.03,0.34
+921,Leidos,United States,IT Software & Services,16.66,1.25,13.1,18.68,7.5,1.272
+922,Sungrow Power Supply,China,Semiconductors,11.62,1.77,16.93,16.74,15.23,0.686
+923,Legend Holding,China,Diversified Financials,71.26,0.02,95.35,2.29,0.03,0.747
+924,Db Insurance,South Korea,Insurance,13.5,1.36,45.18,3.65,10.07,0.299
+925,Helvetia Holding,Switzerland,Insurance,13.34,0.55,69.71,11.52,4.12,0.191
+926,Legrand,France,Technology Hardware & Equipment,9.36,1.26,16.65,28.92,13.46,0.562
+927,Galp Energia,Portugal,Oil & Gas Operations,23.05,1.12,17.41,11.97,4.86,1.324
+928,GAIL India,India,Oil & Gas Operations,16.52,1.49,15.39,14.37,9.02,1.073
+929,Philips,Netherlands,Health Care Equipment & Services,19.49,-0.76,30.33,23.2,-3.9,0.643
+930,Yuanta Financial Holding,Taiwan,Diversified Financials,6.09,1.12,113.34,12.04,18.39,0.054
+931,Greenland Holdings Group,China,Construction,36.21,-1.64,152.32,3.53,-4.53,0.238
+932,Bangkok Bank,Thailand,Banking,7.69,1.36,136.43,7.71,17.69,0.056
+933,Dassault Aviation,France,Aerospace & Defense,6.75,1.0,30.15,26.37,14.81,0.224
+934,Israel Discount Bank,Israel,Banking,7.21,1.16,119.81,9.19,16.09,0.06
+935,Rheinmetall,Germany,Aerospace & Defense,10.55,0.78,15.19,70.27,7.39,0.695
+936,dsm-firmenich,Switzerland,"Construction, Chemicals, Raw Materials",13.85,0.27,35.26,28.02,1.95,0.393
+937,Euronext,Netherlands,Diversified Financials,1.74,0.63,289.01,16.69,36.21,0.006
+937,Grupo Bimbo,Mexico,"Food, Drink & Tobacco",22.24,0.68,20.05,15.12,3.06,1.109
+939,Martin Marietta Materials,United States,Construction,6.54,2.0,18.58,30.57,30.58,0.352
+940,Aisin Seiki,Japan,Consumer Durables,32.12,0.71,28.65,9.12,2.21,1.121
+941,Country Garden Holdings,China,Construction,35.12,-4.56,141.91,1.57,-12.98,0.247
+942,Vonovia,Germany,Construction,7.93,-0.97,93.44,26.98,-12.23,0.085
+943,Monster Beverage,United States,"Food, Drink & Tobacco",7.49,1.51,7.72,57.09,20.16,0.97
+944,Restaurant Brands International,Canada,"Hotels, Restaurants & Leisure",8.41,1.02,24.63,20.43,12.13,0.341
+945,Aena,Spain,Transportation,6.23,2.09,17.58,36.83,33.55,0.354
+946,American Water Works,United States,Utilities,4.68,1.05,33.85,28.08,22.44,0.138
+946,Prysmian,Italy,Capital Goods,18.42,0.79,18.85,15.68,4.29,0.977
+948,MGM Resorts,United States,"Hotels, Restaurants & Leisure",17.24,0.74,42.23,8.96,4.29,0.408
+948,Wen's Foodstuff Group,China,"Food, Drink & Tobacco",14.86,1.73,13.1,15.33,11.64,1.134
+950,HMM,South Korea,Transportation,8.58,2.74,22.99,11.54,31.93,0.373
+951,SingTel,Singapore,Telecommunications Services,10.51,-0.08,35.23,47.22,-0.76,0.298
+952,KeyCorp,United States,Banking,9.27,0.02,188.69,16.13,0.22,0.049
+953,Telenor,Norway,Telecommunications Services,7.43,1.8,20.15,19.64,24.23,0.369
+954,Guosen Securities,China,Diversified Financials,3.41,1.14,68.71,14.09,33.43,0.05
+955,Coles Group,Australia,Food Markets,29.36,0.73,12.51,18.18,2.49,2.347
+956,Sany Heavy Industry,China,Capital Goods,10.83,0.83,21.08,22.06,7.66,0.514
+957,Bank of India,India,Banking,9.15,1.02,122.11,6.15,11.15,0.075
+958,Kone,Finland,Construction,12.01,1.03,9.73,29.83,8.58,1.234
+959,Snam,Italy,Oil & Gas Operations,3.84,1.36,37.14,18.84,35.42,0.103
+960,Vertex Pharmaceuticals,United States,Drugs & Biotechnology,10.98,-0.54,23.09,126.96,-4.92,0.476
+961,Coupang,United States,Retailing,30.27,0.15,15.81,42.32,0.5,1.915
+962,SBI Holdings,Japan,Diversified Financials,8.88,0.85,196.69,7.76,9.57,0.045
+963,Annaly Capital Management,United States,Diversified Financials,6.36,1.0,103.56,11.48,15.72,0.061
+964,Banque Saudi Fransi,Saudi Arabia,Banking,5.02,1.21,77.92,12.21,24.1,0.064
+965,Shanghai International Port,China,Transportation,5.17,2.08,29.05,17.53,40.23,0.178
+966,Lonza Group,Switzerland,Drugs & Biotechnology,7.46,0.72,22.11,48.63,9.65,0.337
+967,Flutter Entertainment,United States,"Hotels, Restaurants & Leisure",14.05,0.04,24.51,41.22,0.28,0.573
+968,Jeronimo Martins,Portugal,Food Markets,36.2,0.65,15.84,15.24,1.8,2.285
+969,Tohoku Electric Power,Japan,Utilities,17.7,1.04,34.39,3.51,5.88,0.515
+970,Givaudan,Switzerland,"Food, Drink & Tobacco",8.42,1.24,13.35,43.09,14.73,0.631
+970,Synopsys,United States,IT Software & Services,6.07,2.11,13.04,69.06,34.76,0.465
+972,Qatar Islamic Bank,Qatar,Banking,2.42,1.28,58.12,13.3,52.89,0.042
+973,Asustek Computer,Taiwan,Technology Hardware & Equipment,18.28,0.98,16.98,13.5,5.36,1.077
+973,Waste Connections,Canada,Business Services & Supplies,9.08,0.63,20.25,50.23,6.94,0.448
+975,E.Sun Financial,Taiwan,Banking,4.4,0.81,124.09,13.55,18.41,0.035
+976,Molson Coors Brewing,United States,"Food, Drink & Tobacco",11.63,1.12,26.06,11.51,9.63,0.446
+977,Penske Automotive,United States,Retailing,30.45,0.92,17.48,10.5,3.02,1.742
+978,LPL Financial Holdings,United States,Diversified Financials,12.38,1.06,13.62,25.16,8.56,0.909
+979,Attijariwafa Bank,Morocco,Banking,4.84,0.96,71.7,14.44,19.83,0.068
+980,Dassault Systemes,France,IT Software & Services,6.75,1.26,16.57,48.61,18.67,0.407
+980,Uni-President,Taiwan,Food Markets,20.48,0.64,21.66,13.32,3.12,0.946
+982,Arab National Bank,Saudi Arabia,Banking,4.57,1.32,66.08,11.85,28.88,0.069
+983,Mazda Motor,Japan,Consumer Durables,32.68,0.88,25.24,3.83,2.69,1.295
+983,XCMG Construction Machinery,China,Capital Goods,12.42,0.8,23.66,14.63,6.44,0.525
+985,East West Bancorp,United States,Banking,4.49,1.17,76.17,11.75,26.06,0.059
+985,Yum! Brands,United States,"Hotels, Restaurants & Leisure",7.55,1.49,6.73,41.02,19.74,1.122
+987,Banca Mediolanum,Italy,Banking,4.69,1.21,89.21,11.03,25.8,0.053
+988,Techtronic Industries,Hong Kong,Consumer Durables,14.62,1.12,12.89,18.52,7.66,1.134
+989,Teva Pharmaceutical,Israel,Drugs & Biotechnology,16.53,-1.64,39.33,16.53,-9.92,0.42
+990,Lithia Motors,United States,Retailing,36.85,0.85,23.48,7.69,2.31,1.569
+990,NVR,United States,Construction,10.41,1.59,6.2,21.0,15.27,1.679
+992,CGI,Canada,IT Software & Services,10.85,1.27,12.46,23.72,11.71,0.871
+993,Indian Railway Finance,India,Business Services & Supplies,3.22,0.78,56.23,19.68,24.22,0.057
+994,Constellation Software,Canada,IT Software & Services,10.07,0.73,12.86,74.65,7.25,0.783
+994,TCL,China,Technology Hardware & Equipment,22.66,0.3,56.13,10.52,1.32,0.404
+996,Dover,United States,Capital Goods,7.96,2.3,12.65,23.16,28.89,0.629
+997,China Bohai Bank,China,Banking,9.15,0.73,253.06,2.13,7.98,0.036
+998,Commercial Bank For Investment & Development Of Vietnam,Vietnam,Banking,6.88,0.98,108.33,9.44,14.24,0.064
+999,China National Chemical,China,Construction,25.21,0.77,32.02,6.22,3.05,0.787
+1000,Sunshine Insurance Group,China,Insurance,12.18,0.76,79.7,6.24,6.24,0.153
+1001,Cemex,Mexico,Construction,16.47,0.92,28.29,9.0,5.59,0.582
+1001,China Galaxy Securities,China,Diversified Financials,4.71,1.23,101.03,10.21,26.11,0.047
+1003,Fortinet,United States,IT Software & Services,5.96,1.75,9.76,78.28,29.36,0.611
+1003,Telkom Indonesia,Indonesia,Telecommunications Services,9.46,1.49,18.62,15.3,15.75,0.508
+1005,Bankinter,Spain,Banking,5.95,1.03,126.3,10.48,17.31,0.047
+1005,Fosun International,China,Insurance,26.7,-0.6,109.13,4.22,-2.25,0.245
+1007,AppLovin,United States,IT Software & Services,4.71,1.58,5.89,93.67,33.55,0.8
+1007,Howmet Aerospace,United States,Aerospace & Defense,7.43,1.16,10.52,54.91,15.61,0.706
+1009,China Three Gorges Renewables (Group),China,Utilities,3.99,0.95,48.47,16.84,23.81,0.082
+1010,Vestas Wind Systems,Denmark,Capital Goods,18.71,0.54,25.52,13.32,2.89,0.733
+1011,Labcorp Holdings,United States,Health Care Equipment & Services,13.01,0.75,18.38,19.1,5.76,0.708
+1012,Beiersdorf,Germany,Household & Personal Products,10.65,0.99,13.57,30.41,9.3,0.785
+1013,GF Securities,China,Diversified Financials,5.07,1.21,103.95,9.86,23.87,0.049
+1014,Darden Restaurants,United States,"Hotels, Restaurants & Leisure",11.76,1.05,12.56,23.3,8.93,0.936
+1014,EMCOR Group,United States,Business Services & Supplies,14.57,1.01,8.01,18.66,6.93,1.819
+1016,Tokyo Gas,Japan,Oil & Gas Operations,17.2,0.6,24.76,12.66,3.49,0.695
+1017,Shanghai Pharmaceuticals,China,Drugs & Biotechnology,38.14,0.63,30.39,5.15,1.65,1.255
+1018,Pembina Pipeline,Canada,Oil & Gas Operations,5.34,1.36,25.01,22.36,25.47,0.214
+1019,M&G,United Kingdom,Diversified Financials,18.23,-0.46,230.72,6.42,-2.52,0.079
+1020,Fastenal,United States,Trading Companies,7.61,1.15,4.87,46.31,15.11,1.563
+1021,Arca Continental,Mexico,"Food, Drink & Tobacco",12.83,1.04,14.72,18.47,8.11,0.872
+1022,Swire Pacific,Hong Kong,"Food, Drink & Tobacco",10.51,0.55,61.35,11.53,5.23,0.171
+1023,Ametek,United States,Capital Goods,6.94,1.38,14.63,38.46,19.88,0.474
+1024,Extra Space Storage,United States,Diversified Financials,3.26,0.85,28.85,29.93,26.07,0.113
+1025,Atmos Energy,United States,Utilities,4.18,1.08,26.5,25.1,25.84,0.158
+1025,Itaúsa,Brazil,Diversified Financials,1.53,2.74,18.55,20.46,179.08,0.082
+1027,Sabanci Holding,Turkey,Conglomerate,26.81,-0.44,86.92,4.23,-1.64,0.308
+1028,Experian,Ireland,Business Services & Supplies,7.3,1.18,12.51,44.16,16.16,0.584
+1029,Kajima,Japan,Construction,17.8,0.75,21.61,10.9,4.21,0.824
+1030,Jefferies Financial,United States,Diversified Financials,9.74,0.64,70.22,9.65,6.57,0.139
+1031,UCB,Belgium,Drugs & Biotechnology,6.66,1.15,17.96,32.34,17.27,0.371
+1032,Krung Thai Bank,Thailand,Banking,6.05,1.28,110.86,8.67,21.16,0.055
+1033,Nippon Paint,Japan,Chemicals,10.82,0.84,19.54,17.27,7.76,0.554
+1034,Shaanxi Construction Engineering Group,China,Construction,21.86,0.54,49.66,2.16,2.47,0.44
+1035,DiDi Global,China,IT Software & Services,28.73,0.18,19.77,18.23,0.63,1.453
+1036,National Bank of Greece,Greece,Banking,3.96,1.25,77.62,9.85,31.57,0.051
+1037,HD HYUNDAI,South Korea,Capital Goods,50.5,0.37,50.18,3.76,0.73,1.006
+1038,KE Holdings,China,Construction,12.98,0.56,18.24,25.5,4.31,0.712
+1039,Builders FirstSource,United States,Retailing,16.4,1.08,10.83,13.8,6.59,1.514
+1040,Aldar Properties,United Arab Emirates,Construction,6.29,1.5,23.35,17.55,23.85,0.269
+1041,Xylem,United States,Capital Goods,8.56,0.89,16.49,28.25,10.4,0.519
+1042,Nongfu Spring,China,"Food, Drink & Tobacco",5.96,1.68,7.28,53.06,28.19,0.819
+1043,Chunghwa Telecom,Taiwan,Telecommunications Services,7.11,1.16,16.3,30.18,16.32,0.436
+1044,Paychex,United States,Business Services & Supplies,5.44,1.74,11.22,51.58,31.99,0.485
+1045,Vulcan Materials,United States,Construction,7.42,0.91,17.57,32.63,12.26,0.422
+1046,Nedbank,South Africa,Banking,8.89,0.93,75.17,6.22,10.46,0.118
+1047,Adani Enterprises,India,Trading Companies,11.96,0.44,21.69,31.76,3.68,0.551
+1047,Shin Kong Financial,Taiwan,Insurance,9.87,0.63,156.89,6.23,6.38,0.063
+1049,CNPC Capital,China,Banking,5.81,0.65,148.53,12.57,11.19,0.039
+1050,AntarChile,Chile,Diversified Financials,28.26,0.66,29.36,3.57,2.34,0.963
+1051,Shanghai Construction,China,Construction,41.56,0.3,53.12,3.21,0.72,0.782
+1052,First Financial Holding,Taiwan,Banking,5.42,0.79,143.5,10.77,14.58,0.038
+1053,Isuzu Motors,Japan,Automotive (Automotive and Suppliers),21.13,0.84,20.94,9.07,3.98,1.009
+1054,Zhejiang Zheneng Electric Power,China,Utilities,12.8,1.01,21.79,10.7,7.89,0.587
+1055,Banco Comercial Portugues,Portugal,Banking,6.0,0.98,105.77,9.77,16.33,0.057
+1055,Dick's Sporting Goods,United States,Retailing,13.44,1.17,11.37,14.99,8.71,1.182
+1057,Henderson Land,Hong Kong,Construction,3.24,0.81,68.39,13.45,25.0,0.047
+1058,Bank of Changsha,China,Banking,6.45,1.1,167.03,5.18,17.05,0.039
+1059,Zimmer Biomet,United States,Health Care Equipment & Services,7.68,0.9,21.36,20.08,11.72,0.36
+1060,Ulta Beauty,United States,Retailing,11.3,1.2,6.63,17.38,10.62,1.704
+1061,WPP,United Kingdom,Media,18.84,0.69,32.25,7.97,3.66,0.584
+1062,Copart,United States,Retailing,4.51,1.45,9.19,58.84,32.15,0.491
+1063,Digital Realty Trust,United States,Diversified Financials,5.63,0.43,45.08,53.84,7.64,0.125
+1064,Bank Negara Indonesia,Indonesia,Banking,5.55,1.35,70.2,9.31,24.32,0.079
+1065,Terna,Italy,Utilities,3.98,1.15,26.66,19.43,28.89,0.149
+1066,CarMax,United States,Retailing,26.35,0.5,27.69,9.93,1.9,0.952
+1067,AvalonBay Communities,United States,Diversified Financials,2.96,1.08,21.0,29.29,36.49,0.141
+1068,Carlsberg,Denmark,"Food, Drink & Tobacco",10.87,0.99,15.74,17.88,9.11,0.691
+1069,Jabil Circuit,United States,Capital Goods,27.45,0.48,17.4,15.77,1.75,1.578
+1070,Hua Nan Financial,Taiwan,Banking,4.49,0.72,129.52,11.19,16.04,0.035
+1071,MOL Hungarian Oil,Hungary,Oil & Gas Operations,25.11,0.9,21.33,5.46,3.58,1.177
+1072,Suncorp Group,Australia,Insurance,10.38,0.93,20.56,13.59,8.96,0.505
+1073,Sun Pharma Industries,India,Drugs & Biotechnology,6.17,1.37,10.52,50.18,22.2,0.587
+1074,Workday,United States,IT Software & Services,8.42,0.53,17.98,63.72,6.29,0.468
+1075,China National Building,China,Construction,25.27,0.33,67.68,3.89,1.31,0.373
+1076,Electronic Arts,United States,IT Software & Services,7.34,1.05,13.45,38.21,14.31,0.546
+1077,iA Financial Corporation,Canada,Diversified Financials,8.4,0.7,76.39,8.88,8.33,0.11
+1078,Air Canada,Canada,Transportation,16.25,1.26,21.7,3.45,7.75,0.749
+1079,Obayashi,Japan,Construction,16.53,0.81,19.5,10.62,4.9,0.848
+1080,Ingersoll Rand,United States,Capital Goods,7.24,0.84,18.01,30.22,11.6,0.402
+1081,China Huarong Asset Management,China,Diversified Financials,4.26,1.22,134.85,7.66,28.64,0.032
+1082,Amadeus IT Group,Spain,IT Software & Services,6.64,1.36,12.37,34.74,20.48,0.537
+1082,Dollar Tree,United States,Retailing,27.58,-3.03,18.64,17.33,-10.99,1.48
+1084,Shriram Finance,India,Business Services & Supplies,5.13,1.13,34.37,14.43,22.03,0.149
+1085,Garmin,Switzerland,Technology Hardware & Equipment,6.3,1.41,9.63,38.28,22.38,0.654
+1086,Korean Air,South Korea,Transportation,13.11,0.97,31.93,5.35,7.4,0.411
+1087,WEG,Brazil,Capital Goods,7.05,1.12,6.72,36.86,15.89,1.049
+1088,Mitsubishi Chemical,Japan,Chemicals,29.53,0.5,38.76,6.77,1.69,0.762
+1089,WTW,United Kingdom,Insurance,9.81,-0.05,28.06,30.03,-0.51,0.35
+1090,T Rowe Price,United States,Diversified Financials,7.09,2.04,13.66,19.66,28.77,0.519
+1090,Universal Health Services,United States,Health Care Equipment & Services,15.83,1.14,14.85,11.19,7.2,1.066
+1092,Shenzhen Mindray Bio-Medical Electronics,China,Health Care Equipment & Services,5.09,1.72,8.21,36.06,33.79,0.62
+1093,Alstom,France,Capital Goods,19.46,-0.27,37.88,10.88,-1.39,0.514
+1094,Edwards Lifesciences,United States,Health Care Equipment & Services,5.54,1.47,13.05,44.54,26.53,0.425
+1095,Quinenco,Chile,Banking,10.63,0.7,66.99,6.91,6.59,0.159
+1096,Quest Diagnostics,United States,Health Care Equipment & Services,10.16,0.89,15.8,19.4,8.76,0.643
+1097,Shanxi Xinghuacun Fen Wine Factory,China,"Food, Drink & Tobacco",4.2,1.71,7.09,35.37,40.71,0.592
+1098,Greentown China Holdings,China,Construction,22.11,0.22,69.57,3.38,1.0,0.318
+1099,Wuchan Zhongda Group,China,Trading Companies,80.88,0.45,28.86,3.44,0.56,2.802
+1100,Hydro One,Canada,Utilities,6.19,0.84,25.5,22.26,13.57,0.243
+1101,All Nippon Airways,Japan,Transportation,14.62,0.94,22.79,8.82,6.43,0.642
+1102,Voya Financial,United States,Insurance,8.05,0.67,153.0,5.68,8.32,0.053
+1103,Paramount,United States,Media,29.21,-6.19,46.17,7.87,-21.19,0.633
+1104,J Sainsbury,United Kingdom,Food Markets,41.81,0.44,31.04,8.0,1.05,1.347
+1105,United Microelectronics,Taiwan,Semiconductors,7.25,1.37,17.26,17.25,18.9,0.42
+1106,Jackson Financial,United States,Insurance,3.27,0.95,319.77,5.53,29.05,0.01
+1107,Cadence Design,United States,IT Software & Services,4.64,1.06,8.97,79.45,22.84,0.517
+1108,Equity Residential,United States,Diversified Financials,2.96,1.04,20.83,26.03,35.14,0.142
+1109,Bâloise Group,Switzerland,Insurance,10.39,0.44,88.25,10.1,4.23,0.118
+1109,China Resources Pharmaceutical Group,Hong Kong,Drugs & Biotechnology,35.8,0.47,35.31,3.98,1.31,1.014
+1111,Antofagasta,United Kingdom,Materials,6.61,0.83,22.64,22.28,12.56,0.292
+1111,Coca-Cola HBC,Switzerland,"Food, Drink & Tobacco",11.63,0.89,11.15,18.36,7.65,1.043
+1111,Modon Holding PSC,United Arab Emirates,Diversified Financials,1.77,2.56,20.67,13.53,144.63,0.086
+1114,Autodesk,United States,IT Software & Services,6.11,1.11,10.83,57.49,18.17,0.564
+1115,Wolters Kluwer,Netherlands,Business Services & Supplies,6.4,1.17,10.03,40.71,18.28,0.638
+1116,Top Frontier Investment Holdings,Philippines,Oil & Gas Operations,27.53,-0.19,48.88,0.38,-0.69,0.563
+1117,Cathay Pacific Airways,Hong Kong,Transportation,13.38,1.27,22.05,7.39,9.49,0.607
+1118,StoneX Group,United States,Diversified Financials,108.26,0.27,29.59,4.22,0.25,3.659
+1118,Textron,United States,Aerospace & Defense,13.87,0.83,16.94,12.43,5.98,0.819
+1120,Amcor,United Kingdom,Materials,13.54,0.8,16.16,13.79,5.91,0.838
+1121,Assurant,United States,Insurance,11.88,0.76,27.44,9.71,6.4,0.433
+1122,Metro,Canada,Food Markets,15.54,0.71,9.9,16.27,4.57,1.57
+1123,International Flavors & Fragrances,United States,"Food, Drink & Tobacco",11.48,0.24,28.67,19.5,2.09,0.4
+1123,Kyocera,Japan,Semiconductors,13.23,0.19,29.22,16.42,1.44,0.453
+1123,Taiwan Cooperative Financial,Taiwan,Banking,4.63,0.6,157.56,11.12,12.96,0.029
+1126,Rockwell Automation,United States,Capital Goods,8.09,0.92,10.94,28.09,11.37,0.739
+1127,Hoya,Japan,Health Care Equipment & Services,5.58,1.37,8.14,39.49,24.55,0.686
+1127,US Foods,United States,Food Markets,37.88,0.49,13.79,14.84,1.29,2.747
+1129,Performance Food Group,United States,Transportation,60.1,0.39,17.31,12.41,0.65,3.472
+1130,Evergy,United States,Utilities,5.82,0.87,33.6,15.61,14.95,0.173
+1131,Monolithic Power Systems,United States,Semiconductors,2.21,1.79,3.62,27.95,81.0,0.61
+1132,DaVita,United States,Health Care Equipment & Services,12.82,0.94,17.97,11.16,7.33,0.713
+1133,Agilent Technologies,United States,Health Care Equipment & Services,6.53,1.26,11.91,30.3,19.3,0.548
+1134,Vibra Energia,Brazil,Retailing,31.96,1.18,8.12,3.75,3.69,3.936
+1135,Bandai Namco Holdings,Japan,Consumer Durables,8.14,1.12,7.17,21.79,13.76,1.135
+1135,NiSource,United States,Oil & Gas Operations,5.46,0.76,32.47,18.57,13.92,0.168
+1137,Yum China Holdings,China,"Hotels, Restaurants & Leisure",11.3,0.91,11.12,17.09,8.05,1.016
+1138,Coterra Energy,United States,Oil & Gas Operations,5.46,1.12,21.83,19.39,20.51,0.25
+1139,Asahi Kasei,Japan,Chemicals,19.67,0.55,25.8,9.1,2.8,0.762
+1140,Adani Power Limited,India,Utilities,6.42,1.56,13.22,24.79,24.3,0.486
+1141,Luzhou Lao Jiao,China,"Food, Drink & Tobacco",3.89,1.98,9.48,25.25,50.9,0.41
+1142,The Estée Lauder Companies,United States,Household & Personal Products,15.12,-0.7,19.76,21.36,-4.63,0.765
+1143,Brown & Brown,United States,Insurance,4.81,0.98,17.8,32.8,20.37,0.27
+1144,Hexagon,Sweden,Technology Hardware & Equipment,5.84,1.11,18.48,25.88,19.01,0.316
+1145,NARI Technology Development,China,Capital Goods,7.63,1.04,11.96,25.08,13.63,0.638
+1146,Crown Castle International,United States,Diversified Financials,6.57,-3.9,32.74,43.63,-59.36,0.201
+1146,Gartner,United States,IT Software & Services,6.27,1.25,8.54,32.06,19.94,0.734
+1148,Santos,Australia,Oil & Gas Operations,5.47,1.22,30.87,12.18,22.3,0.177
+1149,Constellation Brands,United States,"Food, Drink & Tobacco",10.21,-0.08,21.65,32.99,-0.78,0.472
+1150,China Southern Airlines,China,Transportation,24.21,-0.25,45.21,7.52,-1.03,0.536
+1151,ResMed,United States,Health Care Equipment & Services,5.02,1.31,7.57,34.64,26.1,0.663
+1152,Olam Group,Singapore,"Food, Drink & Tobacco",42.02,0.06,33.55,2.78,0.14,1.252
+1153,Fluor,United States,Construction,16.32,2.15,9.14,5.97,13.17,1.786
+1154,Sodexo,France,"Hotels, Restaurants & Leisure",25.96,0.73,15.95,9.22,2.81,1.628
+1155,Air France-KLM,France,Transportation,34.03,0.26,37.44,2.29,0.76,0.909
+1156,Partners Group Holding,Switzerland,Diversified Financials,2.7,1.28,6.27,34.29,47.41,0.431
+1157,MSCI,United States,Business Services & Supplies,2.92,1.14,5.34,41.42,39.04,0.547
+1158,Reliance Steel,United States,Materials,13.68,0.77,10.37,15.03,5.63,1.319
+1159,Vietin Bank,Vietnam,Banking,6.04,1.01,93.6,7.67,16.72,0.065
+1160,Kaspi.kz JSC,Kazakhstan,Business Services & Supplies,5.39,2.21,15.97,17.02,41.0,0.338
+1161,Piraeus Financial Holdings,Greece,Banking,4.21,1.15,82.89,7.05,27.32,0.051
+1162,IndusInd Bank,India,Banking,7.14,0.87,64.84,7.5,12.18,0.11
+1163,Adyen,Netherlands,Banking,2.36,1.0,11.83,52.5,42.37,0.199
+1164,Huadian Power International,China,Utilities,15.44,0.65,31.12,6.01,4.21,0.496
+1165,Adani Ports & Special Economic Zone,India,Transportation,3.45,1.21,15.04,30.14,35.07,0.229
+1166,Pan Pacific International Holdings,Japan,Retailing,14.36,0.62,9.95,17.73,4.32,1.443
+1167,Booz Allen Hamilton Holding,United States,Business Services & Supplies,11.78,0.86,6.82,15.15,7.3,1.727
+1168,BCI-Banco Credito,Chile,Banking,5.69,0.85,83.88,8.83,14.94,0.068
+1169,Seagate Technology,Ireland,Technology Hardware & Equipment,8.04,1.18,7.96,17.51,14.68,1.01
+1170,Orsted,Denmark,Utilities,8.53,-0.13,41.49,16.52,-1.52,0.206
+1171,EQT,United States,Oil & Gas Operations,6.33,0.37,39.7,30.07,5.85,0.159
+1172,ON Semiconductor,United States,Semiconductors,7.08,1.57,14.09,16.73,22.18,0.502
+1173,Williams-Sonoma,United States,Retailing,7.71,1.15,5.3,18.67,14.92,1.455
+1174,Vertiv Holdings,United States,Technology Hardware & Equipment,8.41,0.67,9.45,33.14,7.97,0.89
+1175,Acciona,Spain,Construction,20.76,0.46,35.85,7.68,2.22,0.579
+1175,Baxter International,United States,Health Care Equipment & Services,12.86,-0.65,25.78,15.5,-5.05,0.499
+1177,Kyushu Electric Power,Japan,Utilities,14.99,0.58,36.41,4.21,3.87,0.412
+1178,Csc Financial,China,Diversified Financials,4.53,0.86,77.6,8.85,18.98,0.058
+1179,InterGlobe Aviation,India,Transportation,9.14,0.73,11.6,24.03,7.99,0.788
+1180,Wistron,Taiwan,Technology Hardware & Equipment,32.67,0.54,17.99,9.12,1.65,1.816
+1181,Grupo Carso,Mexico,Retailing,11.07,0.82,13.54,16.71,7.41,0.818
+1182,Hormel Foods,United States,"Food, Drink & Tobacco",11.91,0.76,13.4,16.33,6.38,0.889
+1183,American Financial Group,United States,Insurance,8.27,0.89,25.01,10.58,10.76,0.331
+1183,MicroStrategy,United States,IT Software & Services,0.46,-1.17,25.84,98.14,-254.35,0.018
+1185,China CSSC Holdings,China,Capital Goods,11.25,0.37,25.43,17.94,3.29,0.442
+1185,SK Telecom,South Korea,Telecommunications Services,13.16,0.91,20.73,8.56,6.91,0.635
+1187,ThyssenKrupp Group,Germany,Materials,37.52,-1.35,30.89,7.01,-3.6,1.215
+1188,BJ's Wholesale Club,United States,Retailing,20.5,0.53,7.07,14.75,2.59,2.9
+1189,Kao,Japan,Household & Personal Products,10.75,0.71,11.88,19.56,6.6,0.905
+1190,First Horizon,United States,Banking,4.93,0.8,81.49,9.03,16.23,0.06
+1191,DoorDash,United States,Transportation,10.72,0.12,12.85,79.56,1.12,0.834
+1192,Viatris,United States,Drugs & Biotechnology,14.68,-0.63,41.5,9.71,-4.29,0.354
+1193,Halyk Bank,Kazakhstan,Banking,6.32,1.96,35.36,6.42,31.01,0.179
+1194,Jones Lang LaSalle,United States,Construction,23.43,0.55,16.76,10.67,2.35,1.398
+1195,Falabella,Chile,Retailing,12.94,0.51,25.42,11.33,3.94,0.509
+1196,CJ Corporation,South Korea,"Food, Drink & Tobacco",32.01,0.07,32.26,2.92,0.22,0.992
+1197,China International Capital,China,Diversified Financials,4.78,0.79,92.44,8.69,16.53,0.052
+1198,Cellnex Telecom,Spain,Telecommunications Services,5.03,-0.03,45.22,27.79,-0.6,0.111
+1199,Westlake Corporation,United States,Chemicals,12.14,0.6,20.75,12.0,4.94,0.585
+1200,Echostar,United States,Telecommunications Services,15.83,-0.12,60.94,6.46,-0.76,0.26
+1201,Jiangsu Hengrui Medicine,China,Drugs & Biotechnology,4.01,0.95,7.07,43.82,23.69,0.567
+1202,Astellas Pharma,Japan,Drugs & Biotechnology,12.54,0.33,22.33,17.18,2.63,0.562
+1203,Old Dominion Freight Line,United States,Transportation,5.73,1.15,5.49,31.13,20.07,1.044
+1204,Corpay,United States,Business Services & Supplies,3.98,1.0,17.96,22.62,25.13,0.222
+1204,Japan Exchange Group,Japan,Diversified Financials,1.08,0.4,527.23,11.27,37.04,0.002
+1206,A2A,Italy,Utilities,13.6,0.93,20.6,7.7,6.84,0.66
+1207,Old Mutual,South Africa,Insurance,13.26,0.42,65.46,2.54,3.17,0.203
+1208,Verisk Analytics,United States,Business Services & Supplies,2.88,0.96,4.26,40.03,33.33,0.676
+1209,Norsk Hydro,Norway,Materials,18.7,0.54,18.26,10.73,2.89,1.024
+1210,Towngas,Hong Kong,Oil & Gas Operations,7.11,0.73,20.38,16.86,10.27,0.349
+1211,Teck Resources,Canada,Materials,8.49,0.25,31.89,17.89,2.94,0.266
+1212,Pegatron,Taiwan,Technology Hardware & Equipment,35.04,0.53,20.58,6.6,1.51,1.703
+1213,Forvia,France,Consumer Durables,29.18,-0.2,31.35,1.57,-0.69,0.931
+1214,Storebrand,Norway,Banking,9.09,0.51,87.77,5.09,5.61,0.104
+1215,Ford Otosan,Turkey,Consumer Durables,17.13,1.12,9.24,8.48,6.54,1.854
+1215,Guangdong Haid Group,China,"Food, Drink & Tobacco",16.2,0.68,6.6,12.15,4.2,2.455
+1217,Daigas Group,Japan,"Construction, Chemicals, Raw Materials",13.31,0.64,20.68,9.94,4.81,0.644
+1218,JDE Peet's,Netherlands,"Food, Drink & Tobacco",9.56,0.61,24.9,11.55,6.38,0.384
+1219,Marfrig Global Foods,Brazil,"Food, Drink & Tobacco",27.61,0.52,22.26,3.44,1.88,1.24
+1220,Bayan Resources,Indonesia,Materials,3.44,0.92,3.52,39.51,26.74,0.977
+1221,IDBI Bank,India,Banking,3.94,0.86,44.19,10.13,21.83,0.089
+1221,Toll Brothers,United States,Construction,10.76,1.51,13.62,9.95,14.03,0.79
+1223,Liberty Global,United Kingdom,Telecommunications Services,4.34,1.59,41.77,3.78,36.64,0.104
+1224,Casey's General Stores,United States,Retailing,15.55,0.54,8.22,16.61,3.47,1.892
+1225,Bank Albilad,Saudi Arabia,Banking,2.75,0.75,41.24,11.76,27.27,0.067
+1226,Carvana,United States,Retailing,13.67,0.21,8.48,31.86,1.54,1.612
+1227,West Japan Railway,Japan,Transportation,11.13,0.68,23.24,9.82,6.11,0.479
+1228,Next,United Kingdom,Retailing,7.8,0.94,6.05,18.69,12.05,1.289
+1229,Longi Green Energy Technology,China,Semiconductors,12.98,-1.03,22.12,15.45,-7.94,0.587
+1230,Insurance Australia Group,Australia,Insurance,11.28,0.84,15.58,12.08,7.45,0.724
+1231,Advantest,Japan,Technology Hardware & Equipment,5.11,1.06,5.71,30.58,20.74,0.895
+1232,Jacobs Solutions,United States,Business Services & Supplies,14.4,0.61,11.61,14.9,4.24,1.24
+1233,Carlyle Group,United States,Diversified Financials,5.29,1.02,23.1,14.09,19.28,0.229
+1234,Sunac China Holdings,China,Construction,10.62,-3.57,120.95,2.11,-33.62,0.088
+1235,Pinterest,United States,IT Software & Services,3.65,1.86,5.34,17.64,50.96,0.684
+1236,Bawag Group,Austria,Banking,3.97,0.82,73.87,8.28,20.65,0.054
+1237,Expeditors International,United States,Transportation,10.6,0.81,4.88,14.96,7.64,2.172
+1238,Grupo De Inversiones Suramericana,Colombia,Insurance,9.29,1.49,20.43,3.96,16.04,0.455
+1239,Bank of Chongqing,China,Banking,4.45,0.72,128.48,3.18,16.18,0.035
+1240,Sabesp,Brazil,Utilities,6.71,1.78,13.38,13.89,26.53,0.501
+1241,Fortive,United States,Technology Hardware & Equipment,6.23,0.83,17.02,23.42,13.32,0.366
+1242,Terumo,Japan,Health Care Equipment & Services,6.67,0.83,11.95,28.11,12.44,0.558
+1243,IDEXX Laboratories,United States,Health Care Equipment & Services,3.9,0.89,3.29,35.45,22.82,1.185
+1244,Beijing Enterprises,Hong Kong,Oil & Gas Operations,11.68,0.71,28.74,5.0,6.08,0.406
+1245,Western Alliance Bancorp.,United States,Banking,5.02,0.81,83.04,7.7,16.14,0.06
+1246,Raizen,Brazil,Retailing,46.6,-0.48,23.28,3.28,-1.03,2.002
+1247,Packaging Corp of America,United States,Materials,8.54,0.86,9.02,16.62,10.07,0.947
+1248,Datang International Power,China,Utilities,16.77,0.15,42.72,4.39,0.89,0.393
+1249,Webster Financial,United States,Banking,4.19,0.77,80.28,7.99,18.38,0.052
+1250,Fortum,Finland,Utilities,6.27,1.26,17.92,13.7,20.1,0.35
+1251,Investec,United Kingdom,Diversified Financials,6.18,0.78,77.95,4.92,12.62,0.079
+1252,Jyske Bank,Denmark,Banking,4.42,0.73,104.17,4.96,16.52,0.042
+1253,WSP,Canada,Construction,11.8,0.5,14.04,22.84,4.24,0.84
+1253,Zions Bancorp,United States,Banking,4.98,0.8,87.99,6.62,16.06,0.057
+1255,arGEN-X,Netherlands,Drugs & Biotechnology,2.19,0.83,6.2,37.19,37.9,0.353
+1256,Scor,France,Insurance,18.36,0.0,38.67,5.47,0.0,0.475
+1257,Telia,Sweden,Telecommunications Services,8.26,0.66,19.54,14.33,7.99,0.423
+1258,ENN Natural Gas,China,Oil & Gas Operations,18.7,0.61,18.73,8.44,3.26,0.998
+1259,Wuxi Apptec,China,Drugs & Biotechnology,5.27,1.3,11.01,20.91,24.67,0.479
+1260,Bank Of Guiyang,China,Banking,4.21,0.73,102.56,2.98,17.34,0.041
+1261,XP,Brazil,Diversified Financials,3.23,0.84,56.24,8.62,26.01,0.057
+1262,Ovintiv,United States,Oil & Gas Operations,9.03,1.13,19.25,9.03,12.51,0.469
+1263,China Eastern Airlines,China,Transportation,18.36,-0.59,38.2,4.94,-3.21,0.481
+1264,Latam Airlines,Chile,Transportation,12.84,0.98,15.25,9.23,7.63,0.842
+1265,Borouge,United Arab Emirates,Chemicals,6.03,1.23,8.71,21.03,20.4,0.692
+1266,SinoPac Financial,Taiwan,Banking,3.87,0.69,93.6,8.1,17.83,0.041
+1266,SS&C Technologies,United States,IT Software & Services,5.96,0.82,20.41,17.91,13.76,0.292
+1268,STRABAG,Austria,Construction,18.86,0.7,14.54,9.33,3.71,1.297
+1269,Dollarama,Canada,Retailing,4.65,0.85,4.94,34.17,18.28,0.941
+1269,FinecoBank,Italy,Banking,2.11,0.71,35.93,12.11,33.65,0.059
+1271,Foshan Haitian Flavouring and Food,China,"Food, Drink & Tobacco",3.71,0.88,5.6,31.98,23.72,0.663
+1272,Telecom Italia,Italy,Telecommunications Services,15.62,-0.46,39.0,8.19,-2.94,0.401
+1273,Carlisle Cos,United States,Construction,5.0,1.73,5.45,16.56,34.6,0.917
+1274,Ajinomoto,Japan,"Food, Drink & Tobacco",10.05,0.61,11.81,19.54,6.07,0.851
+1275,Broadridge Financial,United States,IT Software & Services,6.68,0.76,8.23,27.82,11.38,0.812
+1276,NetApp,United States,Technology Hardware & Equipment,6.51,1.14,8.99,18.25,17.51,0.724
+1277,Qilu Bank,China,Banking,3.37,0.72,98.79,4.18,21.36,0.034
+1278,Shenwan Hongyuan Group,China,Diversified Financials,4.58,0.72,95.57,6.68,15.72,0.048
+1279,NAURA Technology Group,China,Capital Goods,4.43,0.84,9.41,33.24,18.96,0.471
+1280,Kirin Holdings,Japan,"Food, Drink & Tobacco",15.44,0.38,21.34,12.02,2.46,0.724
+1281,EQT AB,Sweden,Diversified Financials,2.87,0.84,11.89,33.24,29.27,0.241
+1281,Grupo Aval,Colombia,Banking,11.22,0.28,74.42,3.17,2.5,0.151
+1281,Origin Energy,Australia,Oil & Gas Operations,11.13,0.94,12.89,11.31,8.45,0.863
+1284,KT,South Korea,Telecommunications Services,19.38,0.34,28.45,8.59,1.75,0.681
+1285,Globe Life,United States,Insurance,5.78,1.07,29.08,10.24,18.51,0.199
+1286,Shanghai Electric Group,China,Capital Goods,16.04,0.1,41.5,5.02,0.62,0.387
+1287,Industries Qatar,Qatar,Materials,3.48,1.23,11.65,20.19,35.34,0.299
+1288,Mirae Asset Financial Group,South Korea,Diversified Financials,6.18,0.68,93.18,4.16,11.0,0.066
+1289,Ares Management,United States,Diversified Financials,4.21,0.43,25.1,33.62,10.21,0.168
+1290,Yamaha Motor,Japan,Consumer Durables,17.0,0.71,17.71,7.68,4.18,0.96
+1291,Advanced Info Service,Thailand,Telecommunications Services,6.05,0.99,12.7,24.55,16.36,0.476
+1292,HBIS,China,Materials,17.1,0.11,37.66,3.12,0.64,0.454
+1293,Goodman Group,Australia,Diversified Financials,1.44,0.61,16.96,37.31,42.36,0.085
+1294,Dongfeng Motor Group,China,Consumer Durables,14.76,0.01,44.53,4.64,0.07,0.331
+1295,Sojitz,Japan,Materials,16.55,0.67,19.58,4.9,4.05,0.845
+1296,Charoen Pokphand Group,Thailand,"Food, Drink & Tobacco",16.46,0.52,25.71,5.94,3.16,0.64
+1297,TUI,Germany,Business Services & Supplies,25.68,0.59,17.38,3.9,2.3,1.478
+1298,Lindt & Sprungli,Switzerland,"Food, Drink & Tobacco",6.21,0.76,10.3,31.62,12.24,0.603
+1298,WESCO International,United States,Capital Goods,21.82,0.72,15.06,7.89,3.3,1.449
+1300,Bank of Suzhou,China,Banking,3.33,0.7,96.52,4.94,21.02,0.035
+1300,Gold Fields,South Africa,Materials,5.18,1.24,10.14,19.43,23.94,0.511
+1302,TBEA,China,Capital Goods,13.31,0.52,29.46,7.98,3.91,0.452
+1303,Marks & Spencer,United Kingdom,Retailing,16.97,0.64,11.64,10.39,3.77,1.458
+1304,GoDaddy,United States,Business Services & Supplies,4.57,0.94,8.23,26.12,20.57,0.555
+1305,Toray Industries,Japan,Household & Personal Products,16.89,0.34,22.3,10.3,2.01,0.757
+1306,Oriental Land,Japan,Media,4.34,0.77,9.04,34.76,17.74,0.48
+1307,Bank of Greece,Greece,Banking,7.68,0.09,227.1,0.31,1.17,0.034
+1308,Bajaj Auto,India,Consumer Durables,5.96,0.9,5.47,26.26,15.1,1.09
+1309,Kingspan Group PLC,Ireland,Construction,9.31,0.72,10.17,15.42,7.73,0.915
+1309,Korea Investment Holdings,South Korea,Diversified Financials,4.13,0.76,74.19,3.17,18.4,0.056
+1311,Yuexiu Property,Hong Kong,Construction,12.01,0.14,56.23,2.54,1.17,0.214
+1312,Jiangsu Eastern Shenghong,China,Utilities,19.3,-0.45,29.65,7.85,-2.33,0.651
+1313,Rede D'Oro Luiz,Brazil,Health Care Equipment & Services,9.38,0.71,16.61,12.28,7.57,0.565
+1314,Hyundai Marine & Fire,South Korea,Insurance,10.28,0.62,32.96,1.14,6.03,0.312
+1315,Evolution Gaming Group AB,Sweden,IT Software & Services,2.23,1.35,5.54,17.61,60.54,0.403
+1316,Comerica,United States,Banking,4.76,0.73,77.62,6.97,15.34,0.061
+1317,Metropolitan Bank & Trust,Philippines,Banking,3.61,0.84,60.87,5.83,23.27,0.059
+1318,Zoom Video Communications,United States,IT Software & Services,4.67,1.01,10.99,23.21,21.63,0.425
+1319,Sandoz Group,Switzerland,Drugs & Biotechnology,10.36,0.0,19.91,18.16,0.0,0.52
+1320,Fanuc,Japan,Capital Goods,5.23,0.97,12.95,24.11,18.55,0.404
+1321,Veeva Systems,United States,IT Software & Services,2.75,0.71,7.34,37.02,25.82,0.375
+1322,LKQ,United States,Consumer Durables,14.12,0.7,15.47,9.67,4.96,0.913
+1322,Tongwei,China,"Food, Drink & Tobacco",13.25,-0.93,28.21,10.06,-7.02,0.47
+1324,China International Marine,China,Materials,24.59,0.41,24.06,3.42,1.67,1.022
+1324,Kobe Steel,Japan,Materials,16.86,0.68,18.25,4.53,4.03,0.924
+1326,Dongguan Rural Commercial Bank,China,Banking,3.52,0.64,102.22,2.86,18.18,0.034
+1327,Hong Leong Financial,Malaysia,Banking,2.67,0.72,74.8,4.46,26.97,0.036
+1327,Macy's,United States,Retailing,23.01,0.58,17.53,3.11,2.52,1.313
+1329,China Cinda Asset Management,China,Diversified Financials,6.93,0.42,224.54,5.02,6.06,0.031
+1330,Hyundai Glovis,South Korea,Transportation,20.83,0.8,11.45,5.91,3.84,1.819
+1331,Kawasaki Heavy Industries,Japan,Consumer Durables,13.38,0.55,19.38,9.77,4.11,0.69
+1331,SMC,Japan,Capital Goods,5.18,1.07,13.52,20.77,20.66,0.383
+1333,Alliant Energy,United States,Utilities,3.98,0.69,23.43,15.6,17.34,0.17
+1333,Tokyo Century,Japan,Business Services & Supplies,8.94,0.58,41.76,5.01,6.49,0.214
+1335,Evonik Industries,Germany,Chemicals,16.39,0.24,21.82,10.31,1.46,0.751
+1336,AutoNation,United States,Retailing,26.97,0.68,13.33,6.87,2.52,2.023
+1337,BAIC Motor,China,Consumer Durables,26.75,0.13,23.57,1.91,0.49,1.135
+1338,ENN Energy Holdings,China,Oil & Gas Operations,15.26,0.83,14.14,8.78,5.44,1.079
+1339,Shandong Gold Mining,China,Materials,11.46,0.35,22.06,13.23,3.05,0.519
+1340,Aristocrat Leisure,Australia,"Hotels, Restaurants & Leisure",4.35,0.86,7.15,25.61,19.77,0.608
+1340,Zhongyuan Bank,China,Banking,7.46,0.39,187.03,1.63,5.23,0.04
+1342,Vipshop Holdings,China,Retailing,15.06,1.08,10.27,5.76,7.17,1.466
+1343,Shenzhen Transsion Holding,China,Technology Hardware & Equipment,9.52,0.77,6.18,13.1,8.09,1.54
+1344,Taishin Financial Holdings,Taiwan,Diversified Financials,5.08,0.62,100.37,6.45,12.2,0.051
+1345,Trimble,United States,IT Software & Services,3.68,1.5,9.49,15.17,40.76,0.388
+1346,RHB Bank,Malaysia,Banking,3.17,0.68,78.25,6.5,21.45,0.041
+1347,Epiroc,Sweden,Capital Goods,6.02,0.83,7.71,25.71,13.79,0.781
+1347,Palantir Technologies,United States,IT Software & Services,2.87,0.46,6.34,264.51,16.03,0.453
+1349,IHI,Japan,Capital Goods,10.6,0.78,14.71,11.42,7.36,0.721
+1349,Unicaja Banco,Spain,Banking,3.62,0.62,100.82,4.9,17.13,0.036
+1351,Banca Transilvania,Romania,Banking,3.59,1.0,43.09,5.88,27.86,0.083
+1351,Ingram Micro Holding,United States,IT Software & Services,47.98,0.26,18.78,4.14,0.54,2.555
+1353,China Merchants Port Group,China,Transportation,2.23,0.63,28.17,13.63,28.25,0.079
+1353,Ventas,United States,Diversified Financials,4.92,0.08,26.19,29.83,1.63,0.188
+1355,ICON (Ireland),Ireland,Business Services & Supplies,8.28,0.79,16.88,11.71,9.54,0.491
+1356,MTU Aero Engines AG,Germany,Aerospace & Defense,8.02,0.68,13.42,17.8,8.48,0.598
+1356,Popular,United States,Banking,4.36,0.69,74.04,6.65,15.83,0.059
+1358,Kerry Group,Ireland,"Food, Drink & Tobacco",7.5,0.76,12.96,17.15,10.13,0.579
+1359,BBMG,China,Construction,15.19,-0.08,36.17,0.99,-0.53,0.42
+1359,McCormick,United States,"Food, Drink & Tobacco",6.73,0.78,12.9,19.99,11.59,0.522
+1361,Alpha Bank,Greece,Banking,5.44,0.68,74.63,5.75,12.5,0.073
+1361,Sinotruk Hong Kong,China,Capital Goods,13.21,0.81,17.78,6.3,6.13,0.743
+1363,Arrow Electronics,United States,Trading Companies,27.92,0.39,21.76,5.79,1.4,1.283
+1364,Klepierre,France,Construction,1.71,1.19,21.72,10.16,69.59,0.079
+1365,AngloGold Ashanti,South Africa,Materials,5.79,1.0,13.16,19.94,17.27,0.44
+1366,SGS,Switzerland,Business Services & Supplies,7.71,0.66,7.45,18.78,8.56,1.035
+1367,Marvell Technology,United States,Semiconductors,5.77,-0.88,20.2,51.03,-15.25,0.286
+1368,Qantas Airways,Australia,Transportation,14.92,0.86,13.52,8.26,5.76,1.104
+1369,Banque Cantonale Vaudoise,Switzerland,Banking,1.92,0.5,66.9,10.21,26.04,0.029
+1369,ZTO Express (Cayman),China,Transportation,6.15,1.22,12.65,15.24,19.84,0.486
+1371,AECOM,United States,Construction,16.22,0.47,11.82,12.92,2.9,1.372
+1371,TechnipFMC,United Kingdom,Oil & Gas Operations,9.29,0.83,9.97,11.91,8.93,0.932
+1373,Teledyne Technologies,United States,Aerospace & Defense,5.78,0.83,15.05,21.48,14.36,0.384
+1374,Wintrust Financial,United States,Banking,3.97,0.7,64.88,7.41,17.63,0.061
+1375,Military Commercial Joint Stock Bank,Vietnam,Banking,3.63,0.9,44.29,5.52,24.79,0.082
+1376,Seazen Group,China,Construction,12.4,0.07,42.71,1.82,0.56,0.29
+1377,Brambles,Australia,Transportation,6.63,0.83,8.45,18.32,12.52,0.785
+1378,Credito Emiliano,Italy,Banking,3.64,0.67,70.38,4.53,18.41,0.052
+1378,VeriSign,United States,IT Software & Services,1.57,0.79,1.45,25.68,50.32,1.083
+1380,Old Republic International,United States,Insurance,8.33,0.78,20.89,9.21,9.36,0.399
+1381,Taisei,Japan,Construction,14.17,0.69,15.11,9.17,4.87,0.938
+1382,SoFi,United States,Business Services & Supplies,3.77,0.5,36.25,14.22,13.26,0.104
+1383,Smithfield Foods,United States,"Food, Drink & Tobacco",14.14,0.95,11.42,7.85,6.72,1.238
+1384,Mettler-Toledo International,United States,Health Care Equipment & Services,3.87,0.86,3.24,22.13,22.22,1.194
+1385,Norwegian Cruise Line Holdings,United States,"Hotels, Restaurants & Leisure",9.48,0.91,19.97,7.64,9.6,0.475
+1386,Check Point Software,Israel,IT Software & Services,2.6,0.85,5.56,22.38,32.69,0.468
+1387,Bunzl,United Kingdom,Trading Companies,15.05,0.64,12.18,9.94,4.25,1.236
+1388,First Solar,United States,Semiconductors,4.21,1.29,12.12,15.21,30.64,0.347
+1389,J.B. Hunt Transport Services,United States,Transportation,12.06,0.56,8.26,12.97,4.64,1.46
+1389,Owens Corning,United States,Materials,10.97,0.65,14.07,12.32,5.93,0.78
+1389,UPM-Kymmene,Finland,Materials,11.11,0.33,20.03,14.06,2.97,0.555
+1392,Fuyao Glass Industry Group,China,Consumer Durables,5.45,1.04,8.67,17.93,19.08,0.629
+1393,Brenntag,Germany,Trading Companies,17.56,0.58,12.35,9.56,3.3,1.422
+1393,Veralto,United States,Capital Goods,5.19,0.83,6.41,22.9,15.99,0.81
+1395,Tourmaline Oil,Canada,Oil & Gas Operations,3.78,0.92,15.78,16.83,24.34,0.24
+1396,Bank of Tianjin,China,Banking,5.14,0.53,126.86,1.38,10.31,0.041
+1397,Expand Energy,United States,Oil & Gas Operations,4.25,-0.71,27.89,24.5,-16.71,0.152
+1398,Valeo,France,Consumer Durables,23.25,0.18,22.43,2.45,0.77,1.037
+1399,Gap,United States,Retailing,15.09,0.84,11.88,7.91,5.57,1.27
+1400,China Nuclear Engineering Corporation,China,Construction,15.19,0.29,31.61,3.69,1.91,0.481
+1401,GS Holdings,South Korea,Conglomerates,18.55,0.42,23.82,2.53,2.26,0.779
+1402,China Communications Services,China,Construction,20.84,0.5,18.72,3.63,2.4,1.113
+1403,ZIM Integrated Shipping Services,Israel,Transportation,8.43,2.15,11.39,1.73,25.5,0.74
+1404,ACWA Power,Saudi Arabia,Utilities,1.79,0.47,15.24,64.25,26.26,0.117
+1405,Concordia Financial Group,Japan,Banking,2.48,0.5,158.05,6.89,20.16,0.016
+1405,First Pacific,Hong Kong,"Food, Drink & Tobacco",10.06,0.6,28.68,2.76,5.96,0.351
+1405,Guangzhou Automobile Group,China,Consumer Durables,14.98,0.11,31.85,3.76,0.73,0.47
+1408,E-mart,South Korea,Retailing,21.28,-0.44,23.05,1.7,-2.07,0.923
+1408,Xiamen Xiangyu,China,Transportation,50.88,0.2,16.97,2.41,0.39,2.998
+1410,Chow Tai Fook Jewellery,Hong Kong,Consumer Durables,12.62,0.57,11.18,11.88,4.52,1.129
+1411,Stanley Black & Decker,United States,Consumer Durables,15.37,0.29,21.85,9.52,1.89,0.703
+1412,FICO,United States,IT Software & Services,1.77,0.54,1.71,47.67,30.51,1.035
+1413,Bank of Qingdao,China,Banking,3.63,0.56,95.35,2.49,15.43,0.038
+1413,El Puerto de Liverpool,Mexico,Retailing,11.44,1.18,14.24,6.39,10.31,0.803
+1415,Avery Dennison,United States,Materials,8.75,0.7,8.36,13.48,8.0,1.047
+1415,DocuSign,United States,IT Software & Services,2.98,1.07,4.01,16.77,35.91,0.743
+1417,US Steel,United States,Materials,15.63,0.38,20.89,9.66,2.43,0.748
+1418,Royalty Pharma,United States,Diversified Financials,2.26,0.86,18.22,13.96,38.05,0.124
+1419,Galaxy Entertainment,Hong Kong,"Hotels, Restaurants & Leisure",3.46,1.12,12.18,15.93,32.37,0.284
+1420,Ball,United States,Materials,11.8,-0.63,17.63,14.28,-5.34,0.669
+1420,Segro,United Kingdom,Diversified Financials,0.86,0.76,22.01,12.45,88.37,0.039
+1422,Schaeffler,Germany,Consumer Durables,19.67,-0.68,23.67,4.09,-3.46,0.831
+1423,Murphy USA,United States,Retailing,20.24,0.5,4.69,9.73,2.47,4.316
+1424,Chugoku Electric Power,Japan,Utilities,10.04,0.61,27.19,2.1,6.08,0.369
+1425,DISCO Corp.,Japan,Capital Goods,2.58,0.81,4.37,21.63,31.4,0.59
+1425,Skanska,Sweden,Construction,16.69,0.52,15.76,9.18,3.12,1.059
+1427,Axis Capital Holdings,Bermuda,Insurance,5.97,1.08,30.58,7.46,18.09,0.195
+1427,Migdal Insurance,Israel,Insurance,9.11,0.16,59.83,2.0,1.76,0.152
+1429,SBA Communications,United States,Diversified Financials,2.68,0.75,11.42,23.99,27.99,0.235
+1430,Thai Beverage,Thailand,"Food, Drink & Tobacco",9.52,0.76,16.46,9.75,7.98,0.578
+1431,ASM International,Netherlands,Capital Goods,3.17,0.74,5.38,23.88,23.34,0.589
+1431,Jiangsu Yanghe Brewery,China,"Food, Drink & Tobacco",3.55,1.16,9.14,14.98,32.68,0.388
+1433,Bank of East Asia,Hong Kong,Banking,5.77,0.51,113.0,3.62,8.84,0.051
+1434,KPN,Netherlands,Telecommunications Services,6.06,0.92,13.51,17.35,15.18,0.449
+1435,Kinross Gold,Canada,Materials,5.15,0.95,10.87,17.82,18.45,0.474
+1436,Amman Mineral Internasional,Indonesia,Materials,2.67,0.64,11.12,29.62,23.97,0.24
+1436,Conagra Brands,United States,"Food, Drink & Tobacco",11.74,0.33,20.74,11.67,2.81,0.566
+1438,Tianshan Material,China,Construction,11.54,-0.02,40.43,4.9,-0.17,0.285
+1439,Samsung SDI,South Korea,Capital Goods,10.99,0.08,27.65,9.89,0.73,0.397
+1439,Shimao Property Holdings,Hong Kong,Construction,8.91,-4.99,59.79,0.41,-56.0,0.149
+1441,CBOE Global Markets,United States,Diversified Financials,4.09,0.76,7.94,22.36,18.58,0.515
+1441,Coloplast,Denmark,Health Care Equipment & Services,3.98,0.71,6.71,24.89,17.84,0.593
+1441,Lumen Technologies,United States,Telecommunications Services,13.11,-0.06,33.5,3.43,-0.46,0.391
+1444,Secom,Japan,Business Services & Supplies,7.81,0.69,13.36,14.82,8.83,0.585
+1445,Equifax,United States,Business Services & Supplies,5.73,0.61,11.86,31.86,10.65,0.483
+1446,Snap-on,United States,Consumer Durables,5.07,1.02,8.07,16.14,20.12,0.628
+1447,China Shipbuilding Industry,China,Capital Goods,7.1,0.04,30.83,13.09,0.56,0.23
+1448,Aurubis,Germany,Materials,18.88,0.66,8.72,3.81,3.5,2.165
+1449,LG Display,South Korea,Technology Hardware & Equipment,19.68,-1.45,22.32,2.95,-7.37,0.882
+1450,Unibail-Rodamco-Westfield,France,Diversified Financials,3.52,0.16,55.45,11.9,4.55,0.063
+1451,BNK Financial Group,South Korea,Banking,6.45,0.45,103.57,2.33,6.98,0.062
+1452,China Merchants Expressway Network & Technology Holdings,China,Transportation,1.75,0.74,21.82,12.02,42.29,0.08
+1452,Transurban Group,Australia,Transportation,2.62,0.05,22.09,27.59,1.91,0.119
+1454,Alcoa,United States,Materials,13.01,0.86,14.57,6.66,6.61,0.893
+1455,C.H. Robinson,United States,Business Services & Supplies,17.73,0.47,5.3,10.61,2.65,3.345
+1456,South State,United States,Banking,2.75,0.51,65.14,8.86,18.55,0.042
+1456,Vietnam Technological & Commercial Joint Stock Bank,Vietnam,Banking,2.98,0.84,38.72,7.04,28.19,0.077
+1458,Ningxia Baofeng Energy Group,China,Chemicals,4.83,1.02,12.7,15.76,21.12,0.38
+1459,Masco,United States,Construction,7.7,0.79,5.11,12.74,10.26,1.507
+1460,Commercial Bank of Qatar,Qatar,Diversified Financials,3.11,0.71,46.43,4.63,22.83,0.067
+1460,Heico,United States,Aerospace & Defense,3.99,0.57,7.89,34.18,14.29,0.506
+1462,Phoenix Holdings,Israel,Insurance,7.97,0.49,46.29,4.84,6.15,0.172
+1463,Hyatt Hotels,United States,"Hotels, Restaurants & Leisure",6.7,1.3,13.32,10.76,19.4,0.503
+1464,Ooredoo Q.P.S.C,Qatar,Telecommunications Services,6.48,0.94,17.01,11.33,14.51,0.381
+1465,Kawasaki Kisen Kaisha,Japan,Transportation,6.94,2.08,14.48,8.2,29.97,0.479
+1466,Brown-Forman,United States,"Food, Drink & Tobacco",4.03,0.99,8.07,16.05,24.57,0.499
+1467,APA,United States,Oil & Gas Operations,9.74,0.8,19.39,5.95,8.21,0.502
+1467,Deckers Outdoor,United States,Household & Personal Products,4.92,0.94,3.96,16.57,19.11,1.242
+1469,Arab Bank,Jordan,Banking,3.0,0.77,42.05,4.01,25.67,0.071
+1469,PGE Polska Grupa Energetyczna,Poland,Utilities,16.2,-0.79,25.18,4.77,-4.88,0.643
+1471,China Longyuan Power,China,Utilities,5.1,0.88,35.34,6.91,17.25,0.144
+1472,Banca Popolare di Sondrio,Italy,Banking,3.04,0.62,58.64,5.59,20.39,0.052
+1472,Ternium,Luxembourg,Materials,17.48,-0.05,23.13,5.6,-0.29,0.756
+1474,CJ Cheiljedang,South Korea,Transportation,21.53,0.11,20.48,2.71,0.51,1.051
+1474,Rithm Capital,United States,Diversified Financials,4.78,0.71,45.33,5.59,14.85,0.105
+1476,Sumitomo Chemical,Japan,Chemicals,16.8,-1.15,23.79,3.7,-6.85,0.706
+1477,CF Industries Holdings,United States,Chemicals,5.94,1.22,13.63,13.06,20.54,0.436
+1478,Shionogi,Japan,Drugs & Biotechnology,2.85,1.11,9.65,14.21,38.95,0.295
+1479,Commercial Bank Dubai,United Arab Emirates,Banking,2.62,0.82,38.42,6.23,31.3,0.068
+1480,Shenzhen Inovance Technology,China,Capital Goods,4.92,0.66,7.56,24.89,13.41,0.651
+1481,AGNC Investment,United States,Diversified Financials,2.81,0.47,95.89,8.1,16.73,0.029
+1482,Stifel Financial,United States,Diversified Financials,6.0,0.62,40.2,8.9,10.33,0.149
+1483,Suzano,Brazil,Materials,8.79,-1.31,26.86,11.19,-14.9,0.327
+1484,China Development Bank Financial Leasing,China,Business Services & Supplies,3.9,0.63,55.6,1.92,16.15,0.07
+1485,United Therapeutics,United States,Drugs & Biotechnology,2.88,1.2,7.44,13.09,41.67,0.387
+1486,Lennox International,United States,Capital Goods,5.37,0.8,3.46,18.71,14.9,1.552
+1487,ST Engineering,Singapore,Aerospace & Defense,8.44,0.53,11.89,17.13,6.28,0.71
+1488,Franklin Resources,United States,Diversified Financials,8.68,0.34,32.39,9.84,3.92,0.268
+1488,Porsche Automobil Holding,Germany,Consumer Durables,-21.47,-21.65,44.49,12.71,100.84,-0.483
+1490,CrowdStrike,United States,IT Software & Services,3.95,-0.02,8.7,105.32,-0.51,0.454
+1490,Hubbell,United States,Capital Goods,5.63,0.78,6.68,19.28,13.85,0.843
+1492,Bank of Guizhou,China,Banking,3.52,0.52,80.83,1.99,14.77,0.044
+1493,Chiba Bank,Japan,Banking,2.0,0.44,139.86,5.96,22.0,0.014
+1493,Eastman,United States,Chemicals,9.35,0.92,14.97,8.76,9.84,0.625
+1495,Wuestenrot & Wuerttembergische,Germany,Insurance,7.36,0.04,76.5,1.48,0.54,0.096
+1496,Covestro,Germany,Chemicals,15.34,-0.29,14.46,12.66,-1.89,1.061
+1496,Japan Airlines,Japan,Transportation,11.8,0.66,17.57,7.86,5.59,0.672
+1498,Dr. Sulaiman Al-Habib Medical Services Group,Saudi Arabia,Health Care Equipment & Services,2.98,0.62,5.47,26.61,20.81,0.545
+1498,Wheaton Precious Metals,Canada,Materials,1.29,0.53,7.42,37.03,41.09,0.174
+1500,Scentre Group,Australia,Diversified Financials,1.74,0.69,22.51,11.7,39.66,0.077
+1501,Franco-Nevada,Canada,Materials,1.11,0.55,6.33,32.74,49.55,0.175
+1501,Prada,Italy,Household & Personal Products,5.88,0.91,8.85,16.23,15.48,0.664
+1503,Tapestry,United States,Retailing,6.78,0.8,7.25,14.26,11.8,0.935
+1504,MTN Group,South Africa,Telecommunications Services,10.26,-0.52,22.84,11.14,-5.07,0.449
+1504,Vingroup,Vietnam,Construction,7.71,0.45,32.83,9.58,5.84,0.235
+1506,Hyundai Steel,South Korea,Materials,16.39,-0.07,23.6,2.2,-0.43,0.694
+1507,Brookfield Renewable Holdings,United States,Utilities,4.91,0.29,63.47,10.49,5.91,0.077
+1508,Burlington Stores,United States,Retailing,10.63,0.5,8.77,14.06,4.7,1.212
+1509,Brighthouse Financial,United States,Insurance,4.72,0.39,239.27,3.17,8.26,0.02
+1510,Fukuoka Financial Group,Japan,Banking,2.88,0.39,211.57,4.81,13.54,0.014
+1511,Cleveland-Cliffs,United States,Materials,19.18,-0.75,20.95,3.91,-3.91,0.916
+1511,Endo,Ireland,Drugs & Biotechnology,1.76,5.46,4.68,1.64,310.23,0.376
+1511,Goodyear,United States,Consumer Durables,18.88,0.07,20.96,3.12,0.37,0.901
+1511,Sumitomo Forestry,Japan,Construction,13.56,0.77,14.39,6.07,5.68,0.942
+1515,Geberit,Switzerland,Construction,3.5,0.68,4.02,22.09,19.43,0.871
+1516,Hunan Valin Steel,China,Materials,20.0,0.28,20.29,4.73,1.4,0.986
+1517,China Jinmao,Hong Kong,Construction,8.23,0.1,56.07,2.07,1.22,0.147
+1518,Pinnacle West,United States,Utilities,5.13,0.61,27.25,11.18,11.89,0.188
+1519,Dexcom,United States,Health Care Equipment & Services,4.03,0.58,6.48,28.1,14.39,0.622
+1519,News Corp,United States,Media,9.81,0.41,16.16,15.39,4.18,0.607
+1521,Bajaj Holdings & Investment,India,Diversified Financials,0.22,0.9,8.65,15.83,409.09,0.025
+1521,Lens Technology,China,Consumer Durables,9.83,0.52,10.91,14.16,5.29,0.901
+1523,Akzo Nobel,Netherlands,Chemicals,11.47,0.5,16.04,10.94,4.36,0.715
+1523,Ansys,United States,IT Software & Services,2.54,0.58,8.05,28.11,22.83,0.316
+1523,Gemdale,China,Construction,10.28,-0.85,40.29,2.95,-8.27,0.255
+1523,Suntory Beverage & Food,Japan,"Food, Drink & Tobacco",11.2,0.62,13.1,10.56,5.54,0.855
+1523,Yang Ming Marine Transport,Taiwan,Transportation,6.93,2.0,14.77,7.5,28.86,0.469
+1528,Admiral Group,United Kingdom,Insurance,6.74,0.85,9.95,13.08,12.61,0.677
+1529,Zhuhai Huafa Properties,China,Construction,8.03,0.13,57.58,1.67,1.62,0.139
+1530,Manila Electric,Philippines,Utilities,8.21,0.8,10.68,11.05,9.74,0.769
+1531,Gerdau (Cosigua),Brazil,Materials,12.43,0.85,14.05,5.44,6.84,0.885
+1532,HF Sinclair,United States,Oil & Gas Operations,28.59,0.17,16.95,5.75,0.59,1.687
+1532,Nitto Denko,Japan,Technology Hardware & Equipment,6.65,0.9,8.84,12.69,13.53,0.752
+1534,Hyundai Engineering,South Korea,Construction,23.96,-0.12,18.34,3.08,-0.5,1.306
+1535,Empire,Canada,Food Markets,22.53,0.49,11.57,8.41,2.17,1.947
+1535,Siam Cement,Thailand,Chemicals,14.48,0.18,25.27,5.43,1.24,0.573
+1537,Formosa Petrochemical,Taiwan,Oil & Gas Operations,20.67,0.19,11.32,10.26,0.92,1.826
+1538,Quilter,United Kingdom,Diversified Financials,6.96,-0.04,78.21,2.42,-0.57,0.089
+1539,Cholamandalam Investment and Finance,India,Business Services & Supplies,3.09,0.5,23.62,15.17,16.18,0.131
+1540,China Power International Development,Hong Kong,Utilities,7.53,0.47,46.64,4.82,6.24,0.161
+1541,Shizuoka Financial Group,Japan,Banking,2.09,0.46,102.63,5.83,22.01,0.02
+1542,Anhui Construction Engineering Group,China,Construction,13.46,0.19,27.17,1.12,1.41,0.495
+1542,Genmab,Denmark,Drugs & Biotechnology,3.12,1.14,6.36,12.61,36.54,0.491
+1542,Keysight Technologies,United States,Technology Hardware & Equipment,5.02,0.61,9.39,24.89,12.15,0.535
+1542,Liberty Broadband,United States,Telecommunications Services,1.02,0.87,16.85,12.36,85.29,0.061
+1546,Guangzhou Rural Commercial Bank,China,Banking,5.63,0.29,186.78,1.91,5.15,0.03
+1546,SK Square,South Korea,Diversified Financials,1.4,2.72,14.89,8.24,194.29,0.094
+1548,Synovus,United States,Banking,3.41,0.55,60.34,6.0,16.13,0.057
+1549,Boliden,Sweden,Materials,8.63,1.04,11.79,8.74,12.05,0.732
+1549,Church & Dwight,United States,Household & Personal Products,6.11,0.59,8.88,24.44,9.66,0.688
+1551,Alfa Laval,Sweden,Capital Goods,6.33,0.7,8.08,17.17,11.06,0.783
+1551,Savola Group,Saudi Arabia,"Food, Drink & Tobacco",6.39,3.03,5.69,2.44,47.42,1.123
+1553,Bharat Electronics,India,Aerospace & Defense,2.77,0.6,4.75,25.44,21.66,0.583
+1554,Chewy,United States,Retailing,11.86,0.39,3.22,15.22,3.29,3.683
+1555,Chang Hwa Bank,Taiwan,Banking,3.04,0.47,96.78,6.15,15.46,0.031
+1556,Grupo Bolivar,Colombia,Banking,8.33,0.19,49.32,1.34,2.28,0.169
+1557,CAPITEC,South Africa,Insurance,3.1,0.66,12.54,21.34,21.29,0.247
+1557,Genworth Financial,United States,Insurance,7.16,0.3,69.65,2.8,4.19,0.103
+1559,Xiamen International Trade Group,China,Transportation,49.18,0.01,13.66,1.81,0.02,3.6
+1560,Cullen/Frost Bankers,United States,Banking,2.84,0.58,52.52,7.41,20.42,0.054
+1561,Caesars Entertainment,United States,"Hotels, Restaurants & Leisure",11.24,-0.28,32.59,6.03,-2.49,0.345
+1562,Mitsubishi Motors,Japan,Consumer Durables,17.92,0.56,14.57,3.7,3.12,1.23
+1563,Alexandria Real Estate Equities,United States,Diversified Financials,3.12,0.31,37.53,13.13,9.94,0.083
+1563,Bank OZK,United States,Banking,2.78,0.71,39.16,4.85,25.54,0.071
+1565,TMBThanachart Bank,Thailand,Banking,2.78,0.6,50.55,5.14,21.58,0.055
+1566,S-Oil,South Korea,Oil & Gas Operations,26.87,-0.14,16.74,4.25,-0.52,1.605
+1567,Titan (India),India,Consumer Durables,6.94,0.39,4.63,34.94,5.62,1.499
+1568,Bank of Maharashtra,India,Banking,3.36,0.66,43.21,4.51,19.64,0.078
+1569,Cencosud,Chile,Retailing,17.66,0.17,16.07,9.34,0.96,1.099
+1570,Electric Power Development,Japan,Utilities,8.29,0.67,22.93,3.19,8.08,0.362
+1570,Samvardhana Motherson International,India,Consumer Durables,13.29,0.49,11.68,11.0,3.69,1.138
+1572,Shengjing Bank,China,Banking,4.83,0.09,153.82,1.11,1.86,0.031
+1573,Johnson Matthey,United Kingdom,Chemicals,15.14,0.67,8.23,2.8,4.43,1.84
+1573,MIXUE Group,China,Food Markets,3.45,0.62,2.71,22.94,17.97,1.273
+1575,Samsung Securities,South Korea,Diversified Financials,2.5,0.66,42.3,2.99,26.4,0.059
+1576,Avis Budget Group,United States,Business Services & Supplies,11.79,-1.82,29.95,3.3,-15.44,0.394
+1576,Mebuki Financial Group,Japan,Banking,1.87,0.4,138.48,4.44,21.39,0.014
+1578,Lotte Chemical,South Korea,Chemicals,14.98,-1.25,23.47,1.87,-8.34,0.638
+1579,Essex Property Trust,United States,Diversified Financials,1.77,0.74,12.93,17.72,41.81,0.137
+1580,Lear,United States,Automotive (Automotive and Suppliers),23.3,0.51,14.03,4.52,2.19,1.661
+1580,Old National Bank,United States,Banking and Financial Services,3.01,0.56,53.88,6.65,18.6,0.056
+1582,Ralph Lauren,United States,Household & Personal Products,6.95,0.7,7.08,13.59,10.07,0.982
+1583,Commercial International Bank,Egypt,Banking,4.78,1.1,23.9,4.75,23.01,0.2
+1583,Iron Mountain,United States,Diversified Financials,6.15,0.18,18.72,25.77,2.93,0.329
+1585,General Insurance Corporation Of India,India,Insurance,5.6,0.9,22.91,8.79,16.07,0.244
+1586,Hotai Motor,Taiwan,Trading Companies,8.64,0.64,15.57,10.49,7.41,0.555
+1587,Wise,United Kingdom,Business Services & Supplies,2.19,0.55,22.14,13.21,25.11,0.099
+1588,Atlassian,United States,IT Software & Services,4.79,-0.35,5.45,59.91,-7.31,0.879
+1589,The Mosaic Company,United States,Chemicals,11.12,0.17,22.92,9.24,1.53,0.485
+1589,World Fuel Services,United States,Trading Companies,40.7,0.02,6.59,1.37,0.05,6.176
+1591,Zhejiang Huayou Cobalt,China,Materials,8.79,0.68,19.51,7.91,7.74,0.451
+1592,Avenue Supermarts,India,Retailing,6.84,0.33,2.75,33.31,4.82,2.487
+1593,Campbell Soup,United States,"Food, Drink & Tobacco",10.12,0.52,15.91,10.82,5.14,0.636
+1594,Waters,United States,Health Care Equipment & Services,2.96,0.64,4.55,20.1,21.62,0.651
+1595,Jiangsu Changshu Rural Commercial Bank,China,Banking,2.53,0.55,53.65,3.0,21.74,0.047
+1596,AviChina Industry & Technology,China,Aerospace & Defense,12.01,0.3,27.68,3.69,2.5,0.434
+1596,Harbin Bank,China,Banking,4.85,0.13,125.68,0.41,2.68,0.039
+1598,Nomura Research Institute,Japan,IT Software & Services,5.02,0.62,6.21,21.33,12.35,0.808
+1599,BOK Financial,United States,Banking,3.48,0.56,50.47,5.91,16.09,0.069
+1600,Zhongsheng Group Holdings,China,Retailing,23.36,0.45,15.09,3.55,1.93,1.548
+1601,RPM International,United States,Chemicals,7.3,0.64,6.62,13.41,8.77,1.103
+1602,Huaqin Technology,China,Technology Hardware & Equipment,17.77,0.44,11.25,9.2,2.48,1.58
+1603,Invitation Homes,United States,Diversified Financials,2.69,0.47,18.7,20.7,17.47,0.144
+1604,BAC Holding International,Colombia,Business Services & Supplies,4.89,0.66,39.16,3.19,13.5,0.125
+1604,Inner Mongolia Baotou Steel,China,Materials,9.26,0.04,21.25,11.1,0.43,0.436
+1606,China Steel,Taiwan,Materials,11.22,0.06,21.2,9.62,0.53,0.529
+1607,Cosmo Energy Holdings,Japan,Oil & Gas Operations,18.18,0.52,14.55,3.4,2.86,1.249
+1607,Watsco,United States,Trading Companies,7.58,0.49,4.45,18.43,6.46,1.703
+1609,Iveco Group,Italy,Consumer Durables,16.54,0.38,20.13,4.2,2.3,0.822
+1610,Tata Power Company,India,Utilities,7.68,0.46,17.32,14.48,5.99,0.443
+1611,Daou Data,South Korea,Trading Companies,8.9,0.12,39.23,0.31,1.35,0.227
+1611,Hikari Tsushin,Japan,Utilities,4.32,1.0,14.54,12.1,23.15,0.297
+1613,PTT Global Chemical,Thailand,Oil & Gas Operations,17.24,-0.84,19.38,2.38,-4.87,0.89
+1614,Emera,Canada,Utilities,5.11,0.41,29.86,13.19,8.02,0.171
+1614,Lundbergs,Sweden,Diversified Financials,2.81,0.6,20.31,12.79,21.35,0.138
+1616,China Tourism Group Duty Free,China,Retailing,7.67,0.59,10.49,13.56,7.69,0.731
+1617,CapitaLand Integrated Commercial Trust,Singapore,Diversified Financials,1.2,0.7,18.7,11.9,58.33,0.064
+1617,Hangzhou Binjiang Real Estate Group,China,Construction,9.52,0.35,35.49,4.27,3.68,0.268
+1619,Snowflake,United States,IT Software & Services,3.63,-1.29,9.03,52.92,-35.54,0.402
+1620,Invesco,United States,Diversified Financials,6.06,0.8,28.14,6.24,13.2,0.215
+1621,Flagstar Financial,United States,Banking,6.08,-0.89,97.63,4.87,-14.64,0.062
+1622,Tradeweb Markets,United States,Diversified Financials,1.73,0.5,7.27,28.87,28.9,0.238
+1623,CTP,Netherlands,Construction,0.95,1.17,18.04,8.79,123.16,0.053
+1623,Neste,Finland,Oil & Gas Operations,22.32,-0.1,16.66,6.97,-0.45,1.34
+1625,Knorr-Bremse,Germany,Consumer Durables,8.53,0.48,10.39,15.49,5.63,0.821
+1626,Rajesh Exports,India,Consumer Durables,34.09,0.0,2.76,0.65,0.0,12.351
+1627,Metro Group,Germany,Food Markets,34.06,-0.19,12.87,2.16,-0.56,2.646
+1628,Hokuhoku Financial Group,Japan,Banking,1.19,0.22,106.78,2.04,18.49,0.011
+1629,Comfort Systems USA,United States,Construction,7.32,0.6,4.57,14.04,8.2,1.602
+1630,Vietnam Prosperity Joint-sock Commercial Bank,Vietnam,Banking,3.87,0.64,38.91,5.03,16.54,0.099
+1631,PBF Energy,United States,Oil & Gas Operations,33.12,-0.53,13.63,1.89,-1.6,2.43
+1632,Asian Paints,India,Chemicals,4.1,0.51,3.52,27.28,12.44,1.165
+1633,Moncler SpA,Italy,Household & Personal Products,3.36,0.69,5.7,16.85,20.54,0.589
+1634,Far East Horizon,Hong Kong,Business Services & Supplies,5.37,0.54,49.37,3.16,10.06,0.109
+1635,Canadian Tire Corporation,Canada,Retailing,11.94,0.65,15.46,6.01,5.44,0.772
+1636,Momentum Metropolitan Holdings,South Africa,Insurance,8.42,0.27,39.88,2.34,3.21,0.211
+1636,Zhejiang Expressway,China,Transportation,2.51,0.76,29.75,5.29,30.28,0.084
+1638,Ultrapar Participacoes,Brazil,Retailing,24.76,0.44,6.51,3.43,1.78,3.803
+1639,Novonesis A/S,Denmark,Chemicals,4.15,0.33,16.75,29.31,7.95,0.248
+1640,Cadence Bank,United States,Banking,2.92,0.54,47.74,5.27,18.49,0.061
+1641,Daou Technology,South Korea,Diversified Financials,8.53,0.26,38.82,0.63,3.05,0.22
+1641,United Natural Foods,United States,Food Markets,31.68,-0.08,7.73,1.59,-0.25,4.098
+1643,Sonova Holding,Switzerland,Health Care Equipment & Services,4.2,0.64,6.47,18.02,15.24,0.649
+1644,Ayala Corp,Philippines,Construction,5.69,0.73,30.29,6.32,12.83,0.188
+1645,Tryg,Denmark,Insurance,6.0,0.74,14.54,14.23,12.33,0.413
+1646,Axon Enterprise,United States,Aerospace & Defense,2.08,0.38,4.47,46.26,18.27,0.465
+1647,Asia Commercial Bank,Vietnam,Banking,2.38,0.67,33.9,4.1,28.15,0.07
+1648,Mobily,Saudi Arabia,Telecommunications Services,4.91,0.86,10.25,12.87,17.52,0.479
+1649,Pinnacle Financial Partners,United States,Banking,3.0,0.49,54.26,7.78,16.33,0.055
+1650,China Resources Gas Group,Hong Kong,Oil & Gas Operations,13.16,0.52,17.05,6.33,3.95,0.772
+1650,WT Microelectronics,Taiwan,Trading Companies,29.87,0.28,12.58,3.76,0.94,2.374
+1652,Roblox,United States,IT Software & Services,3.6,-0.94,7.17,44.43,-26.11,0.502
+1653,Group 1 Automotive,United States,Retailing,20.97,0.47,9.89,5.3,2.24,2.12
+1653,NEXON,Japan,IT Software & Services,2.94,0.89,8.0,12.54,30.27,0.368
+1655,Shanghai Commercial & Savings Bank,Taiwan,Banking,3.15,0.42,76.14,6.94,13.33,0.041
+1656,Companhia Energetica de Minas Gerais,Brazil,Utilities,7.39,1.32,9.67,5.51,17.86,0.764
+1657,JM Smucker,United States,"Food, Drink & Tobacco",8.79,-0.26,18.43,12.26,-2.96,0.477
+1658,Bank of Zhengzhou,China,Banking,3.62,0.26,92.66,1.07,7.18,0.039
+1658,Power Assets Holdings,Hong Kong,Utilities,0.12,0.78,12.11,13.94,650.0,0.01
+1660,Bureau Veritas,France,Business Services & Supplies,6.75,0.62,7.45,14.22,9.19,0.906
+1661,Krafton,South Korea,IT Software & Services,1.99,0.96,5.38,11.8,48.24,0.37
+1662,DCC,Ireland,Oil & Gas Operations,24.8,0.42,11.97,6.31,1.69,2.072
+1662,Hanwha Ocean,South Korea,Capital Goods,8.18,0.37,12.12,19.17,4.52,0.675
+1664,Compal Electronics,Taiwan,Technology Hardware & Equipment,28.34,0.31,14.14,3.63,1.09,2.004
+1665,Gen Digital,United States,IT Software & Services,3.89,0.64,15.36,15.57,16.45,0.253
+1666,China Merchants Port Holdings,Hong Kong,Transportation,1.52,1.01,21.82,6.65,66.45,0.07
+1667,Kiwoom Securities,South Korea,Diversified Financials,2.18,0.61,37.83,2.02,27.98,0.058
+1667,Zheshang Development Group,China,Trading Companies,28.63,0.1,6.91,0.61,0.35,4.143
+1669,Japan Securities Finance,Japan,Diversified Financials,0.35,0.06,90.51,0.98,17.14,0.004
+1670,Hachijuni Bank,Japan,Banking,1.41,0.24,88.33,3.13,17.02,0.016
+1671,Cloudflare,United States,IT Software & Services,1.67,-0.08,3.3,42.0,-4.79,0.506
+1671,Globalfoundries,United States,Semiconductors,6.75,-0.26,16.8,19.51,-3.85,0.402
+1671,Hansoh Pharmaceutical Group,China,Drugs & Biotechnology,1.7,0.61,4.34,18.32,35.88,0.392
+1674,Nishi-nippon Financial Holdings,Japan,Banking,1.18,0.18,87.81,1.9,15.25,0.013
+1675,Securitas,Sweden,Business Services & Supplies,15.31,0.49,11.38,8.81,3.2,1.345
+1676,Altice USA,United States,Telecommunications Services,8.95,-0.1,32.72,1.09,-1.12,0.274
+1677,Hera,Italy,Utilities,13.94,0.53,15.6,6.66,3.8,0.894
+1678,Weyerhaeuser,United States,Diversified Financials,7.09,0.36,16.52,18.01,5.08,0.429
+1679,Avolta,Switzerland,Retailing,15.59,0.12,19.2,6.51,0.77,0.812
+1679,Chailease Holding,Taiwan,Business Services & Supplies,3.17,0.7,29.97,5.88,22.08,0.106
+1679,WPG Holdings,Taiwan,Trading Companies,27.42,0.23,12.38,3.43,0.84,2.215
+1682,Kyushu Financial Group,Japan,Banking,1.4,0.16,85.81,2.1,11.43,0.016
+1683,Tingyi Holding,China,"Food, Drink & Tobacco",11.21,0.52,7.28,10.02,4.64,1.54
+1684,Sofina,Belgium,Diversified Financials,1.38,1.47,11.55,9.14,106.52,0.119
+1685,Chandra Asri Petrochemical,Indonesia,Chemicals,1.78,-0.07,5.66,40.09,-3.93,0.314
+1686,North Pacific Bank,Japan,Banking,0.91,0.1,83.84,1.26,10.99,0.011
+1687,Rollins,United States,Business Services & Supplies,3.46,0.48,2.95,26.83,13.87,1.173
+1688,Take-Two Interactive Software,United States,IT Software & Services,5.45,-3.66,12.68,39.78,-67.16,0.43
+1689,Barry Callebaut,Switzerland,"Food, Drink & Tobacco",14.69,0.16,19.77,5.05,1.09,0.743
+1689,E-L Financial,Canada,Insurance,2.5,1.14,19.55,3.24,45.6,0.128
+1689,LIC Housing Finance,India,Business Services & Supplies,3.32,0.62,35.72,3.81,18.67,0.093
+1692,CPFL Energia,Brazil,Utilities,7.91,1.01,12.48,7.92,12.77,0.634
+1692,Dai Nippon Printing,Japan,Business Services & Supplies,9.52,0.85,12.59,5.87,8.93,0.756
+1694,Cambricon Technologies,China,Semiconductors,0.31,0.02,0.96,39.4,6.45,0.323
+1695,Columbia Banking System,United States,Banking,2.95,0.5,51.52,4.75,16.95,0.057
+1696,IEIT Systems,China,Technology Hardware & Equipment,15.93,0.32,9.75,9.74,2.01,1.634
+1697,Yamaguchi Financial,Japan,Banking,1.29,0.19,81.75,2.38,14.73,0.016
+1698,Shenzhen Overseas,China,Media,7.24,-1.2,44.63,2.7,-16.57,0.162
+1699,Link REIT,Hong Kong,Diversified Financials,1.85,-0.29,31.05,11.96,-15.68,0.06
+1700,Rexel,France,Trading Companies,20.86,0.37,14.92,7.84,1.77,1.398
+1701,Kongsberg Gruppen,Norway,Capital Goods,4.54,0.48,6.11,26.43,10.57,0.743
+1702,International Container Terminal Services,Philippines,Transportation,2.91,0.83,7.83,12.56,28.52,0.372
+1703,Interpublic Group,United States,Media,10.52,0.49,17.13,9.15,4.66,0.614
+1704,Computershare,Australia,IT Software & Services,3.01,0.7,5.05,14.67,23.26,0.596
+1704,Hirogin Holdings,Japan,Banking,1.17,0.22,78.7,2.36,18.8,0.015
+1706,Jiangxi Bank,China,Banking,3.13,0.1,78.59,0.58,3.19,0.04
+1706,Pop Mart International Group,China,Media,1.81,0.43,2.07,29.5,23.76,0.874
+1708,Randstad N.V.,Netherlands,Business Services & Supplies,25.59,0.12,11.79,7.01,0.47,2.17
+1709,Gaming And Leisure Properties,United States,Diversified Financials,1.55,0.77,12.13,13.12,49.68,0.128
+1709,Yunnan Copper,China,Materials,25.47,0.19,6.79,3.24,0.75,3.751
+1711,Erie Indemnity,United States,Insurance,3.9,0.61,2.97,16.85,15.64,1.313
+1712,B3,Brazil,Diversified Financials,1.76,0.85,7.5,12.04,48.3,0.235
+1713,Adecco Group,Switzerland,Business Services & Supplies,25.03,0.33,12.53,4.38,1.32,1.998
+1713,Doosan,South Korea,Technology Hardware & Equipment,13.3,-0.17,20.48,3.83,-1.28,0.649
+1715,Ceconomy,Germany,Retailing,24.91,0.08,13.56,1.79,0.32,1.837
+1716,Focus Media Information Technology,China,Conglomerates,1.7,0.72,3.22,13.74,42.35,0.528
+1716,Huntington Ingalls Industries,United States,Aerospace & Defense,11.54,0.55,12.77,8.87,4.77,0.904
+1718,Harel Insurance Investments & Financial Services,Israel,Insurance,7.34,0.26,42.07,3.42,3.54,0.174
+1718,Toppan Printing,Japan,Business Services & Supplies,11.36,0.59,14.94,8.07,5.19,0.76
+1720,Kyoto Financial Group,Japan,Banking,1.0,0.21,75.42,4.86,21.0,0.013
+1721,Public Power,Greece,Utilities,9.71,0.16,28.29,5.39,1.65,0.343
+1722,InterContinental Hotels,United Kingdom,"Hotels, Restaurants & Leisure",4.92,0.63,4.75,16.19,12.8,1.036
+1722,Latour Ab Investment,Sweden,Diversified Financials,2.45,0.58,6.08,17.84,23.67,0.403
+1722,Sasol,South Africa,Chemicals,14.23,-2.69,19.48,2.23,-18.9,0.73
+1725,Zhongji Innolight,China,Semiconductors,3.56,0.8,4.36,12.66,22.47,0.817
+1726,Datadog,United States,IT Software & Services,2.68,0.18,5.79,35.02,6.72,0.463
+1727,Sinotrans Ltd.,China,Transportation,14.63,0.54,10.58,3.24,3.69,1.383
+1728,CoStar Group,United States,IT Software & Services,2.74,0.14,9.26,34.93,5.11,0.296
+1729,Clal Insurance Enterprises,Israel,Insurance,6.94,0.19,45.63,2.22,2.74,0.152
+1730,BG Financial Group,Panama,Banking,1.79,0.8,19.67,9.03,44.69,0.091
+1731,SBI Sumishin Net Bank,Japan,Banking,0.9,0.17,73.58,4.17,18.89,0.012
+1732,Lotte Shopping,South Korea,Retailing,10.26,-0.74,26.49,1.32,-7.21,0.387
+1732,Medipal Holdings,Japan,Health Care Equipment & Services,24.1,0.33,12.44,3.45,1.37,1.937
+1734,Clorox,United States,Household & Personal Products,7.17,0.46,5.58,17.03,6.42,1.285
+1735,Taiwan Business Bank,Taiwan,Banking,2.24,0.35,72.44,3.93,15.62,0.031
+1735,Unicharm,Japan,Household & Personal Products,6.53,0.54,7.89,16.09,8.27,0.828
+1737,BIM Birlesik Magazalar,Turkey,Food Markets,14.94,0.53,6.67,7.22,3.55,2.24
+1738,Bank of Jiujiang,Hong Kong,Banking,2.86,0.06,70.75,1.73,2.1,0.04
+1738,BayWa,Germany,Trading Companies,23.6,-0.6,13.41,0.34,-2.54,1.76
+1740,Hologic,United States,Health Care Equipment & Services,4.04,0.74,8.73,13.02,18.32,0.463
+1741,KION Group,Germany,Capital Goods,12.44,0.39,20.91,5.51,3.14,0.595
+1741,Qingdao Rural Commercial Bank,China,Banking,2.64,0.39,70.55,2.4,14.77,0.037
+1743,Chugin Financial Group,Japan,Banking,1.31,0.15,70.44,1.92,11.45,0.019
+1744,Coca-Cola Bottling Consolidated,United States,"Food, Drink & Tobacco",6.9,0.63,5.61,11.94,9.13,1.23
+1745,Aramark,United States,"Hotels, Restaurants & Leisure",17.55,0.34,12.71,8.73,1.94,1.381
+1746,Orient Securities,China,Diversified Financials,2.9,0.43,57.23,4.89,14.83,0.051
+1746,Zscaler,United States,Business Services & Supplies,2.42,-0.02,5.01,33.36,-0.83,0.483
+1748,Shimizu,Japan,Construction,12.44,0.52,16.0,7.07,4.18,0.778
+1749,Taylor Morrison,United States,Construction,8.36,0.91,9.38,5.78,10.89,0.891
+1750,Hygon Information Technology,China,IT Software & Services,1.36,0.3,4.28,33.0,22.06,0.318
+1750,Voestalpine,Austria,Materials,17.35,-0.07,16.1,4.42,-0.4,1.078
+1752,Daishi Hokuetsu Financial Group,Japan,Banking,1.21,0.16,68.91,1.83,13.22,0.018
+1753,Alnylam Pharmaceuticals,United States,Drugs & Biotechnology,2.25,-0.28,4.3,32.72,-12.44,0.523
+1753,Central Bank of India,India,Banking,4.65,0.44,54.72,3.9,9.46,0.085
+1755,Bank of Lanzhou,China,Banking,2.67,0.26,68.55,1.81,9.74,0.039
+1756,Ampol,Australia,Oil & Gas Operations,22.78,0.08,8.25,3.42,0.35,2.761
+1756,Crown Holdings,United States,Materials,11.82,0.42,13.85,10.45,3.55,0.853
+1758,Pentair,United Kingdom,Capital Goods,4.08,0.65,6.75,14.81,15.93,0.604
+1759,Bausch Health Companies,Canada,Drugs & Biotechnology,9.63,-0.04,26.52,2.01,-0.42,0.363
+1760,Eve Energy,China,Capital Goods,7.19,0.57,14.96,11.51,7.93,0.481
+1760,Zall Smart Commerce Group,China,Transportation,22.56,0.02,9.52,0.33,0.09,2.37
+1762,HubSpot,United States,IT Software & Services,2.63,0.0,3.8,32.1,0.0,0.692
+1762,Permian Resources,United States,Oil & Gas Operations,5.0,0.99,17.16,8.71,19.8,0.291
+1764,FIBI Holdings,Israel,Banking,3.45,0.31,68.22,2.04,8.99,0.051
+1764,Prio,Brazil,Oil & Gas Operations,2.66,1.91,9.02,5.04,71.8,0.295
+1766,Avnet,United States,Trading Companies,22.48,0.32,11.94,4.49,1.42,1.883
+1766,Domino's Pizza,United States,"Hotels, Restaurants & Leisure",4.71,0.58,1.82,16.72,12.31,2.588
+1766,Grupo Elektra,Mexico,Retailing,10.98,-0.61,23.09,3.8,-5.56,0.476
+1769,Oshkosh,United States,Consumer Durables,10.76,0.68,9.42,5.74,6.32,1.142
+1770,Saab Group,Sweden,Aerospace & Defense,6.14,0.44,10.12,23.61,7.17,0.607
+1771,Daito Trust Construction,Japan,Construction,12.04,0.6,6.84,7.12,4.98,1.76
+1771,Luzerner Kantonalbank,Switzerland,Banking,1.34,0.33,68.06,4.01,24.63,0.02
+1773,Ryder System,United States,Transportation,12.67,0.5,16.42,5.67,3.95,0.772
+1774,Anhui Gujing Distillery,China,"Food, Drink & Tobacco",2.94,0.78,5.93,12.13,26.53,0.496
+1774,Gunma Bank,Japan,Banking,1.25,0.25,67.52,2.97,20.0,0.019
+1774,Northern Star Resources,Australia,Materials,3.66,0.62,8.54,15.23,16.94,0.429
+1777,Saudi Investment Bank,Saudi Arabia,Banking,2.62,0.5,43.67,5.03,19.08,0.06
+1778,F.N.B.,United States,Banking,2.59,0.46,49.02,4.78,17.76,0.053
+1778,Microchip Technology,United States,Semiconductors,4.76,0.31,15.63,25.22,6.51,0.305
+1780,77 Bank,Japan,Banking,0.97,0.24,66.8,2.2,24.74,0.015
+1781,Yunnan Baiyao Group,China,Drugs & Biotechnology,5.53,0.66,7.25,14.16,11.93,0.763
+1782,Commerce Bancshares,United States,Banking,1.9,0.54,32.37,8.12,28.42,0.059
+1782,Elia System Operator,Belgium,Utilities,4.08,0.46,25.98,11.09,11.27,0.157
+1782,Keppel Ltd,Singapore,Construction,4.94,0.7,20.27,9.12,14.17,0.244
+1785,Mid-america Apartment Communities,United States,Diversified Financials,2.19,0.53,11.81,18.63,24.2,0.185
+1786,Beijing Shougang,China,Materials,14.47,0.11,18.17,3.71,0.76,0.796
+1786,EasyJet,United Kingdom,Transportation,11.8,0.57,14.8,4.89,4.83,0.797
+1786,Jointown Pharmaceutical Group,China,Health Care Equipment & Services,20.64,0.28,14.4,3.42,1.36,1.433
+1789,Goertek,China,Technology Hardware & Equipment,13.53,0.38,10.83,9.96,2.81,1.249
+1790,Alaska Air Group,United States,Transportation,12.64,0.36,19.82,5.14,2.85,0.638
+1791,UMB Financial,United States,Banking,2.79,0.44,50.49,6.95,15.77,0.055
+1792,Oi,Brazil,Telecommunications Services,0.59,1.78,3.78,0.42,301.69,0.156
+1793,Bank of Xi'an,China,Banking,2.38,0.34,64.1,2.11,14.29,0.037
+1794,Zhejiang Chint Electrics,China,Capital Goods,8.41,0.58,19.23,6.65,6.9,0.437
+1795,iM Financial Group,South Korea,Banking,3.84,0.14,63.95,1.11,3.65,0.06
+1796,Bank Muscat,Oman,Banking,2.11,0.54,37.26,4.89,25.59,0.057
+1796,JB Financial Group,South Korea,Banking,3.05,0.47,45.32,2.25,15.41,0.067
+1798,Bendigo & Adelaide Bank,Australia,Banking,3.41,0.32,63.26,3.94,9.38,0.054
+1799,CoreWeave,United States,IT Software & Services,1.92,-0.86,17.83,19.28,-44.79,0.108
+1800,AVIC Capital,China,Business Services & Supplies,2.56,0.03,63.05,4.19,1.17,0.041
+1800,Eastroc Beverage (Group),China,"Food, Drink & Tobacco",2.36,0.5,3.13,19.84,21.19,0.754
+1800,Uniqa,Austria,Insurance,8.27,0.38,30.34,3.54,4.59,0.273
+1803,Autoliv,Sweden,Consumer Durables,10.35,0.69,8.11,7.04,6.67,1.276
+1804,Satellite Chemical,China,Chemicals,6.77,0.92,9.47,8.86,13.59,0.715
+1805,Starwood Property Trust,United States,Diversified Financials,2.04,0.35,62.56,6.38,17.16,0.033
+1806,Bank of Queensland,Australia,Banking,3.42,0.2,62.46,3.1,5.85,0.055
+1806,Valley National Bancorp,United States,Banking,3.53,0.39,61.87,4.81,11.05,0.057
+1808,Blom Bank,Lebanon,Banking,1.7,1.08,18.11,0.91,63.53,0.094
+1809,F5,United States,IT Software & Services,2.89,0.59,5.9,15.57,20.42,0.49
+1810,Basler Kantonalbank,Switzerland,Banking,1.78,0.21,61.67,0.45,11.8,0.029
+1810,Steris,Ireland,Health Care Equipment & Services,5.4,0.47,10.01,22.11,8.7,0.539
+1812,Banque Centrale Populaire,Morocco,Banking,3.26,0.42,53.52,5.87,12.88,0.061
+1813,Almarai,Saudi Arabia,"Food, Drink & Tobacco",5.67,0.63,9.88,14.34,11.11,0.574
+1813,Eicher Motors,India,Automotive,2.14,0.53,2.91,17.88,24.77,0.735
+1813,Parkland,Canada,Trading Companies,20.66,0.09,9.77,4.32,0.44,2.115
+1816,SLM,United States,Business Services & Supplies,3.05,0.62,28.9,5.84,20.33,0.106
+1817,AGC,Japan,Consumer Durables,13.65,-0.62,18.39,6.5,-4.54,0.742
+1817,ELM,Saudi Arabia,IT Software & Services,1.97,0.49,2.54,21.22,24.87,0.776
+1819,Weihai City Commercial Bank,China,Banking,2.61,0.28,60.59,2.31,10.73,0.043
+1820,Whirlpool,United States,Consumer Durables,15.74,0.01,16.51,4.29,0.06,0.953
+1821,Inhibrx Biosciences,United States,Drugs & Biotechnology,0.0,1.69,0.18,0.18,,0.0
+1822,Aeroports de Paris,France,Transportation,6.66,0.37,20.89,12.23,5.56,0.319
+1822,SiriusXM Holdings,United States,Media,8.7,-1.59,27.52,7.34,-18.28,0.316
+1822,Sprouts Farmers Markets,United States,Food Markets,7.72,0.38,4.11,16.5,4.92,1.878
+1825,Olympus,Japan,Health Care Equipment & Services,6.51,0.55,8.95,13.76,8.45,0.727
+1826,Asbury Automotive Group,United States,Retailing,17.19,0.43,10.47,4.39,2.5,1.642
+1827,First National Of Nebraska,United States,Banking,3.23,0.56,32.31,3.71,17.34,0.1
+1827,Tongling Nonferrous Metals,China,Materials,20.05,0.39,11.09,5.55,1.95,1.808
+1829,SGH,Australia,Trading Companies,7.08,0.52,8.17,12.88,7.34,0.867
+1830,LS Corp,South Korea,Capital Goods,20.2,0.17,13.94,2.41,0.84,1.449
+1831,Inventec,Taiwan,Technology Hardware & Equipment,20.12,0.23,10.25,4.44,1.14,1.963
+1832,Iyogin Holdings,Japan,Banking,1.39,0.35,59.55,3.24,25.18,0.023
+1833,Essential Utilities,United States,Utilities,2.09,0.6,18.46,11.05,28.71,0.113
+1834,ARC Resources,Canada,Oil & Gas Operations,3.72,0.82,9.39,11.15,22.04,0.396
+1834,NH Investment & Securities,South Korea,Diversified Financials,4.11,0.48,42.41,3.43,11.68,0.097
+1834,Viva Energy Group,Australia,Oil & Gas Operations,19.88,-0.05,7.51,1.7,-0.25,2.647
+1837,MBH Bank Plc.,Hungary,Banking,3.4,0.56,31.48,5.04,16.47,0.108
+1838,Konami,Japan,IT Software & Services,2.76,0.51,4.13,18.16,18.48,0.668
+1838,Trade Desk,United States,IT Software & Services,2.44,0.39,6.11,26.77,15.98,0.399
+1840,Beazley,Ireland,Insurance,6.29,1.13,15.42,7.41,17.97,0.408
+1841,Shanghai Tunnel Engineering,China,Construction,9.54,0.39,23.67,2.63,4.09,0.403
+1842,Kesko,Finland,Food Markets,12.89,0.41,8.77,9.33,3.18,1.47
+1843,Airports of Thailand,Thailand,Transportation,1.96,0.57,5.98,15.75,29.08,0.328
+1844,Xiamen Bank,China,Banking,1.95,0.35,57.48,2.26,17.95,0.034
+1845,Celanese,United States,Chemicals,10.28,-1.52,22.86,4.87,-14.79,0.45
+1845,Tech Mahindra,India,IT Software & Services,6.27,0.5,5.21,16.75,7.97,1.203
+1847,BeiGene,Cayman Islands,Drugs & Biotechnology,3.81,-0.64,5.92,26.98,-16.8,0.644
+1848,Bank Of Gansu,China,Banking,1.99,0.08,56.81,0.45,4.02,0.035
+1849,China Mengniu Dairy,Hong Kong,"Food, Drink & Tobacco",12.32,0.01,14.56,9.72,0.08,0.846
+1850,Yara International,Norway,Chemicals,14.18,0.29,15.67,8.28,2.05,0.905
+1851,Federal Bank,India,Banking,3.71,0.48,41.33,5.64,12.94,0.09
+1852,Alfresa Holdings,Japan,Health Care Equipment & Services,19.41,0.23,10.13,2.57,1.18,1.916
+1852,SKF Group,Sweden,Materials,9.21,0.6,11.27,8.75,6.51,0.817
+1854,Talen Energy,United States,Utilities,2.37,1.0,6.74,9.63,42.19,0.352
+1855,Buzzi Unicem,Italy,Construction,4.67,1.02,9.0,9.46,21.84,0.519
+1855,Prosperity Bancshares,United States,Banking,1.8,0.5,38.77,6.4,27.78,0.046
+1857,Hengyi Petrochemical,China,Household & Personal Products,17.4,0.03,14.73,2.76,0.17,1.181
+1858,Equatorial Energia,Brazil,Utilities,8.41,0.52,18.84,7.92,6.18,0.446
+1859,Cipla,India,Drugs & Biotechnology,3.23,0.6,4.13,14.42,18.58,0.782
+1860,New World Development,Hong Kong,Construction,4.04,-2.43,55.04,1.56,-60.15,0.073
+1860,Shenzhou International Group Holdings,China,Household & Personal Products,3.98,0.87,7.28,10.25,21.86,0.547
+1862,Americanas,Brazil,Retailing,2.67,1.54,2.83,0.21,57.68,0.943
+1863,FactSet Research Systems,United States,Business Services & Supplies,2.25,0.54,4.24,16.11,24.0,0.531
+1863,Ricoh,Japan,Technology Hardware & Equipment,16.41,0.28,15.24,5.69,1.71,1.077
+1865,Kimco Realty,United States,Diversified Financials,2.06,0.41,20.31,13.83,19.9,0.101
+1866,MasTec,United States,Construction,12.3,0.16,9.46,9.89,1.3,1.3
+1867,Solventum,United States,Health Care Equipment & Services,8.25,0.48,14.46,11.43,5.82,0.571
+1867,Warner Music Group,United States,Business Services & Supplies,6.34,0.5,9.15,15.52,7.89,0.693
+1869,EMS-Chemie Holding,Switzerland,Chemicals,2.35,0.52,2.46,16.8,22.13,0.955
+1870,Ag Anadolu Grubu Holding Anonim Sirketi,Turkey,"Food, Drink & Tobacco",16.21,0.14,15.38,1.81,0.86,1.054
+1871,Nippon Express Holdings,Japan,Transportation,17.02,0.21,14.62,4.67,1.23,1.164
+1872,Indorama Ventures,Thailand,Chemicals,15.35,-0.58,15.88,3.11,-3.78,0.967
+1873,Eternal,India,Transportation,2.15,0.08,4.07,25.79,3.72,0.528
+1874,CP Axtra,Thailand,Food Markets,14.42,0.3,16.03,7.64,2.08,0.9
+1875,Digital China Group,China,Technology Hardware & Equipment,18.07,0.1,6.24,3.64,0.55,2.896
+1875,Haidilao International Holding,China,"Hotels, Restaurants & Leisure",5.94,0.65,3.12,12.58,10.94,1.904
+1875,Webuild,Italy,Construction,11.93,0.21,18.92,3.52,1.76,0.631
+1875,Will Semiconductor,China,Semiconductors,3.57,0.46,5.34,20.05,12.89,0.669
+1879,Shandong Hi-Speed Road & Bridge Group,China,Construction,9.89,0.32,22.38,1.25,3.24,0.442
+1880,Lion Finance Group,United Kingdom,Banking,2.1,0.92,18.55,3.37,43.81,0.113
+1881,KGHM Polska Miedz,Poland,Materials,8.72,0.72,13.05,6.69,8.26,0.668
+1882,Wan Hai Lines,Taiwan,Transportation,5.04,1.48,12.55,7.09,29.37,0.402
+1883,Navient,United States,Business Services & Supplies,4.24,0.13,51.79,1.21,3.07,0.082
+1884,DLF,India,Construction,0.84,0.48,7.47,18.93,57.14,0.112
+1884,Jinshang Bank,China,Banking,1.85,0.24,51.58,1.05,12.97,0.036
+1886,AmBank Group,Malaysia,Banking,1.84,0.43,44.17,3.79,23.37,0.042
+1887,San-In Godo Bank,Japan,Banking,0.79,0.13,51.42,1.3,16.46,0.015
+1888,Braskem,Brazil,Chemicals,14.36,-2.1,16.44,1.58,-14.62,0.873
+1889,TMX Group,Canada,Diversified Financials,2.17,0.35,27.96,10.71,16.13,0.078
+1889,Yunnan Yuntianhua,China,Transportation,8.42,0.74,7.05,5.64,8.79,1.194
+1891,Pandora,Denmark,Consumer Durables,4.59,0.76,3.85,11.13,16.56,1.192
+1892,Mercuries & Associates,Taiwan,Insurance,3.58,0.05,50.52,0.44,1.4,0.071
+1893,Grupo Catalana Occidente,Spain,Insurance,6.44,0.69,20.04,6.58,10.71,0.321
+1894,Aozora Bank,Japan,Diversified Financials,1.45,-0.13,50.42,1.89,-8.97,0.029
+1894,Manpower,United States,Business Services & Supplies,17.54,0.11,8.04,1.98,0.63,2.182
+1896,Ningbo Jintian Copper (Group),China,Materials,17.52,0.07,3.78,1.34,0.4,4.635
+1897,Inchcape,United Kingdom,Trading Companies,11.84,0.54,7.06,3.35,4.56,1.677
+1897,St. Galler Kantonalbank,Switzerland,Banking,1.19,0.24,50.3,3.51,20.17,0.024
+1897,Zalando,Germany,Retailing,11.44,0.27,8.59,10.18,2.36,1.332
+1900,Saipem,Italy,Construction,15.74,0.33,15.2,4.47,2.1,1.036
+1901,Nitori Holdings,Japan,Retailing,6.18,0.58,8.46,12.98,9.39,0.73
+1902,Stora Enso,Finland,Materials,9.93,-0.1,21.77,7.22,-1.01,0.456
+1903,Aier Eye Hospital Group,China,Health Care Equipment & Services,3.01,0.51,4.77,16.68,16.94,0.631
+1904,Yes Bank,India,Banking,4.38,0.29,49.62,6.53,6.62,0.088
+1905,New Hope Liuhe,China,"Food, Drink & Tobacco",14.3,0.07,16.17,5.95,0.49,0.884
+1906,Hyakugo Bank,Japan,Banking,0.79,0.11,49.08,1.13,13.92,0.016
+1907,IHH Healthcare,Malaysia,Health Care Equipment & Services,5.33,0.58,12.69,13.85,10.88,0.42
+1907,Teleperformance,France,Business Services & Supplies,11.12,0.57,12.5,6.2,5.13,0.89
+1909,Nova Ljubljanska Banka,Slovenia,Banking,1.84,0.56,29.03,3.01,30.43,0.063
+1910,Huaibei Mining Holdings,China,Materials,9.03,0.67,12.02,4.5,7.42,0.751
+1911,AlRayan Bank,Qatar,Diversified Financials,2.01,0.4,46.5,5.58,19.9,0.043
+1912,Juroku  Financial Group,Japan,Banking,0.79,0.13,48.69,1.19,16.46,0.016
+1912,PT Adaro Energy Indonesia,Indonesia,Materials,2.08,1.38,10.91,3.38,66.35,0.191
+1914,Celltrion,South Korea,Drugs & Biotechnology,2.61,0.31,14.3,23.27,11.88,0.183
+1915,Dentsu,Japan,Media,9.31,-1.27,22.32,5.4,-13.64,0.417
+1915,Shiga Bank,Japan,Banking,0.79,0.09,48.31,1.83,11.39,0.016
+1917,AltaGas,Canada,Oil & Gas Operations,9.1,0.44,18.14,8.6,4.84,0.502
+1917,Hulic,Japan,Construction,4.2,0.68,21.74,7.66,16.19,0.193
+1919,First Quantum Minerals,Canada,Materials,4.96,0.14,24.18,11.45,2.82,0.205
+1919,Straumann Holding,Switzerland,Health Care Equipment & Services,2.84,0.44,4.07,19.58,15.49,0.698
+1921,Qinghai Salt Lake Industry,China,Chemicals,1.97,0.68,6.45,11.73,34.52,0.305
+1922,Celestica,Canada,Technology Hardware & Equipment,10.1,0.42,5.83,10.33,4.16,1.732
+1923,Bangchak,Thailand,Retailing,16.85,0.05,9.28,1.44,0.3,1.816
+1923,DCI Indonesia,Indonesia,Business Services & Supplies,0.14,0.07,0.32,23.65,50.0,0.438
+1925,Just Group,United Kingdom,Insurance,4.27,0.09,47.49,1.87,2.11,0.09
+1926,Delivery Hero,Germany,IT Software & Services,13.3,-0.95,13.2,8.87,-7.14,1.008
+1927,Graphic Packaging,United States,"Engineering, Manufacturing",8.81,0.66,11.14,7.55,7.49,0.791
+1928,SSAB,Sweden,Materials,9.78,0.62,10.02,6.16,6.34,0.976
+1929,International Distributions Services,United Kingdom,Transportation,16.68,0.32,11.11,4.67,1.92,1.501
+1930,Hanwa,Japan,Trading Companies,16.67,0.26,7.43,1.31,1.56,2.244
+1930,Wärtsilä,Finland,Capital Goods,7.18,0.58,8.48,10.29,8.08,0.847
+1932,Ubiquiti,United States,Technology Hardware & Equipment,2.15,0.44,1.18,18.94,20.47,1.822
+1933,Bid,South Africa,"Hotels, Restaurants & Leisure",12.55,0.43,5.77,8.38,3.43,2.175
+1934,Arab Banking,Bahrain,Banking,3.7,0.28,46.27,1.05,7.57,0.08
+1935,Ambuja Cements,India,Construction,3.94,0.51,9.14,15.81,12.94,0.431
+1935,China Fortune Land Development,China,Construction,4.17,-0.89,46.15,1.21,-21.34,0.09
+1935,Kingfisher,United Kingdom,Retailing,16.3,0.24,14.22,6.39,1.47,1.146
+1935,Symrise,Germany,Chemicals,5.41,0.52,8.84,15.52,9.61,0.612
+1939,Prologis Property Mexico,Mexico,Diversified Financials,0.47,1.3,9.27,5.57,276.6,0.051
+1939,SpareBank 1 SR-Bank,Norway,Banking,2.34,0.47,36.08,5.66,20.09,0.065
+1939,Sumec Corporation,China,Capital Goods,16.47,0.16,8.25,1.71,0.97,1.996
+1942,Bolsa de Valores de Colombia,Colombia,Diversified Financials,0.09,0.02,46.05,0.18,22.22,0.002
+1942,Jio Financial Services,India,Diversified Financials,0.25,0.19,15.62,18.81,76.0,0.016
+1942,Tyler Technologies,United States,IT Software & Services,2.19,0.29,5.19,22.61,13.24,0.422
+1945,Deutsche Pfandbriefbank,Germany,Banking,3.3,0.08,45.74,0.84,2.42,0.072
+1946,Samsara,United States,IT Software & Services,1.25,-0.15,2.02,22.44,-12.0,0.619
+1947,Elbit Systems,Israel,Aerospace & Defense,6.83,0.32,10.97,16.71,4.69,0.623
+1947,W. P. Carey,United States,Diversified Financials,1.58,0.46,17.54,13.27,29.11,0.09
+1949,GFL Environmental,Canada,Business Services & Supplies,5.74,-0.53,15.38,19.26,-9.23,0.373
+1949,Skechers USA,United States,Household & Personal Products,9.13,0.64,8.65,7.19,7.01,1.055
+1951,National Bank of Ras Al-Khaimah (P.S.C.),United Arab Emirates,Banking,1.97,0.6,24.72,3.59,30.46,0.08
+1951,RattanIndia Power,India,Utilities,0.39,1.29,1.14,0.67,330.77,0.342
+1953,China Gas Holdings,Hong Kong,Oil & Gas Operations,10.3,0.4,19.76,4.85,3.88,0.521
+1953,Unisplendour,China,Technology Hardware & Equipment,11.19,0.3,12.13,9.89,2.68,0.923
+1955,Sichuan Biokin Pharmaceutical,China,Drugs & Biotechnology,0.81,0.52,0.98,15.24,64.2,0.827
+1955,Sigma Healthcare,Australia,Drugs & Biotechnology,3.18,-0.01,1.16,22.1,-0.31,2.741
+1957,EFG International,Switzerland,Diversified Financials,3.08,0.37,44.8,4.34,12.01,0.069
+1957,Kohl's,United States,Retailing,16.22,0.11,13.56,0.79,0.68,1.196
+1959,CIFI Holdings Group,China,Construction,6.64,-0.98,35.09,0.33,-14.76,0.189
+1960,BXP,United States,Diversified Financials,3.41,0.01,26.09,10.43,0.29,0.131
+1960,Goneo Group,China,Capital Goods,2.33,0.6,3.02,12.65,25.75,0.772
+1962,Bank of Cyprus Holdings,Cyprus,Banking,1.41,0.55,27.42,2.82,39.01,0.051
+1962,Eva Airways,Taiwan,Transportation,6.88,0.9,10.79,6.43,13.08,0.638
+1964,BEKB-BCBE,Switzerland,Banking,0.88,0.21,44.69,2.82,23.86,0.02
+1965,Alior Bank,Poland,Banking,2.12,0.59,24.91,3.72,27.83,0.085
+1966,Sime Darby,Malaysia,Trading Companies,16.09,0.34,10.53,3.23,2.11,1.528
+1967,Liberty Media Corporation Series A Liberty Formula One,United States,Media,3.65,-0.03,11.76,21.84,-0.82,0.31
+1968,Umicore,Belgium,Materials,16.07,-1.6,9.98,2.28,-9.96,1.61
+1969,AVIC Chengdu Aircraft,China,Technology Hardware & Equipment,0.24,0.02,0.58,21.79,8.33,0.414
+1969,China Resources Beer (Holdings),Hong Kong,"Food, Drink & Tobacco",5.37,0.66,9.49,11.5,12.29,0.566
+1969,Hertz Global Holdings,United States,Business Services & Supplies,9.05,-2.86,21.8,1.18,-31.6,0.415
+1972,Nexi S.p.A.,Italy,Banking,7.88,0.18,25.36,7.17,2.28,0.311
+1973,Hancock Holding,United States,Banking,1.91,0.47,34.75,4.48,24.61,0.055
+1974,Accor,France,"Hotels, Restaurants & Leisure",6.06,0.62,12.48,11.55,10.23,0.486
+1974,Suzuken,Japan,Drugs & Biotechnology,15.91,0.23,8.3,2.39,1.45,1.917
+1976,Logitech International,Switzerland,Technology Hardware & Equipment,4.55,0.65,3.73,11.48,14.29,1.22
+1976,Trent,India,Retailing,1.94,0.23,0.99,21.38,11.86,1.96
+1978,Reddit,United States,IT Software & Services,1.3,-0.48,2.34,21.36,-36.92,0.556
+1979,Nanto Bank,Japan,Banking,0.63,0.09,43.55,0.83,14.29,0.014
+1980,NOV,United States,Oil & Gas Operations,8.87,0.64,11.36,4.67,7.22,0.781
+1981,Banco Davivienda,Colombia,Banking,5.56,-0.03,43.43,2.46,-0.54,0.128
+1982,"LG Innotek Co.,",South Korea,Technology Hardware & Equipment,15.68,0.28,7.9,2.34,1.79,1.985
+1983,Aichi Financial Group,Japan,Banking,0.55,0.07,43.38,0.91,12.73,0.013
+1984,Associated Banc-Corp,United States,Banking,2.12,0.14,43.31,3.7,6.6,0.049
+1984,U-Haul Holding,United States,Business Services & Supplies,5.77,0.41,20.33,11.9,7.11,0.284
+1986,Hainan Airlines Holding,China,Transportation,8.8,0.22,20.51,8.07,2.5,0.429
+1986,Pt Adaro Andalan Indonesia,Indonesia,Materials,5.32,1.21,5.99,3.27,22.74,0.888
+1988,Bath & Body Works,United States,Retailing,7.31,0.8,4.87,6.34,10.94,1.501
+1989,Berry Global Group,United States,Conglomerates,11.79,0.47,13.58,7.96,3.99,0.868
+1989,KakaoBank,South Korea,Banking,2.15,0.32,42.66,7.27,14.88,0.05
+1991,Allegion,Ireland,Consumer Durables,3.82,0.62,4.56,11.76,16.23,0.838
+1992,Hisense Kelon Electrical Holdings,China,Consumer Durables,12.83,0.47,9.55,4.22,3.66,1.343
+1992,Jiangxi Zhengbang Technology,China,"Food, Drink & Tobacco",0.98,1.2,2.68,3.52,122.45,0.366
+1992,Ogaki Kyoritsu Bank,Japan,Banking,0.52,0.07,42.85,0.65,13.46,0.012
+1995,Tokyo Kiraboshi Financial Group,Japan,Banking,0.78,0.18,42.84,1.14,23.08,0.018
+1996,Dino Polska,Poland,Food Markets,7.36,0.38,3.16,13.84,5.16,2.329
+1997,China Aviation Oil,Singapore,Trading Companies,15.52,0.08,1.99,0.56,0.52,7.799
+1998,Jet2,United Kingdom,Business Services & Supplies,8.79,0.63,7.95,3.93,7.17,1.106
+1998,Keiyo Bank,Japan,Banking,0.47,0.09,42.56,0.68,19.15,0.011
+1998,PT Lippo Karawaci,Indonesia,Construction,0.72,1.18,3.34,0.37,163.89,0.216
